@@ -1,0 +1,4 @@
+interface:
+  display_name: "盘前策略与08:50预测"
+  short_description: "冻结08:50证据并统一生成、回放和结算A股盘前预测"
+  default_prompt: "使用 $premarket-trading-plan 生成或维护可回放的08:50盘前预测。"

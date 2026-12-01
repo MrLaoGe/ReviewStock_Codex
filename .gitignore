@@ -1,0 +1,64 @@
+# Local spreadsheet lock files
+~$*.xlsx
+
+# Local-only credentials and configuration
+token.json
+config/token.json
+config/config.local.json
+.env
+*.local.*
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+*.pyo
+apps/backend/.venv/
+
+# Frontend dependencies and build products
+apps/frontend/node_modules/
+apps/frontend/dist/
+apps/frontend/.vite/
+apps/frontend/*.tsbuildinfo
+
+# Runtime, database, logs, caches, and debug output
+/runtime/
+/logs/
+data/runtime/
+data/workspace/data/runtime/
+data/workspace/data/daily_data/
+data/workspace/data/main_uptrend_decision/
+data/workspace/outputs/daily_reviews/
+data/workspace/outputs/debug_outputs/
+data/workspace/outputs/decision_system/
+data/workspace/outputs/vocechat-preview-*.md
+/.tmp/
+/tmp/
+
+# Dot-prefixed review documents are private local notes.
+review/.*.docx
+
+# External research repositories under .github are local-only references.
+# Keep standard GitHub repository configuration available for version control.
+/.github/*
+!/.github/workflows/
+!/.github/workflows/**
+!/.github/actions/
+!/.github/actions/**
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/**
+!/.github/CODEOWNERS
+!/.github/dependabot.yml
+!/.github/pull_request_template.md
+
+# Legacy paths must not be recreated
+/1.0/
+/2.0/
+/3.0/
+/legacy_archive/
+/.codex/
+
+# Private portable runtimes, migration archives and local UI checks
+/portable/
+/XiaoXie3-Portable*/
+/XiaoXie3-Portable*.zip
+/data/workspace/runtime/

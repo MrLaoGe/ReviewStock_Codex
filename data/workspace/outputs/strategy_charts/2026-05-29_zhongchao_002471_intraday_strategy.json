@@ -1,0 +1,31 @@
+{
+  "stock": "中超控股",
+  "code": "002471",
+  "date": "2026-05-29",
+  "time": "11:12",
+  "current": 7.08,
+  "pct": -3.28,
+  "amountYi": 2.71503276,
+  "high": {
+    "time": "09:30",
+    "price": 7.28,
+    "volume": 2003.0,
+    "amount": 1458184.0
+  },
+  "low": {
+    "time": "09:54",
+    "price": 7.06,
+    "volume": 213679.0,
+    "amount": 152690611.0
+  },
+  "avg": 7.117682206533508,
+  "prevClose": 7.32,
+  "ma5": 7.42,
+  "ma7": 7.617142857142857,
+  "ma21": 8.115238095238096,
+  "ma55": 8.547454545454544,
+  "rows": 103,
+  "dataSource": "Tencent minute + Eastmoney quote/kline",
+  "output": "E:\\ReviewStock_Codex\\workspace\\outputs\\strategy_charts\\2026-05-29_zhongchao_002471_intraday_strategy.svg",
+  "json": "E:\\ReviewStock_Codex\\workspace\\outputs\\strategy_charts\\2026-05-29_zhongchao_002471_intraday_strategy.json"
+}

@@ -1,0 +1,128 @@
+{
+    "database": {
+        "mode": "sqlite",
+        "sqlite_path": "runtime/xiaoxie3.sqlite3",
+        "mysql_url": ""
+    },
+    "server": {
+        "host": "127.0.0.1",
+        "port": 8130
+    },
+    "notifications": {
+        "desktop_enabled": true,
+        "web_enabled": true,
+        "dedupe_seconds": 300
+    },
+    "vocechat": {
+        "enabled": false,
+        "base_url": "https://qq.mctop1.com",
+        "api_prefix": "/api/bot",
+        "api_key": "",
+        "group_id": "",
+        "push_time": "10:00",
+        "push_times": [
+            "10:00",
+            "11:00",
+            "14:00",
+            "15:00"
+        ],
+        "timeout_seconds": 15,
+        "retry_count": 2,
+        "retry_delay_seconds": 2.0,
+        "summary_source": "market-daily",
+        "include_report_link": true
+    },
+    "data_sources": {
+        "primary": "\u77e5\u5154",
+        "fallbacks": [
+            "easyquotation",
+            "Ashare",
+            "akshare",
+            "adata"
+        ]
+    },
+    "news": {
+        "sync_interval_seconds": 60,
+        "high_priority_threshold": 80,
+        "confirm_priority_threshold": 60
+    },
+    "scheduler": {
+        "enabled": true,
+        "poll_interval_minutes": 1,
+        "timezone": "Asia/Shanghai",
+        "retry_delays_minutes": [
+            2,
+            5,
+            15
+        ],
+        "default_timeout_minutes": 30,
+        "catch_up_enabled": true,
+        "open_dates": [],
+        "closed_dates": [],
+        "task_overrides": {}
+    },
+    "homepage_refresh": {
+        "index_seconds": 60,
+        "breadth_seconds": 30,
+        "emotion_seconds": 60
+    },
+    "homepage_board_indices": {
+        "selected_codes": [],
+        "heat_refresh_seconds": 60,
+        "display_limit": 50
+    },
+    "mom_index": {
+        "eastmoney_min_interval_seconds": 2.8,
+        "eastmoney_timeout_seconds": 20,
+        "eastmoney_source_cooldown_seconds": 1800.0,
+        "auto_recovery_enabled": true,
+        "auto_recovery_cooldown_minutes": 90,
+        "auto_recovery_max_cooldown_minutes": 720,
+        "auto_recovery_max_sources_per_topic": 2,
+        "recovery_probe_only": true,
+        "recovery_probe_page_size": 3,
+        "quiet_hours_enabled": true,
+        "quiet_start_hour": 22,
+        "quiet_end_hour": 7,
+        "topic_gap_base_seconds": 0.55,
+        "topic_gap_per_topic_seconds": 0.18,
+        "topic_gap_max_seconds": 6.0,
+        "source_gap_base_seconds": 0.2,
+        "source_gap_per_topic_seconds": 0.04,
+        "source_gap_per_source_seconds": 0.03,
+        "source_gap_max_seconds": 2.5,
+        "collect_initial_list_pages": 1,
+        "collect_incremental_list_pages": 1,
+        "collect_list_page_size": 12,
+        "max_detail_posts_per_source_per_run": 4,
+        "max_comment_posts_per_source_per_run": 1,
+        "max_comments_per_post_per_run": 120,
+        "request_jitter_min_seconds": 0.8,
+        "request_jitter_max_seconds": 2.4,
+        "burst_pause_every_requests": 5,
+        "burst_pause_min_seconds": 8.0,
+        "burst_pause_max_seconds": 18.0,
+        "major_pause_every_requests": 24,
+        "major_pause_min_seconds": 45.0,
+        "major_pause_max_seconds": 90.0,
+        "human_jitter_min_seconds": 0.6,
+        "human_jitter_max_seconds": 2.0,
+        "human_pause_probability": 0.3,
+        "human_pause_min_seconds": 3.0,
+        "human_pause_max_seconds": 9.0
+    },
+    "portfolio": {
+        "own_capital_position": 0,
+        "financing_position": 0
+    },
+    "llm": {
+        "base_url": "https://api.openai.com/v1",
+        "api_key": "",
+        "model": "",
+        "api_mode": "chat_completions",
+        "news_limit": 8,
+        "news_concurrency": 16,
+        "news_min_priority": 55,
+        "timeout_seconds": 45
+    }
+}

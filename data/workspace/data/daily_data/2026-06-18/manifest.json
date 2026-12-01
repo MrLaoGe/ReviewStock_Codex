@@ -1,0 +1,135 @@
+{
+  "date": "2026-06-18",
+  "created_at": "2026-06-18T18:08:11.012381+08:00",
+  "token_used": true,
+  "token_counts": {
+    "zhituapi-plus": 1,
+    "zhituapi": 9,
+    "mairuiapi": 2
+  },
+  "request_stats": {
+    "total_requests": 65,
+    "successful_requests": 32,
+    "failed_requests": 33,
+    "sources": {
+      "zhituapi": 44,
+      "public": 21
+    },
+    "errors": [
+      {
+        "source": "public",
+        "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=6&pz=100&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=m:0+t:6,m:0+t:80,m:1+t:2,m:1+t:23&fields=f12,f14,f2,f3,f4,f5,f6,f15,f16,f17,f18",
+        "error": "RemoteDisconnected('Remote end closed connection without response')"
+      },
+      {
+        "source": "zhituapi",
+        "url": "https://api.zhituapi.com/hs/history/002471/5m/n?st=20260618&et=20260618",
+        "error": "\"<HTTPError 400: 'Bad Request'>\""
+      },
+      {
+        "source": "zhituapi",
+        "url": "https://api.zhituapi.com/hs/history/002471/5m/n?st=20260618&et=20260618",
+        "error": "\"<HTTPError 400: 'Bad Request'>\""
+      },
+      {
+        "source": "zhituapi",
+        "url": "https://api.zhituapi.com/hs/history/002471/5m/n?st=20260618&et=20260618",
+        "error": "\"<HTTPError 400: 'Bad Request'>\""
+      },
+      {
+        "source": "zhituapi",
+        "url": "https://api.zhituapi.com/hs/history/002471/5m/n?st=20260618&et=20260618",
+        "error": "\"<HTTPError 400: 'Bad Request'>\""
+      },
+      {
+        "source": "zhituapi",
+        "url": "https://api.zhituapi.com/hs/history/002471/5m/n?st=20260618&et=20260618",
+        "error": "\"<HTTPError 400: 'Bad Request'>\""
+      },
+      {
+        "source": "zhituapi",
+        "url": "https://api.zhituapi.com/hs/history/002471/5m/n?st=20260618&et=20260618",
+        "error": "\"<HTTPError 400: 'Bad Request'>\""
+      },
+      {
+        "source": "zhituapi",
+        "url": "https://api.zhituapi.com/hs/history/002471/5m/n?st=20260618&et=20260618",
+        "error": "\"<HTTPError 400: 'Bad Request'>\""
+      },
+      {
+        "source": "zhituapi",
+        "url": "https://api.zhituapi.com/hs/history/002471/5m/n?st=20260618&et=20260618",
+        "error": "\"<HTTPError 400: 'Bad Request'>\""
+      },
+      {
+        "source": "zhituapi",
+        "url": "https://api.zhituapi.com/hs/history/002471/5m/n?st=20260618&et=20260618",
+        "error": "\"<HTTPError 400: 'Bad Request'>\""
+      },
+      {
+        "source": "zhituapi",
+        "url": "https://api.zhituapi.com/hs/history/002471/5m/n?st=20260618&et=20260618",
+        "error": "\"<HTTPError 400: 'Bad Request'>\""
+      },
+      {
+        "source": "zhituapi",
+        "url": "https://api.zhituapi.com/hs/history/002046/5m/n?st=20260618&et=20260618",
+        "error": "\"<HTTPError 400: 'Bad Request'>\""
+      },
+      {
+        "source": "zhituapi",
+        "url": "https://api.zhituapi.com/hs/history/002046/5m/n?st=20260618&et=20260618",
+        "error": "\"<HTTPError 400: 'Bad Request'>\""
+      },
+      {
+        "source": "zhituapi",
+        "url": "https://api.zhituapi.com/hs/history/002046/5m/n?st=20260618&et=20260618",
+        "error": "\"<HTTPError 400: 'Bad Request'>\""
+      },
+      {
+        "source": "zhituapi",
+        "url": "https://api.zhituapi.com/hs/history/002046/5m/n?st=20260618&et=20260618",
+        "error": "\"<HTTPError 400: 'Bad Request'>\""
+      },
+      {
+        "source": "zhituapi",
+        "url": "https://api.zhituapi.com/hs/history/002046/5m/n?st=20260618&et=20260618",
+        "error": "\"<HTTPError 400: 'Bad Request'>\""
+      },
+      {
+        "source": "zhituapi",
+        "url": "https://api.zhituapi.com/hs/history/002046/5m/n?st=20260618&et=20260618",
+        "error": "\"<HTTPError 400: 'Bad Request'>\""
+      },
+      {
+        "source": "zhituapi",
+        "url": "https://api.zhituapi.com/hs/history/002046/5m/n?st=20260618&et=20260618",
+        "error": "\"<HTTPError 400: 'Bad Request'>\""
+      },
+      {
+        "source": "zhituapi",
+        "url": "https://api.zhituapi.com/hs/history/002046/5m/n?st=20260618&et=20260618",
+        "error": "\"<HTTPError 400: 'Bad Request'>\""
+      },
+      {
+        "source": "zhituapi",
+        "url": "https://api.zhituapi.com/hs/history/002046/5m/n?st=20260618&et=20260618",
+        "error": "\"<HTTPError 400: 'Bad Request'>\""
+      }
+    ],
+    "started_at": "2026-06-18T18:07:34.856051+08:00",
+    "ended_at": "2026-06-18T18:08:11.004876+08:00",
+    "duration_seconds": 36.148825,
+    "average_requests_per_minute": 107.88732413847477
+  },
+  "stock_pool_source": "E:\\ReviewStock_Codex\\review_stock_pool.xlsx",
+  "stock_pool_meta": {
+    "path": "E:\\ReviewStock_Codex\\review_stock_pool.xlsx",
+    "size": 9305,
+    "mtime": "2026-06-18T18:01:26.230716+08:00",
+    "sha256": "b222d05b6c30325613623cea30370c20c161d7c80a959e81af3ca78234b53aa0"
+  },
+  "files": {
+    "summary": "data\\daily_data\\2026-06-18\\derived\\business_summary.json"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "code": "600160",
+  "name": "????",
+  "symbol": "sh600160",
+  "source": "sina scale=1 datalen=1970",
+  "requested_dates": [
+    "2026-06-16",
+    "2026-06-17",
+    "2026-06-18",
+    "2026-06-22",
+    "2026-06-23",
+    "2026-06-24",
+    "2026-06-25",
+    "2026-06-26",
+    "2026-06-29",
+    "2026-06-30"
+  ],
+  "saved": [
+    {
+      "date": "2026-06-17",
+      "rows": 66,
+      "first": "13:53:00",
+      "last": "15:00:00",
+      "path": "E:\\ReviewStock_Codex\\\data\\workspace\\data\\model_research\\multi_stock_intraday_replay_1m\\600160_intraday_replay\\600160_2026-06-17_1m_sina.json"
+    },
+    {
+      "date": "2026-06-18",
+      "rows": 238,
+      "first": "09:31:00",
+      "last": "15:00:00",
+      "path": "E:\\ReviewStock_Codex\\\data\\workspace\\data\\model_research\\multi_stock_intraday_replay_1m\\600160_intraday_replay\\600160_2026-06-18_1m_sina.json"
+    },
+    {
+      "date": "2026-06-22",
+      "rows": 238,
+      "first": "09:31:00",
+      "last": "15:00:00",
+      "path": "E:\\ReviewStock_Codex\\\data\\workspace\\data\\model_research\\multi_stock_intraday_replay_1m\\600160_intraday_replay\\600160_2026-06-22_1m_sina.json"
+    },
+    {
+      "date": "2026-06-23",
+      "rows": 238,
+      "first": "09:31:00",
+      "last": "15:00:00",
+      "path": "E:\\ReviewStock_Codex\\\data\\workspace\\data\\model_research\\multi_stock_intraday_replay_1m\\600160_intraday_replay\\600160_2026-06-23_1m_sina.json"
+    },
+    {
+      "date": "2026-06-24",
+      "rows": 238,
+      "first": "09:31:00",
+      "last": "15:00:00",
+      "path": "E:\\ReviewStock_Codex\\\data\\workspace\\data\\model_research\\multi_stock_intraday_replay_1m\\600160_intraday_replay\\600160_2026-06-24_1m_sina.json"
+    },
+    {
+      "date": "2026-06-25",
+      "rows": 238,
+      "first": "09:31:00",
+      "last": "15:00:00",
+      "path": "E:\\ReviewStock_Codex\\\data\\workspace\\data\\model_research\\multi_stock_intraday_replay_1m\\600160_intraday_replay\\600160_2026-06-25_1m_sina.json"
+    },
+    {
+      "date": "2026-06-26",
+      "rows": 238,
+      "first": "09:31:00",
+      "last": "15:00:00",
+      "path": "E:\\ReviewStock_Codex\\\data\\workspace\\data\\model_research\\multi_stock_intraday_replay_1m\\600160_intraday_replay\\600160_2026-06-26_1m_sina.json"
+    },
+    {
+      "date": "2026-06-29",
+      "rows": 238,
+      "first": "09:31:00",
+      "last": "15:00:00",
+      "path": "E:\\ReviewStock_Codex\\\data\\workspace\\data\\model_research\\multi_stock_intraday_replay_1m\\600160_intraday_replay\\600160_2026-06-29_1m_sina.json"
+    },
+    {
+      "date": "2026-06-30",
+      "rows": 238,
+      "first": "09:31:00",
+      "last": "15:00:00",
+      "path": "E:\\ReviewStock_Codex\\\data\\workspace\\data\\model_research\\multi_stock_intraday_replay_1m\\600160_intraday_replay\\600160_2026-06-30_1m_sina.json"
+    }
+  ],
+  "missing": [
+    "2026-06-16"
+  ],
+  "raw_rows": 1970,
+  "raw_first": "2026-06-17 13:53:00",
+  "raw_last": "2026-06-30 15:00:00"
+}

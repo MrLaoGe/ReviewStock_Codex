@@ -1,0 +1,4 @@
+interface:
+  display_name: "盘中策略报告"
+  short_description: "统一记录并维护小蟹盘中验证报告的结构、规则与业务边界"
+  default_prompt: "使用 $intraday-strategy-report 设计或维护小蟹盘中验证报告。"

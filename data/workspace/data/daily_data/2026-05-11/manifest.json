@@ -1,0 +1,47 @@
+{
+  "date": "2026-05-11",
+  "created_at": "2026-05-11",
+  "source_priority": ["zhituapi", "mairuiapi", "public"],
+  "status": "partial_backfill_after_rule_created",
+  "indexes": ["000001.SH", "399001.SZ", "399006.SZ", "000688.SH"],
+  "stocks": [
+    "002471.SZ",
+    "001203.SZ",
+    "600602.SH",
+    "002240.SZ",
+    "000823.SZ",
+    "600343.SH",
+    "000815.SZ",
+    "002335.SZ",
+    "002213.SZ",
+    "600875.SH",
+    "000066.SZ",
+    "605060.SH",
+    "600111.SH",
+    "000831.SZ",
+    "600522.SH",
+    "600166.SH",
+    "002326.SZ",
+    "002261.SZ",
+    "002080.SZ",
+    "603920.SH",
+    "601208.SH",
+    "600152.SH",
+    "600879.SH",
+    "603985.SH",
+    "002487.SZ",
+    "002361.SZ"
+  ],
+  "pools": ["ztgc", "dtgc", "qsgc", "ztgc_prev"],
+  "available_files": [
+    "derived/market_summary.json"
+  ],
+  "missing": [
+    "raw API response files were not captured before this cache rule was created"
+  ],
+  "notes": [
+    "This cache folder was introduced after the 2026-05-11 review had already been regenerated.",
+    "Use this manifest and derived snapshot for debugging the report format, but use API or future raw cache for raw replay if exact source payload is needed.",
+    "Do not store API tokens in this folder."
+  ]
+}

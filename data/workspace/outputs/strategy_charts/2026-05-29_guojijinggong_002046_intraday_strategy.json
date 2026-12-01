@@ -1,0 +1,31 @@
+{
+  "stock": "国机精工",
+  "code": "002046",
+  "date": "2026-05-29",
+  "time": "11:12",
+  "current": 54.12,
+  "pct": -2.82,
+  "amountYi": 8.12744292,
+  "high": {
+    "time": "09:38",
+    "price": 57.23,
+    "volume": 38504.0,
+    "amount": 215737614.92
+  },
+  "low": {
+    "time": "11:10",
+    "price": 54.03,
+    "volume": 145023.0,
+    "amount": 810265682.85
+  },
+  "avg": 55.866009444532274,
+  "prevClose": 55.75,
+  "ma5": 54.50599999999999,
+  "ma7": 53.93,
+  "ma21": 54.3604761904762,
+  "ma55": 50.132909090909074,
+  "rows": 103,
+  "dataSource": "Tencent minute + Eastmoney quote/kline",
+  "output": "E:\\ReviewStock_Codex\\workspace\\outputs\\strategy_charts\\2026-05-29_guojijinggong_002046_intraday_strategy.svg",
+  "json": "E:\\ReviewStock_Codex\\workspace\\outputs\\strategy_charts\\2026-05-29_guojijinggong_002046_intraday_strategy.json"
+}

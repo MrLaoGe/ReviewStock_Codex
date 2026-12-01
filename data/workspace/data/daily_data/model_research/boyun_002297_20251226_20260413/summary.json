@@ -1,0 +1,105 @@
+{
+  "stock": "博云新材",
+  "code": "002297.SZ",
+  "range": "2025-12-26 至 2026-04-13",
+  "source": "zhituapi",
+  "trading_days": 68,
+  "box": {
+    "range": "2025-12-26 至 2026-03-16",
+    "trading_days": 49,
+    "high": 14.66,
+    "low": 11.34,
+    "height_pct_from_low": 29.28
+  },
+  "breakdown_to_stabilize": {
+    "range": "2026-03-17 至 2026-04-10",
+    "trading_days": 18,
+    "breakdown_date": "2026-03-17",
+    "breakdown_close": 11.34,
+    "lowest_date": "2026-03-23",
+    "lowest_low": 10.09,
+    "stabilize_date": "2026-04-10",
+    "stabilize_close": 10.98,
+    "box_bottom_to_low_pct": -11.02,
+    "breakdown_close_to_low_pct": -11.02,
+    "low_to_stabilize_close_pct": 8.82
+  },
+  "volume_amount": {
+    "pre_break_10d_avg_amount_yi": 5.08,
+    "breakdown_to_low_avg_amount_yi": 2.64,
+    "low_to_stabilize_avg_amount_yi": 1.97,
+    "pullback_avg_amount_yi": 2.1
+  },
+  "key_rows": [
+    {
+      "date": "2026-03-16",
+      "open": 11.79,
+      "high": 11.88,
+      "low": 11.48,
+      "close": 11.75,
+      "volume": 223187.0,
+      "amount": 260558772.0,
+      "pct": 0.0,
+      "ma5": 12.25,
+      "ma7": 12.252857142857144,
+      "ma21": 12.745714285714284,
+      "ma55": null
+    },
+    {
+      "date": "2026-03-17",
+      "open": 11.84,
+      "high": 11.88,
+      "low": 11.32,
+      "close": 11.34,
+      "volume": 256713.0,
+      "amount": 297443904.0,
+      "pct": 0.0,
+      "ma5": 11.937999999999999,
+      "ma7": 12.110000000000001,
+      "ma21": 12.676666666666666,
+      "ma55": null
+    },
+    {
+      "date": "2026-03-23",
+      "open": 10.57,
+      "high": 10.74,
+      "low": 10.09,
+      "close": 10.17,
+      "volume": 280650.0,
+      "amount": 292906701.0,
+      "pct": 0.0,
+      "ma5": 11.02,
+      "ma7": 11.234285714285715,
+      "ma21": 12.341428571428573,
+      "ma55": null
+    },
+    {
+      "date": "2026-04-10",
+      "open": 11.27,
+      "high": 11.4,
+      "low": 10.97,
+      "close": 10.98,
+      "volume": 267391.0,
+      "amount": 297995549.0,
+      "pct": 0.0,
+      "ma5": 10.951999999999998,
+      "ma7": 10.951428571428574,
+      "ma21": 11.050000000000002,
+      "ma55": 11.998545454545452
+    },
+    {
+      "date": "2026-04-13",
+      "open": 12.08,
+      "high": 12.08,
+      "low": 12.08,
+      "close": 12.08,
+      "volume": 96940.0,
+      "amount": 117103326.0,
+      "pct": 0.0,
+      "ma5": 11.235999999999999,
+      "ma7": 11.105714285714285,
+      "ma21": 11.045238095238096,
+      "ma55": 12.008363636363635
+    }
+  ]
+}

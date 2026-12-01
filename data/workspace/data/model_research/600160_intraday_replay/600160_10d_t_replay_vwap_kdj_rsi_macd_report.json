@@ -1,0 +1,168 @@
+{
+  "code": "600160",
+  "name": "????",
+  "dates": [
+    "2026-06-16",
+    "2026-06-17",
+    "2026-06-18",
+    "2026-06-22",
+    "2026-06-23",
+    "2026-06-24",
+    "2026-06-25",
+    "2026-06-26",
+    "2026-06-29",
+    "2026-06-30"
+  ],
+  "source": "sina CN_MarketDataService 5m",
+  "strategy_version": "vwap_kdj_rsi_macd_v1",
+  "initial_cash": 1000000.0,
+  "base_allocation": 500000.0,
+  "constraints": [
+    "VWAP????MACD????RSI????KDJ???",
+    "??T 20%-40%",
+    "?????1????T",
+    "??????30??",
+    "????3?T",
+    "??T+1??T???"
+  ],
+  "trades": [
+    {
+      "datetime": "2026-06-16 09:35",
+      "side": "B",
+      "qty": 10900,
+      "price": 45.81,
+      "amount": 499329.0,
+      "fee": 129.82554,
+      "kind": "base_build",
+      "reason": "?????50w",
+      "cash_after": 500541.17446,
+      "shares_after": 10900,
+      "sellable_after": 0,
+      "pending_after": 10900,
+      "pair_id": "BASE",
+      "env": "MIXED",
+      "vwap": 46.19561324492027,
+      "vwap_gap": -0.00834739963025964,
+      "rsi6": null,
+      "kdj_j": null,
+      "macd_hist": 0.0,
+      "macd_dif": 0.0,
+      "macd_dea": 0.0
+    },
+    {
+      "datetime": "2026-06-22 10:25",
+      "side": "S",
+      "qty": 3200,
+      "price": 46.0,
+      "amount": 147200.0,
+      "fee": 111.872,
+      "kind": "reverse_t_sell_old",
+      "reason": "?T???gap=2.13%?env=UP?KDJ/RSI/MACD?????30%",
+      "cash_after": 647629.30246,
+      "shares_after": 7700,
+      "sellable_after": 7700,
+      "pending_after": 0,
+      "pair_id": "VWAP01",
+      "env": "UP",
+      "vwap": 45.04181709801035,
+      "vwap_gap": 0.02127318486962148,
+      "rsi6": 81.88976377952775,
+      "kdj_j": 98.59683023097176,
+      "macd_hist": 0.32184690224219326,
+      "macd_dif": 0.5379964842654132,
+      "macd_dea": 0.3770730331443166
+    }
+  ],
+  "pairs": [],
+  "open_positive_t": [],
+  "open_reverse_t": [
+    {
+      "id": "VWAP01",
+      "sell_dt": "2026-06-22 10:25",
+      "qty": 3200,
+      "sell_price": 46.0,
+      "sell_fee": 111.872
+    }
+  ],
+  "blocked": [
+    {
+      "datetime": "2026-06-17 14:25",
+      "side": "S",
+      "price": 46.6,
+      "reason": "?T??????????",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-17 14:30",
+      "side": "S",
+      "price": 47.25,
+      "reason": "?T??????????",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-17 14:35",
+      "side": "S",
+      "price": 47.41,
+      "reason": "?T??????????",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-18 10:30",
+      "side": "B",
+      "price": 44.6,
+      "reason": "?T???RSI/MACD?????",
+      "env": "DOWN"
+    },
+    {
+      "datetime": "2026-06-18 10:35",
+      "side": "B",
+      "price": 44.93,
+      "reason": "?T???RSI/MACD?????",
+      "env": "DOWN"
+    },
+    {
+      "datetime": "2026-06-18 10:40",
+      "side": "B",
+      "price": 44.82,
+      "reason": "?T???RSI/MACD?????",
+      "env": "DOWN"
+    },
+    {
+      "datetime": "2026-06-18 10:50",
+      "side": "B",
+      "price": 44.56,
+      "reason": "?T???RSI/MACD?????",
+      "env": "DOWN"
+    },
+    {
+      "datetime": "2026-06-18 11:10",
+      "side": "B",
+      "price": 44.16,
+      "reason": "?T???RSI/MACD?????",
+      "env": "DOWN"
+    },
+    {
+      "datetime": "2026-06-18 11:20",
+      "side": "B",
+      "price": 44.0,
+      "reason": "?T???RSI/MACD?????",
+      "env": "DOWN"
+    },
+    {
+      "datetime": "2026-06-18 14:20",
+      "side": "B",
+      "price": 44.27,
+      "reason": "?T???RSI/MACD?????",
+      "env": "MIXED"
+    }
+  ],
+  "final_cash": 647629.30246,
+  "final_shares": 7700,
+  "last_price": 53.01,
+  "final_value": 1055806.30246,
+  "absolute_profit": 55806.30245999992,
+  "baseline_value_50base_idle_cash": 1078350.17446,
+  "t_excess_vs_baseline": -22543.871999999974,
+  "t_gross": 0,
+  "fees_total": 241.69754
+}

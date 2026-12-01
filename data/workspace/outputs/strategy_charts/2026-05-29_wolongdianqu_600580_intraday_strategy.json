@@ -1,0 +1,31 @@
+{
+  "stock": "卧龙电驱",
+  "code": "600580",
+  "date": "2026-05-29",
+  "time": "11:12",
+  "current": 39.65,
+  "pct": -4.85,
+  "amountYi": 20.79765221,
+  "high": {
+    "time": "09:34",
+    "price": 42.08,
+    "volume": 54641.0,
+    "amount": 227460933.12
+  },
+  "low": {
+    "time": "11:07",
+    "price": 39.59,
+    "volume": 508244.0,
+    "amount": 2057929146.09
+  },
+  "avg": 40.48149652462156,
+  "prevClose": 41.68,
+  "ma5": 42.464000000000006,
+  "ma7": 42.010000000000005,
+  "ma21": 40.36666666666666,
+  "ma55": 39.07436363636362,
+  "rows": 103,
+  "dataSource": "Tencent minute + Eastmoney quote/kline",
+  "output": "E:\\ReviewStock_Codex\\workspace\\outputs\\strategy_charts\\2026-05-29_wolongdianqu_600580_intraday_strategy.svg",
+  "json": "E:\\ReviewStock_Codex\\workspace\\outputs\\strategy_charts\\2026-05-29_wolongdianqu_600580_intraday_strategy.json"
+}

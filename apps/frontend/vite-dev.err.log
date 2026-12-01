@@ -1,0 +1,129 @@
+09:46:27 [vite] http proxy error: /api/settings/capital-flow
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+09:46:27 [vite] http proxy error: /api/capital-flow/dates
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+09:46:27 [vite] http proxy error: /api/capital-flow/latest?category=industry
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+09:46:37 [vite] http proxy error: /api/news/sync
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+09:46:37 [vite] http proxy error: /api/capital-flow/dates
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+09:46:37 [vite] http proxy error: /api/settings/capital-flow
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+09:46:37 [vite] http proxy error: /api/capital-flow/latest?category=industry
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+20:58:10 [vite] http proxy error: /api/settings/capital-flow
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+20:58:10 [vite] http proxy error: /api/capital-flow/dates
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+20:58:10 [vite] http proxy error: /api/capital-flow/latest?category=industry
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+21:11:54 [vite] http proxy error: /api/realtime/market-monitor?mode=full
+Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:216:20)
+21:11:54 [vite] http proxy error: /api/realtime/market-monitor?mode=full
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+21:12:10 [vite] http proxy error: /api/settings/capital-flow
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+21:12:10 [vite] http proxy error: /api/capital-flow/dates
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+21:12:10 [vite] http proxy error: /api/capital-flow/latest?category=industry
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+21:25:29 [vite] http proxy error: /api/realtime/market-monitor?mode=full
+Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:216:20)
+21:25:29 [vite] http proxy error: /api/realtime/market-monitor?mode=full
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+21:25:47 [vite] http proxy error: /api/realtime/market-monitor?mode=full
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+21:25:47 [vite] http proxy error: /api/crowding/overview
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+21:25:47 [vite] http proxy error: /api/theme-calendar?days=60
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+21:25:52 [vite] http proxy error: /api/realtime/market-monitor?mode=full
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+21:25:52 [vite] http proxy error: /api/crowding/overview
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+21:25:52 [vite] http proxy error: /api/theme-calendar?days=60
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+10:19:26 [vite] http proxy error: /api/realtime/market-monitor?mode=full
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+10:19:26 [vite] http proxy error: /api/crowding/overview
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+10:19:26 [vite] http proxy error: /api/theme-calendar?days=60
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+10:19:26 [vite] http proxy error: /api/realtime/market-monitor?mode=full
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+10:19:26 [vite] http proxy error: /api/crowding/overview
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+10:19:26 [vite] http proxy error: /api/theme-calendar?days=60
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+10:19:26 [vite] http proxy error: /api/settings/homepage-refresh
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+10:19:26 [vite] http proxy error: /api/crowding/history?scope_type=market&scope_id=all-a&days=60
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+10:19:26 [vite] http proxy error: /api/trading-model
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+10:19:28 [vite] http proxy error: /api/stock-monitor?refresh=false
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+10:19:29 [vite] http proxy error: /api/settings/capital-flow
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+10:19:29 [vite] http proxy error: /api/capital-flow/dates
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+10:19:29 [vite] http proxy error: /api/capital-flow/latest?category=industry
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+10:19:29 [vite] http proxy error: /api/news/radar?limit=40&offset=0&refresh_key=0&sort=smart
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+10:19:30 [vite] http proxy error: /api/emotion/composite-timeline?refresh_key=0
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+10:19:30 [vite] http proxy error: /api/emotion/boards?limit=365&refresh_key=0
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+10:19:30 [vite] http proxy error: /api/mom-index/overview?limit=10
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+10:19:31 [vite] http proxy error: /api/realtime/heatmap
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+10:19:31 [vite] http proxy error: /api/heatmap/replay/dates
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+10:27:01 [vite] http proxy error: /api/stock-monitor?refresh=false
+Error: connect ECONNREFUSED 127.0.0.1:8130
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)

@@ -1,0 +1,31 @@
+{
+  "date": "2026-05-11",
+  "source": "zhituapi + public summaries",
+  "note": "Derived snapshot backfilled from the regenerated review and command output; raw API payloads were not saved before the new cache rule.",
+  "indexes": [
+    {"name": "上证指数", "code": "000001.SH", "close": 4225.02, "pct": 1.0782, "amount_b": 15843.67, "ma5": 4171.48, "ma10": 4130.30, "ma20": 4083.91, "ma30": 4028.70, "ma60": 4056.67},
+    {"name": "深证成指", "code": "399001.SZ", "close": 15899.30, "pct": 2.1556, "amount_b": 19544.95, "ma5": 15534.43, "ma10": 15260.30, "ma20": 14963.15, "ma30": 14520.81, "ma60": 14331.53},
+    {"name": "创业板指", "code": "399006.SZ", "close": 3928.97, "pct": 3.4994, "amount_b": 9315.91, "ma5": 3802.69, "ma10": 3733.42, "ma20": 3654.00, "ma30": 3516.73, "ma60": 3403.89},
+    {"name": "科创50", "code": "000688.SH", "close": 1716.69, "pct": 4.6469, "amount_b": 1830.92, "ma5": 1652.81, "ma10": 1564.09, "ma20": 1485.50, "ma30": 1420.14, "ma60": 1416.29}
+  ],
+  "limit_up": {
+    "zt_raw_count": 95,
+    "zt_valid_count": 94,
+    "zt_prev_valid_count": 98,
+    "dt_count": 3,
+    "qs_count": 697,
+    "zt_amount_b": 1430.70,
+    "prev_failed_count": 79
+  },
+  "stock_pool_counts": {
+    "current_holding": 1,
+    "focus": 8,
+    "watch": 17
+  },
+  "public_breadth": {
+    "up": 3113,
+    "down": 2239,
+    "flat": 155,
+    "total_amount_b": 35389
+  }
+}

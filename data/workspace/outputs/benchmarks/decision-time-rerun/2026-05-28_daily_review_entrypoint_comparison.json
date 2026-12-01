@@ -1,0 +1,48 @@
+﻿{
+    "date":  "2026-05-28",
+    "purpose":  "Compare daily-review execution time after alpha decision-path optimization.",
+    "sample_count":  5,
+    "measured_at":  "2026-05-28T19:33:26",
+    "groups":  [
+                   {
+                       "label":  "direct_script",
+                       "runs_seconds":  [
+                                            0.1389,
+                                            0.0535,
+                                            0.0725,
+                                            0.0554,
+                                            0.0545
+                                        ],
+                       "average_seconds":  0.075,
+                       "min_seconds":  0.0535,
+                       "max_seconds":  0.1389
+                   },
+                   {
+                       "label":  "task_daily_review",
+                       "runs_seconds":  [
+                                            0.1175,
+                                            0.1079,
+                                            0.1529,
+                                            0.1135,
+                                            0.121
+                                        ],
+                       "average_seconds":  0.1226,
+                       "min_seconds":  0.1079,
+                       "max_seconds":  0.1529
+                   },
+                   {
+                       "label":  "task_dry_run_route_only",
+                       "runs_seconds":  [
+                                            0.0606,
+                                            0.0619,
+                                            0.0651,
+                                            0.062,
+                                            0.0584
+                                        ],
+                       "average_seconds":  0.0616,
+                       "min_seconds":  0.0584,
+                       "max_seconds":  0.0651
+                   }
+               ]
+}
+

@@ -1,0 +1,37 @@
+{
+  "generated_at": "2026-07-04T20:37:20.829693",
+  "backup_root": "D:\\mctop3\\ReviewStock_Codex\\3.0\\data\\workspace\\docs\\plan_backups",
+  "snapshot": "20260704-203720",
+  "items": [
+    {
+      "source": "data/workspace/docs/xiaoxie-upgrade-development-flow.md",
+      "backup": "data/workspace/docs/plan_backups/20260704-203720/data/workspace/docs/xiaoxie-upgrade-development-flow.md",
+      "size": 19567,
+      "modified_at": "2026-07-04T14:41:11.071118"
+    },
+    {
+      "source": "docs/data-availability-audit-plan.md",
+      "backup": "data/workspace/docs/plan_backups/20260704-203720/docs/data-availability-audit-plan.md",
+      "size": 3882,
+      "modified_at": "2026-07-04T19:44:22.637892"
+    },
+    {
+      "source": "docs/market-heatmap-plan.md",
+      "backup": "data/workspace/docs/plan_backups/20260704-203720/docs/market-heatmap-plan.md",
+      "size": 3428,
+      "modified_at": "2026-07-04T14:41:11.073404"
+    },
+    {
+      "source": "docs/status-and-debug.md",
+      "backup": "data/workspace/docs/plan_backups/20260704-203720/docs/status-and-debug.md",
+      "size": 3368,
+      "modified_at": "2026-07-04T20:28:52.794564"
+    },
+    {
+      "source": "docs/xiaoxie-3-upgrade-plan.md",
+      "backup": "data/workspace/docs/plan_backups/20260704-203720/docs/xiaoxie-3-upgrade-plan.md",
+      "size": 10515,
+      "modified_at": "2026-07-04T19:39:26.661465"
+    }
+  ]
+}

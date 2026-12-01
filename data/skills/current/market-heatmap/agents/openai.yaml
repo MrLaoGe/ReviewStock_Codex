@@ -1,0 +1,3 @@
+display_name: "小蟹市场云图"
+short_description: "构建和解释小蟹市场云图，用面积、颜色、宽度指标和快照展示 A 股市场结构。"
+default_prompt: "使用 小蟹市场云图，按小蟹 3.0 的中文规则完成任务。"

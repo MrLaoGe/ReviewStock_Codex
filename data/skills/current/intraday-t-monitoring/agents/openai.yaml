@@ -1,0 +1,3 @@
+display_name: "日内分时 T 监控"
+short_description: "监控已有持仓或指定股票的日内 T 条件，当前 3.0 主导航暂缓展示，不执行真实交易。"
+default_prompt: "使用 日内分时 T 监控，按小蟹 3.0 的中文规则完成任务。"

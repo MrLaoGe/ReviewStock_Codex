@@ -1,0 +1,4 @@
+interface:
+  display_name: "市场拥挤度与主线日历"
+  short_description: "维护拥挤度、中等粒度主题日历和正式日K历史，按数据优先级补缺。"
+  default_prompt: "Use $market-crowding-monitor to refresh crowding and the 60-session detailed-theme leadership calendar while preserving official and intraday snapshot boundaries."

@@ -1,0 +1,1029 @@
+{
+  "date": "2026-08-11",
+  "pools": {
+    "hold": [
+      {
+        "name": "中超控股",
+        "code": "002471"
+      },
+      {
+        "name": "国机精工",
+        "code": "002046"
+      }
+    ],
+    "focus": [
+      {
+        "name": "卧龙电驱",
+        "code": "600580"
+      },
+      {
+        "name": "巨化股份",
+        "code": "600160"
+      },
+      {
+        "name": "太极实业",
+        "code": "600667"
+      }
+    ],
+    "watch": [
+      {
+        "name": "东方电气",
+        "code": "600875"
+      },
+      {
+        "name": "航天电子",
+        "code": "600879"
+      },
+      {
+        "name": "中国稀土",
+        "code": "000831"
+      }
+    ],
+    "main": [
+      {
+        "name": "算力",
+        "code": ""
+      },
+      {
+        "name": "数据中心",
+        "code": ""
+      },
+      {
+        "name": "商业航天",
+        "code": ""
+      },
+      {
+        "name": "锂矿",
+        "code": ""
+      },
+      {
+        "name": "CPO",
+        "code": ""
+      },
+      {
+        "name": "光模块",
+        "code": ""
+      },
+      {
+        "name": "电网设备",
+        "code": ""
+      },
+      {
+        "name": "电力",
+        "code": ""
+      },
+      {
+        "name": "军工",
+        "code": ""
+      },
+      {
+        "name": "机器人",
+        "code": ""
+      }
+    ],
+    "reduce": [],
+    "clear": []
+  },
+  "stock_pool_source": "E:\\ReviewStock_Codex\\data\\stock\\review_stock_pool.xlsx",
+  "stock_pool_meta": {
+    "path": "E:\\ReviewStock_Codex\\data\\stock\\review_stock_pool.xlsx",
+    "size": 9306,
+    "mtime": "2026-07-23T16:51:26.936655+08:00",
+    "sha256": "eedd01e9e13651ad6915a16cce140507716e9a18940b8e17da9a1a8895ea47d3"
+  },
+  "positions": {
+    "中超控股": 0.0,
+    "国机精工": 0.0
+  },
+  "name_to_code": {
+    "中超控股": "002471",
+    "国机精工": "002046",
+    "卧龙电驱": "600580",
+    "巨化股份": "600160",
+    "太极实业": "600667",
+    "东方电气": "600875",
+    "航天电子": "600879",
+    "中国稀土": "000831"
+  },
+  "indexes": {
+    "000001.SH": {
+      "name": "上证指数",
+      "date": "2026-08-11",
+      "o": 3950.71,
+      "h": 3966.39,
+      "l": 3942.76,
+      "c": 3964.79,
+      "v": 340337215.0,
+      "a": 692473596147.4,
+      "pc": 3966.59,
+      "pct": -0.04537902833416929,
+      "prev_c": 3966.59,
+      "prev_a": 1166893282353.0,
+      "amount_diff_yi": -4744.196862056,
+      "ma5": 3930.04,
+      "ma7": 3897.448571428572,
+      "ma21": 3867.0023809523796,
+      "ma55": 3983.8838181818182,
+      "ma89": 4023.064943820226,
+      "vol_ratio5": 0.6016975329277824,
+      "vol_ratio10": 0.6068193190382947,
+      "ret3": 1.6521594215903823,
+      "ret5": 3.7284029427462118,
+      "ret10": 3.97212927317927,
+      "ret20": -0.05898470682836887,
+      "high20": 3981.67,
+      "low20": 3741.11,
+      "high60": 4199.53,
+      "low60": 3741.11,
+      "macd_dif": -12.925560123333526,
+      "macd_dea": -36.6288854550416,
+      "macd_hist": 47.406650663416144
+    },
+    "399001.SZ": {
+      "name": "深证成指",
+      "date": "2026-08-11",
+      "o": 14266.44,
+      "h": 14447.1,
+      "l": 14201.29,
+      "c": 14410.34,
+      "v": 418976923.0,
+      "a": 826881326544.3,
+      "pc": 14316.96,
+      "pct": 0.6522334350309134,
+      "prev_c": 14316.96,
+      "prev_a": 1356209535367.0,
+      "amount_diff_yi": -5293.282088227,
+      "ma5": 14258.526000000002,
+      "ma7": 14089.518571428573,
+      "ma21": 14025.807142857144,
+      "ma55": 14970.35654545455,
+      "ma89": 14983.240337078643,
+      "vol_ratio5": 0.5950268949075828,
+      "vol_ratio10": 0.6166411615648163,
+      "ret3": 2.127692748183563,
+      "ret5": 3.778200754588723,
+      "ret10": 6.6667752307974615,
+      "ret20": -3.4474672141197926,
+      "high20": 15041.33,
+      "low20": 13068.56,
+      "high60": 16374.02,
+      "low60": 13068.56,
+      "macd_dif": -202.1805784622993,
+      "macd_dea": -333.85297196796637,
+      "macd_hist": 263.3447870113341
+    },
+    "399006.SZ": {
+      "name": "创业板指",
+      "date": "2026-08-11",
+      "o": 3533.89,
+      "h": 3601.59,
+      "l": 3517.57,
+      "c": 3587.24,
+      "v": 127060229.0,
+      "a": 398282676726.29,
+      "pc": 3537.21,
+      "pct": 1.4143915684960762,
+      "prev_c": 3537.21,
+      "prev_a": 661467082326.0,
+      "amount_diff_yi": -2631.8440559971004,
+      "ma5": 3547.6539999999995,
+      "ma7": 3504.2557142857145,
+      "ma21": 3521.143333333334,
+      "ma55": 3849.3709090909097,
+      "ma89": 3786.675056179776,
+      "vol_ratio5": 0.5595834584510542,
+      "vol_ratio10": 0.5845428841870554,
+      "ret3": 2.0389354754292377,
+      "ret5": 2.816590569709687,
+      "ret10": 7.821089680585969,
+      "ret20": -6.8525163977419705,
+      "high20": 3905.31,
+      "low20": 3158.14,
+      "high60": 4380.41,
+      "low60": 3158.14,
+      "macd_dif": -87.14739635409978,
+      "macd_dea": -122.18964324728722,
+      "macd_hist": 70.08449378637488
+    },
+    "000688.SH": {
+      "name": "科创50",
+      "date": "2026-08-11",
+      "o": 1713.26,
+      "h": 1753.14,
+      "l": 1699.91,
+      "c": 1740.62,
+      "v": 7757538.0,
+      "a": 74074394324.0,
+      "pc": 1737.77,
+      "pct": 0.1640032915748213,
+      "prev_c": 1737.77,
+      "prev_a": 128470941791.0,
+      "amount_diff_yi": -543.96547467,
+      "ma5": 1723.4739999999997,
+      "ma7": 1683.802857142857,
+      "ma21": 1749.8223809523809,
+      "ma55": 1830.3723636363638,
+      "ma89": 1721.4478651685395,
+      "vol_ratio5": 0.6543509880512342,
+      "vol_ratio10": 0.6160828059520924,
+      "ret3": 2.3117751823616084,
+      "ret5": 7.687643841718428,
+      "ret10": 2.7836171670170273,
+      "ret20": -13.39035591845671,
+      "high20": 2028.65,
+      "low20": 1549.74,
+      "high60": 2255.25,
+      "low60": 1549.74,
+      "macd_dif": -49.215987509613115,
+      "macd_dea": -56.01419515082555,
+      "macd_hist": 13.596415282424871
+    }
+  },
+  "stocks": {
+    "002471": {
+      "name": "中超控股",
+      "date": "2026-08-11",
+      "o": 5.8,
+      "h": 5.86,
+      "l": 5.69,
+      "c": 5.85,
+      "v": 375333.0,
+      "a": 216626584.89,
+      "pc": 5.89,
+      "pct": -0.6791171477079749,
+      "prev_c": 5.89,
+      "prev_a": 331668360.0,
+      "amount_diff_yi": -1.1504177511000002,
+      "ma5": 5.814,
+      "ma7": 5.79,
+      "ma21": 5.284285714285714,
+      "ma55": 6.131454545454544,
+      "ma89": 7.097640449438201,
+      "vol_ratio5": 0.4069103852440142,
+      "vol_ratio10": 0.43688213472130055,
+      "ret3": 1.7391304347825987,
+      "ret5": 1.2110726643598468,
+      "ret10": 13.372093023255793,
+      "ret20": 13.372093023255793,
+      "high20": 5.92,
+      "low20": 4.46,
+      "high60": 8.45,
+      "low60": 4.46,
+      "macd_dif": -0.01690307175651018,
+      "macd_dea": -0.16486169516074797,
+      "macd_hist": 0.2959172468084756
+    },
+    "002046": {
+      "name": "国机精工",
+      "date": "2026-08-11",
+      "o": 46.4,
+      "h": 48.18,
+      "l": 45.47,
+      "c": 46.81,
+      "v": 57752.0,
+      "a": 268112847.91,
+      "pc": 46.88,
+      "pct": -0.14931740614334554,
+      "prev_c": 46.88,
+      "prev_a": 553982419.0,
+      "amount_diff_yi": -2.8586957109,
+      "ma5": 46.536,
+      "ma7": 45.392857142857146,
+      "ma21": 48.028571428571425,
+      "ma55": 57.176181818181824,
+      "ma89": 55.046741573033735,
+      "vol_ratio5": 0.45850932071517037,
+      "vol_ratio10": 0.4445504999576633,
+      "ret3": 1.1233527759775486,
+      "ret5": 7.436309387193019,
+      "ret10": -0.6368074718743344,
+      "ret20": -18.97178466332007,
+      "high20": 60.1,
+      "low20": 40.68,
+      "high60": 76.95,
+      "low60": 40.68,
+      "macd_dif": -3.6145991576632497,
+      "macd_dea": -4.2346615330637185,
+      "macd_hist": 1.2401247508009376
+    },
+    "600580": {
+      "name": "卧龙电驱",
+      "date": "2026-08-11",
+      "o": 35.02,
+      "h": 35.79,
+      "l": 34.53,
+      "c": 35.45,
+      "v": 321104.0,
+      "a": 1126342250.0,
+      "pc": 35.45,
+      "pct": 0.0,
+      "prev_c": 35.45,
+      "prev_a": 2403528849.0,
+      "amount_diff_yi": -12.77186599,
+      "ma5": 36.126,
+      "ma7": 35.83,
+      "ma21": 31.820476190476196,
+      "ma55": 34.642727272727285,
+      "ma89": 36.225617977528074,
+      "vol_ratio5": 0.33683026840139263,
+      "vol_ratio10": 0.43604177855572973,
+      "ret3": -2.1529119514214545,
+      "ret5": -0.6167647883375316,
+      "ret10": 22.030981067125644,
+      "ret20": 12.112586970271977,
+      "high20": 39.08,
+      "low20": 27.3,
+      "high60": 46.49,
+      "low60": 27.3,
+      "macd_dif": 0.7209525393379508,
+      "macd_dea": -0.10066879454274327,
+      "macd_hist": 1.643242667761388
+    },
+    "600160": {
+      "name": "巨化股份",
+      "date": "2026-08-11",
+      "o": 44.01,
+      "h": 44.44,
+      "l": 42.96,
+      "c": 43.25,
+      "v": 198634.0,
+      "a": 863189501.0,
+      "pc": 44.26,
+      "pct": -2.2819701762313516,
+      "prev_c": 44.26,
+      "prev_a": 1536748136.0,
+      "amount_diff_yi": -6.73558635,
+      "ma5": 43.546,
+      "ma7": 42.705714285714286,
+      "ma21": 40.83857142857143,
+      "ma55": 42.894545454545465,
+      "ma89": 39.80404494382024,
+      "vol_ratio5": 0.5041651226185702,
+      "vol_ratio10": 0.5173892205586639,
+      "ret3": -1.345802919708039,
+      "ret5": 4.594921402660224,
+      "ret10": 12.513007284079091,
+      "ret20": 0.933488914819125,
+      "high20": 44.5,
+      "low20": 36.78,
+      "high60": 58.0,
+      "low60": 31.62,
+      "macd_dif": -0.055567958251387495,
+      "macd_dea": -0.642113220105896,
+      "macd_hist": 1.173090523709017
+    },
+    "600667": {
+      "name": "太极实业",
+      "date": "2026-08-11",
+      "o": 18.84,
+      "h": 21.2,
+      "l": 18.8,
+      "c": 21.2,
+      "v": 2945587.0,
+      "a": 5930296775.0,
+      "pc": 19.27,
+      "pct": 10.015568240788797,
+      "prev_c": 19.27,
+      "prev_a": 5448581865.0,
+      "amount_diff_yi": 4.8171491,
+      "ma5": 19.524,
+      "ma7": 18.721428571428568,
+      "ma21": 17.987142857142857,
+      "ma55": 19.684727272727276,
+      "ma89": 16.260337078651688,
+      "vol_ratio5": 0.7516695093420918,
+      "vol_ratio10": 0.7539369228748763,
+      "ret3": 10.589462702138741,
+      "ret5": 23.615160349854225,
+      "ret10": 15.405552531301026,
+      "ret20": -6.319045514803356,
+      "high20": 23.88,
+      "low20": 13.65,
+      "high60": 32.1,
+      "low60": 12.14,
+      "macd_dif": -0.3486950337907224,
+      "macd_dea": -0.8080159628399008,
+      "macd_hist": 0.9186418580983569
+    },
+    "600875": {
+      "name": "东方电气",
+      "date": "2026-08-11",
+      "o": 27.07,
+      "h": 27.26,
+      "l": 26.76,
+      "c": 27.17,
+      "v": 190875.0,
+      "a": 516109015.0,
+      "pc": 27.19,
+      "pct": -0.07355645457888249,
+      "prev_c": 27.19,
+      "prev_a": 1264296314.0,
+      "amount_diff_yi": -7.48187299,
+      "ma5": 27.401999999999997,
+      "ma7": 27.34285714285715,
+      "ma21": 26.341428571428576,
+      "ma55": 29.27200000000001,
+      "ma89": 33.09415730337077,
+      "vol_ratio5": 0.27692534020287113,
+      "vol_ratio10": 0.30814271669273874,
+      "ret3": -0.5126327352617976,
+      "ret5": -1.5936254980079556,
+      "ret10": 9.204180064308698,
+      "ret20": -0.7669831994156273,
+      "high20": 28.09,
+      "low20": 24.55,
+      "high60": 39.94,
+      "low60": 24.55,
+      "macd_dif": -0.4059036723278524,
+      "macd_dea": -0.7921374238038613,
+      "macd_hist": 0.7724675029520178
+    },
+    "600879": {
+      "name": "航天电子",
+      "date": "2026-08-11",
+      "o": 15.65,
+      "h": 15.87,
+      "l": 15.29,
+      "c": 15.7,
+      "v": 794817.0,
+      "a": 1239348513.0,
+      "pc": 16.45,
+      "pct": -4.559270516717328,
+      "prev_c": 16.45,
+      "prev_a": 1535464614.0,
+      "amount_diff_yi": -2.96116101,
+      "ma5": 16.1,
+      "ma7": 15.87857142857143,
+      "ma21": 15.66095238095238,
+      "ma55": 18.702181818181817,
+      "ma89": 20.52224719101124,
+      "vol_ratio5": 0.8178172935641995,
+      "vol_ratio10": 0.9029228719512805,
+      "ret3": -2.180685358255463,
+      "ret5": 0.7055805003207238,
+      "ret10": 7.240437158469937,
+      "ret20": -18.69497669601242,
+      "high20": 18.78,
+      "low20": 13.85,
+      "high60": 24.01,
+      "low60": 13.85,
+      "macd_dif": -0.8481782005201861,
+      "macd_dea": -1.1659813237401695,
+      "macd_hist": 0.6356062464399668
+    },
+    "000831": {
+      "name": "中国稀土",
+      "date": "2026-08-11",
+      "o": 57.66,
+      "h": 57.77,
+      "l": 56.33,
+      "c": 57.02,
+      "v": 322430.0,
+      "a": 1836020841.59,
+      "pc": 58.36,
+      "pct": -2.2960932145304924,
+      "prev_c": 58.36,
+      "prev_a": 5192019995.0,
+      "amount_diff_yi": -33.5599915341,
+      "ma5": 55.23199999999999,
+      "ma7": 53.44285714285714,
+      "ma21": 49.5604761904762,
+      "ma55": 52.2278181818182,
+      "ma89": 52.37561797752807,
+      "vol_ratio5": 0.6423095173684334,
+      "vol_ratio10": 0.921582722503362,
+      "ret3": 9.674937487978452,
+      "ret5": 15.988608624898305,
+      "ret10": 21.889696451474983,
+      "ret20": 20.346137610806238,
+      "high20": 58.58,
+      "low20": 44.7,
+      "high60": 66.88,
+      "low60": 44.66,
+      "macd_dif": 1.2009762074298749,
+      "macd_dea": -0.17245150312217056,
+      "macd_hist": 2.7468554211040908
+    }
+  },
+  "intraday": {
+    "002471": {
+      "available": true,
+      "bar_count": 56,
+      "total_volume": 594416.0,
+      "early_volume_share": 40.433131005894865,
+      "midday_volume_share": 42.76449489919518,
+      "tail_volume_share": 16.80237409490996,
+      "first_close": 5.72,
+      "last_close": 5.85,
+      "pct_from_first": 2.2727272727272707,
+      "daily_pct": -0.6791171477079749,
+      "profile": "早盘集中放量试盘"
+    },
+    "002046": {
+      "available": true,
+      "bar_count": 56,
+      "total_volume": 82970.0,
+      "early_volume_share": 41.19561287212245,
+      "midday_volume_share": 50.771363143304804,
+      "tail_volume_share": 8.033023984572738,
+      "first_close": 46.1,
+      "last_close": 46.45,
+      "pct_from_first": 0.759219088937102,
+      "daily_pct": -0.14931740614334554,
+      "profile": "早盘集中放量试盘"
+    },
+    "600580": {
+      "available": true,
+      "bar_count": 56,
+      "total_volume": 906629.0,
+      "early_volume_share": 18.011005604276942,
+      "midday_volume_share": 72.53165296940645,
+      "tail_volume_share": 9.457341426316608,
+      "first_close": 34.69,
+      "last_close": 36.65,
+      "pct_from_first": 5.650043240126834,
+      "daily_pct": 0.0,
+      "profile": "均衡震荡"
+    },
+    "600160": {
+      "available": true,
+      "bar_count": 56,
+      "total_volume": 363887.0,
+      "early_volume_share": 26.121295896803126,
+      "midday_volume_share": 58.8322748545565,
+      "tail_volume_share": 15.046429248640376,
+      "first_close": 44.34,
+      "last_close": 42.22,
+      "pct_from_first": -4.781235904375292,
+      "daily_pct": -2.2819701762313516,
+      "profile": "均衡震荡"
+    },
+    "600667": {
+      "available": true,
+      "bar_count": 56,
+      "total_volume": 3199541.0,
+      "early_volume_share": 54.55257488496006,
+      "midday_volume_share": 41.52661272351253,
+      "tail_volume_share": 3.92081239152741,
+      "first_close": 19.46,
+      "last_close": 21.2,
+      "pct_from_first": 8.941418293936266,
+      "daily_pct": 10.015568240788797,
+      "profile": "早盘集中放量试盘"
+    }
+  },
+  "breadth": {
+    "rise": 0,
+    "fall": 0,
+    "flat": 0,
+    "amount_yi": 0.0,
+    "count": 0,
+    "reported_total": 0,
+    "limit_up_count": 0,
+    "limit_down_count": 0,
+    "available": false,
+    "rows_by_code": {},
+    "source": "东方财富公开行情列表"
+  },
+  "limit_up": {
+    "today_count": 58,
+    "prev_count": 99,
+    "down_count": 1,
+    "today_count_zhitu_pool": 58,
+    "down_count_zhitu_pool": 1,
+    "count_source": "知兔ztgc/dtgc封板池",
+    "strong_count": 161,
+    "amount_yi": 475.60086415,
+    "board_counts": {
+      "影视院线": 2,
+      "通用设备": 2,
+      "汽车零部": 7,
+      "医疗服务": 2,
+      "房地产开": 2,
+      "饮料乳品": 2,
+      "化学制品": 3,
+      "医药商业": 3,
+      "饰品": 1,
+      "塑料": 2,
+      "环境治理": 1,
+      "生物制品": 1,
+      "软件开发": 1,
+      "电力": 3,
+      "装修装饰": 3,
+      "铁路公路": 1,
+      "工程机械": 1,
+      "服装家纺": 2,
+      "游戏Ⅱ": 1,
+      "化学制药": 1,
+      "其他电子": 1,
+      "普钢": 1,
+      "IT服务Ⅱ": 2,
+      "计算机设": 1,
+      "专用设备": 4,
+      "工程咨询": 2,
+      "通信设备": 1,
+      "综合Ⅱ": 1,
+      "自动化设": 1,
+      "造纸": 2,
+      "电网设备": 1
+    },
+    "prev_board_counts": {
+      "影视院线": 2,
+      "电网设备": 6,
+      "元件": 2,
+      "通用设备": 3,
+      "医药商业": 3,
+      "工业金属": 2,
+      "化学制药": 5,
+      "医疗服务": 5,
+      "其他电子": 2,
+      "生物制品": 1,
+      "房地产开": 2,
+      "电力": 4,
+      "汽车零部": 4,
+      "半导体": 2,
+      "化学制品": 5,
+      "食品加工": 1,
+      "其他电源": 1,
+      "养殖业": 1,
+      "农化制品": 2,
+      "环境治理": 2,
+      "油服工程": 1,
+      "工程机械": 2,
+      "化学纤维": 1,
+      "装修建材": 1,
+      "IT服务Ⅱ": 2,
+      "航运港口": 1,
+      "地面兵装": 2,
+      "装修装饰": 1,
+      "饰品": 2,
+      "饲料": 2,
+      "饮料乳品": 3,
+      "纺织制造": 1,
+      "软件开发": 1,
+      "造纸": 2,
+      "多元金融": 1,
+      "酒店餐饮": 1,
+      "文娱用品": 2,
+      "化学原料": 2,
+      "水泥": 1,
+      "光学光电": 1,
+      "塑料": 3,
+      "家居用品": 2,
+      "一般零售": 1,
+      "专用设备": 1,
+      "消费电子": 1,
+      "电池": 1,
+      "贵金属": 1,
+      "专业工程": 1,
+      "小金属": 1,
+      "调味发酵": 1,
+      "航空装备": 1
+    }
+  },
+  "related_lhb": [
+    {
+      "TRADE_DATE": "2026-08-11 00:00:00",
+      "DEAL_AMOUNT_RATIO": 23.771040067651,
+      "BILLBOARD_DEAL_AMT": 1537213852.43,
+      "FREE_MARKET_CAP": 44340694173.6,
+      "EXPLAIN": "普通席位买入，成功率48.55%",
+      "SECUCODE": "600667.SH",
+      "SECURITY_CODE": "600667",
+      "CLOSE_PRICE": 21.2,
+      "CHANGE_RATE": 10.0156,
+      "TURNOVERRATE": 15.2932,
+      "D1_CLOSE_ADJCHRATE": null,
+      "D2_CLOSE_ADJCHRATE": null,
+      "D5_CLOSE_ADJCHRATE": null,
+      "D10_CLOSE_ADJCHRATE": null,
+      "SECURITY_NAME_ABBR": "太极实业",
+      "EXPLANATION": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券",
+      "BILLBOARD_SELL_AMT": 626828683.68,
+      "BILLBOARD_BUY_AMT": 910385168.75,
+      "SECURITY_INNER_CODE": "1000002219",
+      "BILLBOARD_NET_AMT": 283556485.07,
+      "DEAL_NET_RATIO": 4.384837254352,
+      "ACCUM_AMOUNT": 6466750500,
+      "MARKET": "SH",
+      "CHANGE_TYPE": "137001002001001",
+      "TRADE_ID": 100393604,
+      "BUY_SEAT": 11111,
+      "SELL_SEAT": 11111,
+      "BUY_RATIO": 14.077938661001,
+      "SELL_RATIO": 9.69310140665,
+      "TRADE_MARKET": "上交所主板",
+      "D30_CLOSE_ADJCHRATE": null,
+      "D20_CLOSE_ADJCHRATE": null,
+      "TRADE_MARKET_CODE": "069001001001",
+      "BUY_SEAT_NEW": "11111",
+      "SELL_SEAT_NEW": "11111",
+      "SECURITY_TYPE_CODE": "058001001"
+    }
+  ],
+  "related_announcements": [
+    {
+      "art_code": "AN202608111827862590",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "14929311171963",
+          "market_code": "1",
+          "short_name": "太极实业",
+          "stock_code": "600667"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-11 18:22:06:444",
+      "eiTime": "2026-08-11 18:23:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-12 12:00:00",
+      "source_type": "31",
+      "title": "太极实业:2026年度第三期两新科技创新债券发行结果公告",
+      "title_ch": "太极实业:2026年度第三期两新科技创新债券发行结果公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608111827862591",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "14929311171963",
+          "market_code": "1",
+          "short_name": "太极实业",
+          "stock_code": "600667"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004001",
+          "column_name": "高管人员持股变动"
+        },
+        {
+          "column_code": "001002007004003",
+          "column_name": "股东/实际控制人股份减持"
+        }
+      ],
+      "display_time": "2026-08-11 18:22:06:398",
+      "eiTime": "2026-08-11 18:23:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-12 12:00:00",
+      "source_type": "31",
+      "title": "太极实业:董事、高级管理人员提前终止减持计划暨减持股份结果公告",
+      "title_ch": "太极实业:董事、高级管理人员提前终止减持计划暨减持股份结果公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608111827859204",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "31292198068053",
+          "market_code": "1",
+          "short_name": "东方电气",
+          "stock_code": "600875"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-08-11 16:59:09:635",
+      "eiTime": "2026-08-11 16:58:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-12 12:00:00",
+      "source_type": "31",
+      "title": "东方电气:董事会十一届二十次会议决议公告",
+      "title_ch": "东方电气:董事会十一届二十次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608111827858964",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "26044970342102",
+          "market_code": "0",
+          "short_name": "中超控股",
+          "stock_code": "002471"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2026-08-11 16:53:07:395",
+      "eiTime": "2026-08-11 16:54:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-12 12:00:00",
+      "source_type": "331",
+      "title": "中超控股:2026年半年度报告摘要",
+      "title_ch": "中超控股:2026年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608111827858962",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "26044970342102",
+          "market_code": "0",
+          "short_name": "中超控股",
+          "stock_code": "002471"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2026-08-11 16:53:07:340",
+      "eiTime": "2026-08-11 16:53:34:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002471%26fn%3D%E4%B8%AD%E8%B6%85%E6%8E%A7%E8%82%A1%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002471%26fn%3D%E4%B8%AD%E8%B6%85%E6%8E%A7%E8%82%A1%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-12 12:00:00",
+      "source_type": "331",
+      "title": "中超控股:2026年半年度报告",
+      "title_ch": "中超控股:2026年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608111827858959",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "26044970342102",
+          "market_code": "0",
+          "short_name": "中超控股",
+          "stock_code": "002471"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "2026-08-11 16:53:07:340",
+      "eiTime": "2026-08-11 16:54:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-12 12:00:00",
+      "source_type": "331",
+      "title": "中超控股:2026年半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_ch": "中超控股:2026年半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_en": ""
+    }
+  ],
+  "request_stats": {
+    "total_requests": 90,
+    "successful_requests": 34,
+    "failed_requests": 56,
+    "sources": {
+      "zhituapi": 66,
+      "public": 24
+    },
+    "errors": [
+      {
+        "source": "public",
+        "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=m:0+t:6,m:0+t:80,m:1+t:2,m:1+t:23&fields=f12,f14,f2,f3,f4,f5,f6,f15,f16,f17,f18",
+        "error": "RemoteDisconnected('Remote end closed connection without response')"
+      },
+      {
+        "source": "zhituapi",
+        "url": "https://api.zhituapi.com/hs/history/002471/5m/n?st=20260811&et=20260811",
+        "error": "\"<HTTPError 400: 'Bad Request'>\""
+      },
+      {
+        "source": "zhituapi",
+        "url": "https://api.zhituapi.com/hs/history/002471/5m/n?st=20260811&et=20260811",
+        "error": "\"<HTTPError 400: 'Bad Request'>\""
+      },
+      {
+        "source": "zhituapi",
+        "url": "https://api.zhituapi.com/hs/history/002471/5m/n?st=20260811&et=20260811",
+        "error": "\"<HTTPError 400: 'Bad Request'>\""
+      },
+      {
+        "source": "zhituapi",
+        "url": "https://api.zhituapi.com/hs/history/002471/5m/n?st=20260811&et=20260811",
+        "error": "\"<HTTPError 400: 'Bad Request'>\""
+      },
+      {
+        "source": "zhituapi",
+        "url": "https://api.zhituapi.com/hs/history/002471/5m/n?st=20260811&et=20260811",
+        "error": "\"<HTTPError 400: 'Bad Request'>\""
+      },
+      {
+        "source": "zhituapi",
+        "url": "https://api.zhituapi.com/hs/history/002471/5m/n?st=20260811&et=20260811",
+        "error": "\"<HTTPError 400: 'Bad Request'>\""
+      },
+      {
+        "source": "zhituapi",
+        "url": "https://api.zhituapi.com/hs/history/002471/5m/n?st=20260811&et=20260811",
+        "error": "\"<HTTPError 400: 'Bad Request'>\""
+      },
+      {
+        "source": "zhituapi",
+        "url": "https://api.zhituapi.com/hs/history/002471/5m/n?st=20260811&et=20260811",
+        "error": "\"<HTTPError 400: 'Bad Request'>\""
+      },
+      {
+        "source": "zhituapi",
+        "url": "https://api.zhituapi.com/hs/history/002471/5m/n?st=20260811&et=20260811",
+        "error": "\"<HTTPError 400: 'Bad Request'>\""
+      },
+      {
+        "source": "zhituapi",
+        "url": "https://api.zhituapi.com/hs/history/002471/5m/n?st=20260811&et=20260811",
+        "error": "\"<HTTPError 400: 'Bad Request'>\""
+      },
+      {
+        "source": "public",
+        "url": "https://push2.eastmoney.com/api/qt/stock/trends2/get?secid=0.002471&fields1=f1,f2,f3,f4,f5,f6,f7,f8,f9,f10,f11&fields2=f51,f52,f53,f54,f55,f56,f57,f58&iscr=0&iscca=0&ndays=1&ut=fa5fd1943c7b386f172d6893dbfba10b",
+        "error": "RemoteDisconnected('Remote end closed connection without response')"
+      },
+      {
+        "source": "zhituapi",
+        "url": "https://api.zhituapi.com/hs/history/002046/5m/n?st=20260811&et=20260811",
+        "error": "\"<HTTPError 400: 'Bad Request'>\""
+      },
+      {
+        "source": "zhituapi",
+        "url": "https://api.zhituapi.com/hs/history/002046/5m/n?st=20260811&et=20260811",
+        "error": "\"<HTTPError 400: 'Bad Request'>\""
+      },
+      {
+        "source": "zhituapi",
+        "url": "https://api.zhituapi.com/hs/history/002046/5m/n?st=20260811&et=20260811",
+        "error": "\"<HTTPError 400: 'Bad Request'>\""
+      },
+      {
+        "source": "zhituapi",
+        "url": "https://api.zhituapi.com/hs/history/002046/5m/n?st=20260811&et=20260811",
+        "error": "\"<HTTPError 400: 'Bad Request'>\""
+      },
+      {
+        "source": "zhituapi",
+        "url": "https://api.zhituapi.com/hs/history/002046/5m/n?st=20260811&et=20260811",
+        "error": "\"<HTTPError 400: 'Bad Request'>\""
+      },
+      {
+        "source": "zhituapi",
+        "url": "https://api.zhituapi.com/hs/history/002046/5m/n?st=20260811&et=20260811",
+        "error": "\"<HTTPError 400: 'Bad Request'>\""
+      },
+      {
+        "source": "zhituapi",
+        "url": "https://api.zhituapi.com/hs/history/002046/5m/n?st=20260811&et=20260811",
+        "error": "\"<HTTPError 400: 'Bad Request'>\""
+      },
+      {
+        "source": "zhituapi",
+        "url": "https://api.zhituapi.com/hs/history/002046/5m/n?st=20260811&et=20260811",
+        "error": "\"<HTTPError 400: 'Bad Request'>\""
+      }
+    ],
+    "started_at": "2026-08-11T19:20:53.610241+08:00",
+    "ended_at": "2026-08-11T19:21:21.024040+08:00",
+    "duration_seconds": 27.413799,
+    "average_requests_per_minute": 196.9810897059543
+  },
+  "token_counts": {
+    "zhituapi-plus": 1,
+    "zhituapi": 9,
+    "mairuiapi": 2
+  }
+}

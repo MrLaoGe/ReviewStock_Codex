@@ -1,0 +1,10 @@
+{
+  "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_DAILYBILLBOARD_DETAILS&columns=ALL&filter=%28TRADE_DATE%3E%3D%272026-06-09%27%29%28TRADE_DATE%3C%3D%272026-06-09%27%29&pageNumber=1&pageSize=500&sortColumns=TRADE_DATE%2CSECURITY_CODE&sortTypes=-1%2C1&source=WEB&client=WEB",
+  "data": {
+    "version": null,
+    "result": null,
+    "success": false,
+    "message": "返回数据为空",
+    "code": 9201
+  }
+}

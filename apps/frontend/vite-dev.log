@@ -1,0 +1,68 @@
+
+> xiaoxie3-workbench@0.1.0 dev
+> vite --host 127.0.0.1 --port 5173
+
+
+  VITE v6.4.3  ready in 273 ms
+
+  ➜  Local:   http://127.0.0.1:5173/
+  ➜  press h + enter to show help
+16:57:23 [vite] (client) hmr update /src/styles.css
+17:05:08 [vite] (client) hmr update /src/App.tsx, /src/MomIndexPage.tsx
+17:05:30 [vite] (client) hmr update /src/App.tsx
+17:05:42 [vite] (client) hmr update /src/App.tsx
+17:05:55 [vite] (client) hmr update /src/styles.css
+18:32:36 [vite] (client) hmr update /src/styles.css
+18:59:16 [vite] (client) hmr update /src/App.tsx
+19:10:19 [vite] (client) hmr update /src/App.tsx, /src/MomIndexPage.tsx
+19:10:19 [vite] (client) hmr update /src/App.tsx
+19:10:34 [vite] (client) hmr update /src/App.tsx, /src/MomIndexPage.tsx
+19:12:05 [vite] (client) hmr update /src/App.tsx
+19:12:16 [vite] (client) hmr update /src/App.tsx
+19:13:41 [vite] (client) hmr update /src/App.tsx
+19:14:02 [vite] (client) hmr update /src/App.tsx
+19:15:12 [vite] (client) hmr update /src/App.tsx
+19:36:55 [vite] (client) hmr update /src/App.tsx, /src/MomIndexPage.tsx
+19:36:55 [vite] (client) hmr update /src/App.tsx
+19:37:11 [vite] (client) hmr update /src/styles.css
+20:06:48 [vite] (client) hmr update /src/App.tsx
+20:27:23 [vite] (client) hmr update /src/App.tsx
+20:30:48 [vite] (client) hmr update /src/App.tsx
+20:31:08 [vite] (client) hmr update /src/App.tsx
+09:41:37 [vite] (client) hmr update /src/App.tsx
+11:15:08 [vite] (client) hmr update /src/App.tsx
+11:15:08 [vite] (client) hmr update /src/styles.css
+11:19:10 [vite] (client) hmr update /src/App.tsx
+11:19:10 [vite] (client) hmr update /src/styles.css
+16:13:04 [vite] (client) hmr update /src/App.tsx, /src/MomIndexPage.tsx
+16:14:40 [vite] (client) hmr update /src/App.tsx
+16:24:33 [vite] (client) hmr update /src/App.tsx
+16:28:44 [vite] (client) hmr update /src/App.tsx
+16:29:13 [vite] (client) hmr update /src/styles.css
+16:29:35 [vite] (client) hmr update /src/styles.css
+17:08:18 [vite] (client) hmr update /src/App.tsx
+17:08:18 [vite] (client) hmr update /src/styles.css
+15:15:32 [vite] (client) hmr update /src/App.tsx
+15:22:31 [vite] (client) hmr update /src/App.tsx
+15:22:55 [vite] (client) hmr update /src/App.tsx
+15:24:08 [vite] (client) hmr update /src/styles.css
+15:25:30 [vite] (client) hmr update /src/App.tsx
+15:34:04 [vite] (client) hmr update /src/App.tsx
+15:39:39 [vite] (client) hmr update /src/App.tsx
+11:40:56 [vite] (client) hmr update /src/App.tsx, /src/MomIndexPage.tsx
+11:40:56 [vite] (client) hmr update /src/App.tsx
+11:40:56 [vite] (client) hmr update /src/styles.css
+12:09:27 [vite] (client) hmr update /src/styles.css
+19:39:55 [vite] (client) hmr update /src/App.tsx
+19:40:17 [vite] (client) hmr update /src/styles.css
+19:40:39 [vite] (client) hmr update /src/App.tsx
+19:40:55 [vite] (client) hmr update /src/App.tsx
+19:55:37 [vite] (client) hmr update /src/App.tsx
+20:04:13 [vite] (client) hmr update /src/App.tsx
+20:56:52 [vite] (client) hmr update /src/App.tsx, /src/MomIndexPage.tsx
+20:56:52 [vite] (client) hmr update /src/App.tsx
+23:44:47 [vite] (client) hmr update /src/App.tsx, /src/MomIndexPage.tsx
+23:44:47 [vite] (client) hmr update /src/App.tsx
+23:53:46 [vite] vite.config.ts changed, restarting server...
+23:53:46 [vite] server restarted.
+10:51:53 [vite] (client) hmr update /src/App.tsx

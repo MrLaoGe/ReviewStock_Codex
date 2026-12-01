@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>0612 盘前策略 · 盘前策略</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../frontend/styles.css?v=20261015203610">
+</head>
+<body data-page="premarket-detail" data-date="2026-06-12">
+
+
+    <nav class="navbar">
+      <div class="nav-links">
+        <a class="nav-pill" href="../../../index.html#home">概览</a>
+        <a class="nav-pill" href="../../../index.html#calendar">复盘日历</a>
+        <a class="nav-pill" href="../../../index.html#reviews">每日复盘</a>
+        <a class="nav-pill" href="../../../workspace/site/tools/main-uptrend-decision.html">主升决策</a>
+        <a class="nav-pill" href="../../../workspace/site/tools/tail-close-overnight.html">尾盘隔夜法</a>
+      </div>
+    </nav>
+
+  <main class="shell">
+    <section class="hero premarket-hero">
+      <p class="kicker">盘前策略</p>
+      <h1>0612 盘前策略</h1>
+      <p class="subtitle">开盘前建立主线假设、触发条件、失效条件和股票池动作，盘后用于回测预测正确率。</p>
+      <div class="badge-row"><span class="badge primary">主线推演</span><span class="badge">预测命题</span><span class="badge">股票池动作</span><span class="badge">交易纪律</span></div>
+    </section>
+    <article class="article review-modules premarket-article"><section class="review-module premarket-module review-module-group" id="module-premarket-news"><h2>盘前结论与消息变量</h2><div class="module-subsection"><h2>一句话结论</h2><div class="module-body"><p>行情：0612 先看情绪能否从冰点修复，上证 3987 是当前锚，4000/4007-4015 是压力，3928 是支撑。板块：美股芯片强反弹利好 AI硬件，但 A股必须先看涨停扩散和核心承接。</p></div></div><div class="module-subsection"><h2>隔夜重要消息</h2><div class="module-body"><ul>
+<li>交易日确认：上交所公告显示端午节休市为 0619-0621，0612 为周五且不在休市区间，按 A 股交易日处理。</li>
+<li>0611 A股反馈：上证指数收 3987.01，跌 0.16%；深成指跌 0.68%，创业板指跌 1.13%，科创50涨 0.62%。指数没有破 3928，但也没有站回 4000/4007-4015，仍是弱震荡。</li>
+<li>情绪结构：0611 涨停数 69，较 0610 的 71 略降；跌停数升至 32；涨停成交额升至 1043.07 亿。资金集中到半导体、小金属、化学制品，情绪不是全面修复，而是少数方向抱团。</li>
+<li>盘前回测：0611 盘前 raw_accuracy 33%，weighted_accuracy 33%，失败原因集中在 <code>underweighted_emotion_risk</code>、<code>theme_without_capital</code> 和 <code>capital_without_buy_point</code>。今天必须降低主观主线权重，先看情绪指标和核心票收盘位置。</li>
+<li>指数样本调整：证券时报报道，沪深300、中证A500、科创50等逾 10 只重要指数样本调整将于 0612 收市后生效，涉及基金规模接近 9000 亿元，样本变化向硬科技、高端制造倾斜。该消息利好硬科技权重关注度，但也可能带来尾盘调仓扰动。</li>
+<li>政策与科技：0612 早间新闻显示，国常会强调高效组织实施国家重大科技任务，国家数据局召开“完善数据相关规则，赋能人工智能创新发展”座谈会。对 AI、数据要素、算力和半导体是中长期加分，短线仍要看资金确认。</li>
+<li>汽车链监管：工信部、市场监管总局约谈涉嫌非理性竞争的汽车生产企业，汽车链和机器人映射方向不能单纯按题材乐观，要看是否拖累零部件估值预期。</li>
+<li>半导体与光刻胶：鼎龙股份公告 ArF/KrF 光刻胶新增订单；芯联集成拟实施 12 英寸车规级数模混合芯片制造项目。消息对半导体材料、设备和制造链形成催化，但 0611 半导体已连续活跃，0612 防高开兑现。</li>
+<li>SpaceX 与商业航天：早间新闻称 SpaceX IPO 散户订单金额据称超过 1000 亿美元，配售结果基本敲定。对商业航天是叙事强化，但 0611 航天电子、中超控股并未确认承接，A股只按“消息刺激 + 待验证”处理。</li>
+</ul></div></div><div class="module-subsection"><h2>个股消息面</h2><div class="module-body"><ul>
+<li>中超控股 002471：0611 收 7.02，仍低于 MA5/MA21 约 7.58，成交额缩至 4.33 亿。当前仍是破箱风控观察，7.30 是短线修复观察，7.60/MA21 是模式恢复线；没有收回前，不把商业航天消息当买点。</li>
+<li>国机精工 002046：0611 收 57.73，低于 MA5 59.44，仍高于 MA21 55.01，缩量回落。继续按箱体震荡跟踪，55.01 是防线，61.06 是箱体上沿恢复线。</li>
+<li>卧龙电驱 600580：0611 收 34.83，跌 3.28%，创近 20 日低位区域，仍未出现机器人低位外溢。只有放量站回 36/38 区间，才说明资金愿意接低位大市值机器人锚。</li>
+<li>中天科技 600522：0611 收 49.27，仍在 MA21 44.42 上方，但连续缩量回落，趋势未坏但高位抱团降速。0612 如果借美股芯片反弹高开，重点看是否放量站回 50 上方。</li>
+<li>东材科技 601208：0611 收 61.72，仍明显高于 MA21 52.88，属于 AI材料强趋势；但 0611 回落且成交额下降，今日不追急拉，只看回踩不破和高位换手。</li>
+<li>生益电子 688183：0611 收 116.16，略低于 MA21 117.76，仍是 PCB/元器件箱体观察。若半导体和 PCB 同时修复，优先看能否站回 MA21。</li>
+<li>航天电子 600879：0611 收 20.12，低于 MA5/MA21，商业航天叙事增强但个股结构偏弱。只有站回 21.30/21.49，才从题材观察进入资金确认。</li>
+<li>中国稀土 000831：0611 收 53.79，仍在 MA21 上方，小金属 0611 涨停扩散强。资源线可作为轮动观察，但不能替代 AI硬件主线。</li>
+<li>斯达半导 603290、中材科技 002080：0611 分别上涨 1.40%、1.72%，在弱市中相对抗跌。若半导体继续扩散，可提高盯盘优先级。</li>
+</ul></div></div><div class="module-subsection"><h2>美股与外围市场</h2><div class="module-body"><ul>
+<li>美股风险偏好强修复：SPY 涨约 1.72%，QQQ 涨约 3.33%，DIA 涨约 1.82%，IWM 涨约 2.96%。隔夜不是单点反弹，而是成长、小盘和大盘同步回暖。</li>
+<li>半导体显著领涨：SOXX 涨约 8.34%，SMH 涨约 6.76%，英伟达涨约 2.18%，特斯拉涨约 4.58%。映射到 A 股半导体、先进封装、PCB、CPO、光通信和服务器链。</li>
+<li>中概温和修复：KWEB 涨约 0.47%，FXI 涨约 0.43%，对 A 股情绪有温和加分，但不是决定性变量。</li>
+<li>商品分化：USO 跌约 4.09%，GLD 涨约 3.11%。油价回落有助于缓和地缘冲击，黄金走强说明避险资金没有完全撤退，A股不宜把外围修复解释成无风险上攻。</li>
+<li>外围结论：美股半导体强反弹给科技线提供高开理由，但 A 股 0611 已有半导体 8 只涨停、电子化学和小金属扩散，今日更重要的是高开后是否有承接。</li>
+</ul></div></div></section>
+<section class="review-module premarket-module review-module-group" id="module-premarket-prediction"><h2>主线映射与预测命题</h2><div class="module-subsection"><h2>对A股的映射</h2><div class="module-body"><div class="table-wrap"><table><thead><tr><th>映射方向</th><th>置信度</th><th>盘前判断</th><th>今日验证</th></tr></thead><tbody><tr><td>AI硬件 / 光通信 / PCB / CPO</td><td>高</td><td>美股芯片强反弹叠加指数样本向硬科技倾斜，外部映射强；但 A股需防高开兑现</td><td>中天科技能否站回 50，东材科技是否高位换手不破，生益电子能否回 MA21</td></tr><tr><td>半导体 / 光刻胶 / 先进封装</td><td>高</td><td>0611 半导体涨停维持 8 只，隔夜 SOXX/SMH 大涨，0612 是强弱验证日</td><td>半导体涨停是否扩至 10 只以上，斯达半导是否继续抗跌</td></tr><tr><td>商业航天 / 太空经济</td><td>中</td><td>SpaceX IPO 叙事增强，但 A股核心票结构偏弱，只按消息刺激观察</td><td>航天电子 21.30/21.49，中超 7.30/7.60，板块成交额</td></tr><tr><td>机器人 / 电机电驱</td><td>中低</td><td>0611 机器人未主动修复，汽车链竞争约谈压制零部件估值情绪，先看止跌</td><td>国机 MA21 55.01，卧龙 36/38，专用设备/通用设备涨停数</td></tr><tr><td>小金属 / 稀土 / 半导体材料</td><td>中高</td><td>0611 小金属新增 6 只涨停，中国稀土相对抗跌，可能承接硬科技材料逻辑</td><td>中国稀土能否守 MA21，板块是否继续放量扩散</td></tr><tr><td>指数调样 / 硬科技权重</td><td>中</td><td>收市后生效，可能带来尾盘 ETF 调仓和硬科技关注度提升</td><td>14:30 后调入相关硬科技是否异动，指数是否放量</td></tr></tbody></table></div></div></div><div class="module-subsection"><h2>今日主线推演</h2><div class="module-body"><ul>
+<li>强开分支：如果上证直接站回 4000 且冲击 4007-4015，同时跌停数从 32 明显收缩，则指数冰点修复成立，AI硬件和半导体可作为第一观察线。</li>
+<li>高开兑现分支：如果半导体、PCB、CPO 高开后涨停不扩散、核心票冲高回落，则说明外围映射被资金兑现，不追高，等回踩承接。</li>
+<li>弱开反转分支：如果指数低开不破 3928，半导体和 AI硬件核心低开后收回分时均线，则可视为 A股内部承接强于昨日，观察科技线修复。</li>
+<li>资源轮动分支：如果科技高开回落，但小金属、稀土、半导体材料继续放量，则按硬科技材料分支观察，不把它当纯避险。</li>
+<li>商业航天分支：如果 SpaceX 消息刺激航天电子、中超控股高开，但不能站回关键均线，则仍是题材脉冲；只有成交额回补并带动板块扩散，才提高优先级。</li>
+<li>失败分支：如果上证跌破 3928，跌停继续高于 30 只，半导体和 AI硬件高开低走，则今日计划转为防守，拒绝把外围大涨强行映射到 A 股。</li>
+</ul></div></div><div class="module-subsection"><h2>盘前预测命题</h2><div class="module-body"><div class="table-wrap"><table><thead><tr><th>ID</th><th>预测命题</th><th>触发条件</th><th>验证指标</th><th>预期动作</th><th>失效条件</th><th>权重</th></tr></thead><tbody><tr><td>P1</td><td>如果上证站回 4000 并跌停收缩，则冰点修复初步成立</td><td>指数站回 4000，跌停低于 25</td><td>上证收盘、跌停数、成交额</td><td>才提高科技主线观察，不提前追高</td><td>跌破 3928 或跌停仍高于 30</td><td>3</td></tr><tr><td>P2</td><td>如果半导体受美股映射高开后继续扩散，则硬科技主线恢复</td><td>半导体、电子化学、元件高开后涨停扩张</td><td>半导体涨停数、SOXX映射、斯达半导/生益电子收盘</td><td>半导体材料和 PCB 优先观察，拒绝弱后排</td><td>高开低走且涨停低于 8</td><td>3</td></tr><tr><td>P3</td><td>如果 AI硬件核心高开不回落，则趋势抱团降速不退潮</td><td>中天科技、东材科技、生益电子至少两只收在关键位上</td><td>中天 50、东材高位换手、生益 MA21</td><td>主线仍看 AI硬件，但只做确认后的跟随</td><td>三只核心同步放量回落</td><td>3</td></tr><tr><td>P4</td><td>如果商业航天只受 SpaceX 消息冲高，则不升级为主线</td><td>航天电子/中超早盘冲高但关键位未收回</td><td>航天 21.30/21.49，中超 7.30/7.60，板块成交额</td><td>只观察，不用消息替代买点</td><td>放量站回关键位并带动涨停扩散</td><td>2</td></tr><tr><td>P5</td><td>如果机器人低位仍无主动资金，则继续降级观察</td><td>国机弱于 MA5，卧龙低位无放量修复</td><td>国机 55.01/61.06，卧龙 36/38，通用设备涨停</td><td>不提前做低位建仓假设</td><td>国机收回 61.06 且卧龙放量修复</td><td>2</td></tr><tr><td>P6</td><td>如果指数样本调整带来尾盘硬科技异动，则只记录调仓扰动</td><td>14:30 后硬科技权重突然放量</td><td>相关权重成交额、尾盘拉升质量、次日延续性</td><td>不把尾盘调仓当日内买点，留给复盘验证</td><td>全天主动承接而非尾盘突击</td><td>1</td></tr></tbody></table></div></div></div></section>
+<section class="review-module premarket-module review-module-group" id="module-premarket-actions"><h2>股票池动作与纪律</h2><div class="module-subsection"><h2>股票池动作</h2><div class="module-body"><div class="table-wrap"><table><thead><tr><th>股票</th><th>状态</th><th>今日动作</th></tr></thead><tbody><tr><td>中超控股 002471</td><td>持仓观察 / 破箱风控 / 商业航天映射</td><td>7.30 是短线修复观察，7.60/MA21 是模式恢复线。若 SpaceX 消息带动高开但站不回 7.60，仍按弱反抽处理；若继续靠近 6.50-6.70 模型区间，先看止跌承接。</td></tr><tr><td>国机精工 002046</td><td>持仓观察 / 机器人箱体震荡</td><td>55.01 MA21 是防线，61.06 是箱体上沿。只有放量收回 61.06，才恢复突破预期；若跌破 MA21，切换风控观察。</td></tr><tr><td>卧龙电驱 600580</td><td>重点关注 / 机器人低位锚</td><td>34.5-36 是低位观察区。若放量站回 36 并带动机器人扩散，才提高优先级；若继续弱于板块，机器人外溢假设继续降级。</td></tr><tr><td>巨化股份</td><td>重点关注 / 数据待补</td><td>正式股票池代码缺失，仍只观察，不纳入执行动作。</td></tr><tr><td>中天科技 600522</td><td>持续关注 / AI硬件趋势抱团</td><td>50 是短线修复锚，44.42 MA21 是趋势防线。若借美股芯片反弹站回 50 且成交额回补，继续作为 AI硬件强弱锚；若冲高回落，防抱团松动。</td></tr><tr><td>东材科技 601208</td><td>持续关注 / AI材料强趋势</td><td>趋势仍强但不追急拉。若高位缩量换手不破 60，可继续观察；若放量跌破 MA5，短线降速。</td></tr><tr><td>生益电子 688183</td><td>持续关注 / PCB与元器件</td><td>117.76 MA21 是修复线。若半导体和 PCB 共振并站回 MA21，提高观察；否则继续箱体等待。</td></tr><tr><td>航天电子 600879</td><td>持续关注 / 商业航天锚</td><td>21.30/21.49 是修复观察。消息刺激不能替代关键位，站不回则只看题材热度。</td></tr><tr><td>中国稀土 000831</td><td>持续关注 / 资源与小金属轮动</td><td>仍在 MA21 上方，若小金属继续扩散可靠前观察；但不替代 AI硬件主线。</td></tr><tr><td>斯达半导 603290 / 中材科技 002080</td><td>持续关注 / 半导体与材料修复</td><td>若半导体主线扩散，两者可提高盯盘优先级；若只是高开低走，继续等待结构确认。</td></tr><tr><td>东方电气 600875 / 中国长城 000066 / 联德股份 605060</td><td>持续关注 / 弱修复观察</td><td>先看止跌，不做主线动作；只有放量收复关键均线，才重新评估。</td></tr></tbody></table></div></div></div><div class="module-subsection"><h2>交易模式提醒</h2><div class="module-body"><ul>
+<li>今日最容易犯的错：看到美股半导体大涨，就忘记 A 股昨日跌停增加、盘前预测连续低质量。外围只提供高开理由，买点必须来自 A 股承接。</li>
+<li>今日模型纪律：先看跌停是否收缩，再看半导体和 AI硬件是否扩散，最后才看个股关键位。顺序不能反。</li>
+<li>今日对商业航天的纪律：SpaceX 是叙事，不是 A 股买点。航天电子和中超控股站不回关键位，就不升级为主线。</li>
+<li>今日对机器人的纪律：国机精工和卧龙电驱都没有主动修复前，不再预设“低位建仓即将启动”。</li>
+<li>今日对持仓的纪律：中超仍是破箱风控，国机仍是箱体震荡；一个看 7.60，一个看 61.06，没站回前都不是进攻模式。</li>
+<li>今日失效条件：指数跌破 3928、跌停继续高于 30、半导体高开低走、AI硬件核心同步放量回落，则今天以防守和复盘为主。</li>
+<li>今日学习点：外部强映射日更容易误判，真正要训练的是“高开后谁承接，谁兑现，谁只是被消息推一下”。</li>
+</ul></div></div><div class="module-subsection"><h2>今日观察清单</h2><div class="module-body"><ul>
+<li>指数：上证 3987 当前锚，4000/4007-4015 压力，3928 支撑。</li>
+<li>情绪：涨停能否从 69 扩散到 80 以上，跌停能否从 32 收缩到 25 以下。</li>
+<li>半导体：半导体涨停是否继续超过 8，斯达半导、生益电子、电子化学是否承接。</li>
+<li>AI硬件：中天科技 50，东材科技高位换手，PCB/CPO/光通信是否高开不回落。</li>
+<li>商业航天：航天电子 21.30/21.49，中超控股 7.30/7.60，板块成交额。</li>
+<li>机器人：国机精工 55.01/61.06，卧龙电驱 36/38，专用设备和通用设备涨停数。</li>
+<li>尾盘：指数样本调整是否造成硬科技权重异常放量，避免把调仓扰动当趋势确认。</li>
+</ul></div></div><div class="module-subsection"><h2>数据来源</h2><div class="module-body"><ul>
+<li>本地数据：<code>workspace/outputs/daily_reviews/2026-06-11_a_share_review.md</code>、<code>workspace/data/daily_data/2026-06-11/derived/business_summary.json</code>、<code>workspace/outputs/debug_outputs/2026-06-11_premarket_prediction_backtest.md</code>。</li>
+<li>股票池：<code>review_stock_pool.xlsx</code>，经 0611 派生数据确认。</li>
+<li>交易日：上海证券交易所 2026 年端午节休市公告。</li>
+<li>外部行情：0612 盘前美股 ETF 与核心个股行情。</li>
+<li>外部新闻：财联社 0612 早间新闻精选、证券时报指数样本调整报道。</li>
+</ul>
+<p>风险提示：以上内容仅用于复盘、模型验证和交易纪律训练，不构成投资建议或收益承诺；任何交易行为需要自主决策并独立承担风险。</p></div></div></section></article>
+  </main>
+
+    <footer class="footer shell">
+      <div>Generated by <span>爱小蟹</span> · 数据仅用于复盘与策略训练，不构成投资建议</div>
+      <div>ReviewStock Codex</div>
+    </footer>
+  <script src="../backend/review-data.js?v=20261015203610"></script>
+  <script src="../frontend/review-app.js?v=20261015203610"></script>
+</body>
+</html>

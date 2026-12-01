@@ -1,0 +1,64 @@
+{
+  "date": "2026-05-13",
+  "created_at": "2026-05-13T07:12:43.440Z",
+  "source_priority": "zhituapi -> mairuiapi -> public",
+  "indexes": [
+    "000001.SH",
+    "399001.SZ",
+    "399006.SZ",
+    "000688.SH"
+  ],
+  "stocks": [
+    "002471.SZ",
+    "001203.SZ",
+    "600602.SH",
+    "002240.SZ",
+    "000823.SZ",
+    "600343.SH",
+    "000815.SZ",
+    "002335.SZ",
+    "002213.SZ",
+    "600875.SH",
+    "000066.SZ",
+    "605060.SH",
+    "600111.SH",
+    "000831.SZ",
+    "600522.SH",
+    "600166.SH",
+    "002326.SZ",
+    "002261.SZ",
+    "002080.SZ",
+    "603920.SH",
+    "601208.SH",
+    "600152.SH",
+    "600879.SH",
+    "603985.SH",
+    "002487.SZ",
+    "002361.SZ",
+    "002929.SZ"
+  ],
+  "pools": [
+    "ztgc",
+    "ztgc_prev",
+    "dtgc",
+    "qsgc"
+  ],
+  "missing": [],
+  "notes": [
+    "zhituapi for index, stock daily and pools; public supplement for breadth, realtime quotes and one intraday trend."
+  ],
+  "request_stats": {
+    "started_at": "2026-05-13T07:12:32.190Z",
+    "total_requests": 38,
+    "successful_requests": 38,
+    "failed_requests": 0,
+    "sources": {
+      "zhituapi": 35,
+      "public": 3
+    },
+    "errors": [],
+    "ended_at": "2026-05-13T07:12:43.440Z",
+    "duration_seconds": 11.25,
+    "average_requests_per_minute": 202.67
+  }
+}

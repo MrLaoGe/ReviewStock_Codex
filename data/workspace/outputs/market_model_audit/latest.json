@@ -1,0 +1,1800 @@
+{
+  "method_version": "market-risk-opportunity-core-replay-v1",
+  "generated_at": "2026-09-04T23:49:15+08:00",
+  "scope": "按日终可得数据重放周期、全A宽度、强弱池、成交额、ARBR与行业扩散；盘中同刻成交额无法由日线替代。",
+  "diagnostics": {
+    "formal_daily_rows": 1373,
+    "replayed_rows": 1210,
+    "skipped": {
+      "index_history": 163,
+      "index_missing": 0,
+      "breadth": 0
+    },
+    "source_errors": [],
+    "date_range": [
+      "2020-04-03",
+      "2026-09-03"
+    ],
+    "average_coverage": {
+      "bar": 1.0,
+      "pool": 1.0,
+      "match": 0.999815
+    },
+    "index_series": {
+      "000001.SH": {
+        "start": "2020-01-02",
+        "end": "2026-09-04",
+        "rows": 1619
+      },
+      "000688.SH": {
+        "start": "2020-01-02",
+        "end": "2026-09-04",
+        "rows": 1619
+      },
+      "000985.CSI": {
+        "start": "2020-01-02",
+        "end": "2026-09-04",
+        "rows": 1619
+      },
+      "399006.SZ": {
+        "start": "2020-01-02",
+        "end": "2026-09-04",
+        "rows": 1619
+      }
+    },
+    "replay_proxies": [
+      "流动性使用日终成交额同比，非盘中同刻成交额",
+      "行业使用有效区间映射与日终市值权重",
+      "ARBR使用指数OHLC的26日公式"
+    ]
+  },
+  "horizons": {
+    "1": {
+      "risk_vs_negative_return": {
+        "samples": 1210,
+        "ic": -0.024883,
+        "ci95": [
+          -0.078032,
+          0.033807
+        ],
+        "low": -0.037207,
+        "high": -0.033461,
+        "spread": 0.003746
+      },
+      "risk_vs_drawdown": {
+        "samples": 1210,
+        "ic": -0.004089,
+        "ci95": [
+          -0.063708,
+          0.04923
+        ],
+        "low": 0.378957,
+        "high": 0.511097,
+        "spread": 0.13214
+      },
+      "opportunity_vs_return": {
+        "samples": 1210,
+        "ic": -0.004954,
+        "ci95": [
+          -0.058362,
+          0.054129
+        ],
+        "low": -0.036799,
+        "high": 0.053761,
+        "spread": 0.09056
+      },
+      "opportunity_vs_negative_drawdown": {
+        "samples": 1210,
+        "ic": 0.001968,
+        "ci95": [
+          -0.051966,
+          0.056716
+        ],
+        "low": -0.514676,
+        "high": -0.404781,
+        "spread": 0.109895
+      }
+    },
+    "3": {
+      "risk_vs_negative_return": {
+        "samples": 1208,
+        "ic": -0.025468,
+        "ci95": [
+          -0.085646,
+          0.029255
+        ],
+        "low": -0.118819,
+        "high": -0.09998,
+        "spread": 0.018839
+      },
+      "risk_vs_drawdown": {
+        "samples": 1208,
+        "ic": 0.033605,
+        "ci95": [
+          -0.029882,
+          0.096327
+        ],
+        "low": 1.131007,
+        "high": 1.448001,
+        "spread": 0.316994
+      },
+      "opportunity_vs_return": {
+        "samples": 1208,
+        "ic": 0.005427,
+        "ci95": [
+          -0.059753,
+          0.058105
+        ],
+        "low": -0.003841,
+        "high": 0.208044,
+        "spread": 0.211885
+      },
+      "opportunity_vs_negative_drawdown": {
+        "samples": 1208,
+        "ic": 0.040074,
+        "ci95": [
+          -0.022409,
+          0.10407
+        ],
+        "low": -1.425596,
+        "high": -1.222548,
+        "spread": 0.203048
+      }
+    },
+    "5": {
+      "risk_vs_negative_return": {
+        "samples": 1206,
+        "ic": -0.022515,
+        "ci95": [
+          -0.092405,
+          0.043629
+        ],
+        "low": -0.120054,
+        "high": -0.194646,
+        "spread": -0.074592
+      },
+      "risk_vs_drawdown": {
+        "samples": 1206,
+        "ic": 0.057476,
+        "ci95": [
+          -0.011476,
+          0.128833
+        ],
+        "low": 1.749921,
+        "high": 2.180964,
+        "spread": 0.431043
+      },
+      "opportunity_vs_return": {
+        "samples": 1206,
+        "ic": 0.011205,
+        "ci95": [
+          -0.053752,
+          0.076428
+        ],
+        "low": 0.079153,
+        "high": 0.202448,
+        "spread": 0.123295
+      },
+      "opportunity_vs_negative_drawdown": {
+        "samples": 1206,
+        "ic": 0.050501,
+        "ci95": [
+          -0.02386,
+          0.114169
+        ],
+        "low": -2.081825,
+        "high": -1.930467,
+        "spread": 0.151358
+      }
+    },
+    "10": {
+      "risk_vs_negative_return": {
+        "samples": 1202,
+        "ic": 0.000625,
+        "ci95": [
+          -0.079815,
+          0.087118
+        ],
+        "low": -0.278582,
+        "high": -0.426626,
+        "spread": -0.148044
+      },
+      "risk_vs_drawdown": {
+        "samples": 1202,
+        "ic": 0.062821,
+        "ci95": [
+          -0.025119,
+          0.129293
+        ],
+        "low": 2.857713,
+        "high": 3.469691,
+        "spread": 0.611978
+      },
+      "opportunity_vs_return": {
+        "samples": 1202,
+        "ic": 0.039624,
+        "ci95": [
+          -0.041745,
+          0.121819
+        ],
+        "low": 0.233196,
+        "high": 0.26628,
+        "spread": 0.033084
+      },
+      "opportunity_vs_negative_drawdown": {
+        "samples": 1202,
+        "ic": 0.043471,
+        "ci95": [
+          -0.032671,
+          0.109122
+        ],
+        "low": -3.318573,
+        "high": -3.110615,
+        "spread": 0.207958
+      }
+    },
+    "20": {
+      "risk_vs_negative_return": {
+        "samples": 1193,
+        "ic": -0.007593,
+        "ci95": [
+          -0.092909,
+          0.075971
+        ],
+        "low": -0.218151,
+        "high": -0.611055,
+        "spread": -0.392904
+      },
+      "risk_vs_drawdown": {
+        "samples": 1193,
+        "ic": 0.083118,
+        "ci95": [
+          0.012443,
+          0.154792
+        ],
+        "low": 4.696128,
+        "high": 5.770321,
+        "spread": 1.074193
+      },
+      "opportunity_vs_return": {
+        "samples": 1193,
+        "ic": 0.024046,
+        "ci95": [
+          -0.056571,
+          0.1085
+        ],
+        "low": 0.613285,
+        "high": 0.150406,
+        "spread": -0.462879
+      },
+      "opportunity_vs_negative_drawdown": {
+        "samples": 1193,
+        "ic": 0.060105,
+        "ci95": [
+          -0.007975,
+          0.141622
+        ],
+        "low": -5.470403,
+        "high": -4.961744,
+        "spread": 0.508659
+      }
+    }
+  },
+  "lag_profiles": {
+    "risk_vs_negative_return": {
+      "profiles": [
+        {
+          "lag_sessions": 0,
+          "target_horizon": 5,
+          "metric": {
+            "samples": 1206,
+            "ic": -0.022515,
+            "ci95": [
+              -0.098116,
+              0.033011
+            ],
+            "low": -0.120054,
+            "high": -0.194646,
+            "spread": -0.074592
+          }
+        },
+        {
+          "lag_sessions": 1,
+          "target_horizon": 5,
+          "metric": {
+            "samples": 1206,
+            "ic": -0.02923,
+            "ci95": [
+              -0.102356,
+              0.038758
+            ],
+            "low": -0.000865,
+            "high": -0.214588,
+            "spread": -0.213723
+          }
+        },
+        {
+          "lag_sessions": 2,
+          "target_horizon": 5,
+          "metric": {
+            "samples": 1205,
+            "ic": -0.040279,
+            "ci95": [
+              -0.111372,
+              0.027422
+            ],
+            "low": 0.098275,
+            "high": -0.356474,
+            "spread": -0.454749
+          }
+        },
+        {
+          "lag_sessions": 3,
+          "target_horizon": 5,
+          "metric": {
+            "samples": 1204,
+            "ic": -0.014339,
+            "ci95": [
+              -0.086538,
+              0.059185
+            ],
+            "low": 0.012134,
+            "high": -0.284394,
+            "spread": -0.296528
+          }
+        },
+        {
+          "lag_sessions": 4,
+          "target_horizon": 5,
+          "metric": {
+            "samples": 1203,
+            "ic": -0.010121,
+            "ci95": [
+              -0.078919,
+              0.064815
+            ],
+            "low": 0.028179,
+            "high": -0.389146,
+            "spread": -0.417325
+          }
+        },
+        {
+          "lag_sessions": 5,
+          "target_horizon": 5,
+          "metric": {
+            "samples": 1202,
+            "ic": 0.002975,
+            "ci95": [
+              -0.077386,
+              0.079133
+            ],
+            "low": -0.172112,
+            "high": -0.243003,
+            "spread": -0.070891
+          }
+        },
+        {
+          "lag_sessions": 6,
+          "target_horizon": 5,
+          "metric": {
+            "samples": 1201,
+            "ic": 0.011997,
+            "ci95": [
+              -0.061608,
+              0.086018
+            ],
+            "low": -0.180859,
+            "high": -0.251572,
+            "spread": -0.070713
+          }
+        },
+        {
+          "lag_sessions": 7,
+          "target_horizon": 5,
+          "metric": {
+            "samples": 1200,
+            "ic": 0.005,
+            "ci95": [
+              -0.071856,
+              0.078863
+            ],
+            "low": -0.133461,
+            "high": -0.214156,
+            "spread": -0.080695
+          }
+        },
+        {
+          "lag_sessions": 8,
+          "target_horizon": 5,
+          "metric": {
+            "samples": 1199,
+            "ic": -0.010784,
+            "ci95": [
+              -0.080948,
+              0.067054
+            ],
+            "low": -0.037053,
+            "high": -0.231024,
+            "spread": -0.193971
+          }
+        },
+        {
+          "lag_sessions": 9,
+          "target_horizon": 5,
+          "metric": {
+            "samples": 1198,
+            "ic": -0.033921,
+            "ci95": [
+              -0.112945,
+              0.041221
+            ],
+            "low": 0.094259,
+            "high": -0.221818,
+            "spread": -0.316077
+          }
+        },
+        {
+          "lag_sessions": 10,
+          "target_horizon": 5,
+          "metric": {
+            "samples": 1197,
+            "ic": -0.029289,
+            "ci95": [
+              -0.103222,
+              0.039049
+            ],
+            "low": 0.224391,
+            "high": -0.180446,
+            "spread": -0.404837
+          }
+        }
+      ],
+      "best_lag_sessions": 6
+    },
+    "opportunity_vs_return": {
+      "profiles": [
+        {
+          "lag_sessions": 0,
+          "target_horizon": 5,
+          "metric": {
+            "samples": 1206,
+            "ic": 0.011205,
+            "ci95": [
+              -0.061605,
+              0.065309
+            ],
+            "low": 0.079153,
+            "high": 0.202448,
+            "spread": 0.123295
+          }
+        },
+        {
+          "lag_sessions": 1,
+          "target_horizon": 5,
+          "metric": {
+            "samples": 1206,
+            "ic": 0.001699,
+            "ci95": [
+              -0.070587,
+              0.072212
+            ],
+            "low": 0.207007,
+            "high": 0.105492,
+            "spread": -0.101515
+          }
+        },
+        {
+          "lag_sessions": 2,
+          "target_horizon": 5,
+          "metric": {
+            "samples": 1205,
+            "ic": -0.009496,
+            "ci95": [
+              -0.070478,
+              0.058961
+            ],
+            "low": 0.214421,
+            "high": 0.052428,
+            "spread": -0.161993
+          }
+        },
+        {
+          "lag_sessions": 3,
+          "target_horizon": 5,
+          "metric": {
+            "samples": 1204,
+            "ic": 0.011502,
+            "ci95": [
+              -0.056808,
+              0.082433
+            ],
+            "low": 0.172243,
+            "high": -0.003345,
+            "spread": -0.175588
+          }
+        },
+        {
+          "lag_sessions": 4,
+          "target_horizon": 5,
+          "metric": {
+            "samples": 1203,
+            "ic": 0.008879,
+            "ci95": [
+              -0.060874,
+              0.079538
+            ],
+            "low": 0.202557,
+            "high": -0.04739,
+            "spread": -0.249947
+          }
+        },
+        {
+          "lag_sessions": 5,
+          "target_horizon": 5,
+          "metric": {
+            "samples": 1202,
+            "ic": 0.019437,
+            "ci95": [
+              -0.060415,
+              0.096015
+            ],
+            "low": 0.157369,
+            "high": 0.082319,
+            "spread": -0.07505
+          }
+        },
+        {
+          "lag_sessions": 6,
+          "target_horizon": 5,
+          "metric": {
+            "samples": 1201,
+            "ic": 0.03372,
+            "ci95": [
+              -0.03967,
+              0.108853
+            ],
+            "low": 0.149197,
+            "high": 0.084104,
+            "spread": -0.065093
+          }
+        },
+        {
+          "lag_sessions": 7,
+          "target_horizon": 5,
+          "metric": {
+            "samples": 1200,
+            "ic": 0.020025,
+            "ci95": [
+              -0.062453,
+              0.089402
+            ],
+            "low": 0.164972,
+            "high": -0.021319,
+            "spread": -0.186291
+          }
+        },
+        {
+          "lag_sessions": 8,
+          "target_horizon": 5,
+          "metric": {
+            "samples": 1199,
+            "ic": -0.001599,
+            "ci95": [
+              -0.067976,
+              0.075305
+            ],
+            "low": 0.201283,
+            "high": -0.003836,
+            "spread": -0.205119
+          }
+        },
+        {
+          "lag_sessions": 9,
+          "target_horizon": 5,
+          "metric": {
+            "samples": 1198,
+            "ic": -0.029131,
+            "ci95": [
+              -0.104819,
+              0.038897
+            ],
+            "low": 0.328852,
+            "high": -0.179444,
+            "spread": -0.508296
+          }
+        },
+        {
+          "lag_sessions": 10,
+          "target_horizon": 5,
+          "metric": {
+            "samples": 1197,
+            "ic": -0.02426,
+            "ci95": [
+              -0.095151,
+              0.041972
+            ],
+            "low": 0.298372,
+            "high": -0.250824,
+            "spread": -0.549196
+          }
+        }
+      ],
+      "best_lag_sessions": 6
+    }
+  },
+  "five_day_by_year": {
+    "2021": {
+      "samples": 203,
+      "risk_vs_negative_return": {
+        "samples": 203,
+        "ic": -0.18223,
+        "ci95": [
+          -0.327932,
+          -0.05567
+        ],
+        "low": 0.611693,
+        "high": -0.747845,
+        "spread": -1.359538
+      },
+      "risk_vs_drawdown": {
+        "samples": 203,
+        "ic": -0.062634,
+        "ci95": [
+          -0.225489,
+          0.066522
+        ],
+        "low": 1.887557,
+        "high": 1.673845,
+        "spread": -0.213712
+      },
+      "opportunity_vs_return": {
+        "samples": 203,
+        "ic": -0.161124,
+        "ci95": [
+          -0.307852,
+          -0.017931
+        ],
+        "low": 0.852441,
+        "high": -0.57763,
+        "spread": -1.430071
+      },
+      "opportunity_vs_negative_drawdown": {
+        "samples": 203,
+        "ic": -0.076677,
+        "ci95": [
+          -0.213481,
+          0.046332
+        ],
+        "low": -1.435168,
+        "high": -1.971028,
+        "spread": -0.53586
+      }
+    },
+    "2022": {
+      "samples": 214,
+      "risk_vs_negative_return": {
+        "samples": 214,
+        "ic": 0.041755,
+        "ci95": [
+          -0.135259,
+          0.176859
+        ],
+        "low": 0.187412,
+        "high": 0.516087,
+        "spread": 0.328675
+      },
+      "risk_vs_drawdown": {
+        "samples": 214,
+        "ic": 0.14896,
+        "ci95": [
+          -0.014381,
+          0.309354
+        ],
+        "low": 1.761707,
+        "high": 3.084655,
+        "spread": 1.322948
+      },
+      "opportunity_vs_return": {
+        "samples": 214,
+        "ic": 0.082986,
+        "ci95": [
+          -0.069729,
+          0.237128
+        ],
+        "low": -0.549842,
+        "high": 0.211303,
+        "spread": 0.761145
+      },
+      "opportunity_vs_negative_drawdown": {
+        "samples": 214,
+        "ic": 0.163884,
+        "ci95": [
+          -0.005831,
+          0.299634
+        ],
+        "low": -3.082835,
+        "high": -1.566322,
+        "spread": 1.516513
+      }
+    },
+    "2023": {
+      "samples": 227,
+      "risk_vs_negative_return": {
+        "samples": 227,
+        "ic": -0.078604,
+        "ci95": [
+          -0.215173,
+          0.045738
+        ],
+        "low": 0.423434,
+        "high": -0.02412,
+        "spread": -0.447554
+      },
+      "risk_vs_drawdown": {
+        "samples": 227,
+        "ic": 0.020795,
+        "ci95": [
+          -0.114907,
+          0.142337
+        ],
+        "low": 1.483106,
+        "high": 1.455301,
+        "spread": -0.027805
+      },
+      "opportunity_vs_return": {
+        "samples": 227,
+        "ic": -0.077255,
+        "ci95": [
+          -0.204958,
+          0.047838
+        ],
+        "low": 0.080946,
+        "high": -0.513257,
+        "spread": -0.594203
+      },
+      "opportunity_vs_negative_drawdown": {
+        "samples": 227,
+        "ic": -0.001596,
+        "ci95": [
+          -0.127497,
+          0.103516
+        ],
+        "low": -1.443034,
+        "high": -1.480431,
+        "spread": -0.037397
+      }
+    },
+    "2024": {
+      "samples": 226,
+      "risk_vs_negative_return": {
+        "samples": 226,
+        "ic": -0.036302,
+        "ci95": [
+          -0.200186,
+          0.102499
+        ],
+        "low": -0.798828,
+        "high": -0.317555,
+        "spread": 0.481273
+      },
+      "risk_vs_drawdown": {
+        "samples": 226,
+        "ic": -0.080354,
+        "ci95": [
+          -0.240287,
+          0.093461
+        ],
+        "low": 3.142287,
+        "high": 2.344915,
+        "spread": -0.797372
+      },
+      "opportunity_vs_return": {
+        "samples": 226,
+        "ic": 0.039383,
+        "ci95": [
+          -0.137027,
+          0.187715
+        ],
+        "low": -0.012085,
+        "high": 1.383194,
+        "spread": 1.395279
+      },
+      "opportunity_vs_negative_drawdown": {
+        "samples": 226,
+        "ic": -0.053906,
+        "ci95": [
+          -0.239398,
+          0.116064
+        ],
+        "low": -2.176826,
+        "high": -2.896069,
+        "spread": -0.719243
+      }
+    },
+    "2025": {
+      "samples": 199,
+      "risk_vs_negative_return": {
+        "samples": 199,
+        "ic": 0.048961,
+        "ci95": [
+          -0.108682,
+          0.213287
+        ],
+        "low": -0.979795,
+        "high": -0.477385,
+        "spread": 0.50241
+      },
+      "risk_vs_drawdown": {
+        "samples": 199,
+        "ic": 0.098555,
+        "ci95": [
+          -0.104715,
+          0.256941
+        ],
+        "low": 1.109182,
+        "high": 1.687774,
+        "spread": 0.578592
+      },
+      "opportunity_vs_return": {
+        "samples": 199,
+        "ic": 0.084753,
+        "ci95": [
+          -0.099227,
+          0.231067
+        ],
+        "low": 0.163225,
+        "high": 1.098854,
+        "spread": 0.935629
+      },
+      "opportunity_vs_negative_drawdown": {
+        "samples": 199,
+        "ic": 0.123348,
+        "ci95": [
+          -0.035802,
+          0.272779
+        ],
+        "low": -1.780889,
+        "high": -1.085206,
+        "spread": 0.695683
+      }
+    },
+    "2026": {
+      "samples": 137,
+      "risk_vs_negative_return": {
+        "samples": 137,
+        "ic": -0.171339,
+        "ci95": [
+          -0.347319,
+          0.004528
+        ],
+        "low": 0.40939,
+        "high": -1.233154,
+        "spread": -1.642544
+      },
+      "risk_vs_drawdown": {
+        "samples": 137,
+        "ic": 0.038725,
+        "ci95": [
+          -0.147906,
+          0.204065
+        ],
+        "low": 2.045874,
+        "high": 2.611114,
+        "spread": 0.56524
+      },
+      "opportunity_vs_return": {
+        "samples": 137,
+        "ic": -0.162481,
+        "ci95": [
+          -0.333388,
+          -0.001748
+        ],
+        "low": 1.288412,
+        "high": -0.195067,
+        "spread": -1.483479
+      },
+      "opportunity_vs_negative_drawdown": {
+        "samples": 137,
+        "ic": 0.037353,
+        "ci95": [
+          -0.163315,
+          0.187804
+        ],
+        "low": -2.471412,
+        "high": -2.032723,
+        "spread": 0.438689
+      }
+    }
+  },
+  "five_day_feature_screen": {
+    "train_2020_2023": {
+      "risk_cycle": {
+        "vs_return": {
+          "samples": 644,
+          "ic": -0.045763,
+          "spread": -0.461584
+        },
+        "vs_drawdown": {
+          "samples": 644,
+          "ic": 0.096,
+          "spread": 0.498972
+        }
+      },
+      "risk_breadth_tail": {
+        "vs_return": {
+          "samples": 644,
+          "ic": -0.035366,
+          "spread": -0.298443
+        },
+        "vs_drawdown": {
+          "samples": 644,
+          "ic": 0.033313,
+          "spread": 0.198945
+        }
+      },
+      "risk_liquidity": {
+        "vs_return": {
+          "samples": 644,
+          "ic": -0.00064,
+          "spread": 0.092925
+        },
+        "vs_drawdown": {
+          "samples": 644,
+          "ic": 0.025519,
+          "spread": 0.182893
+        }
+      },
+      "risk_emotion": {
+        "vs_return": {
+          "samples": 644,
+          "ic": -0.06508,
+          "spread": -0.411288
+        },
+        "vs_drawdown": {
+          "samples": 644,
+          "ic": 0.015877,
+          "spread": 0.24657
+        }
+      },
+      "risk_industry_structure": {
+        "vs_return": {
+          "samples": 644,
+          "ic": -0.003933,
+          "spread": -0.133075
+        },
+        "vs_drawdown": {
+          "samples": 644,
+          "ic": 0.04557,
+          "spread": 0.238428
+        }
+      },
+      "risk_growth_divergence": {
+        "vs_return": {
+          "samples": 644,
+          "ic": 0.048837,
+          "spread": 0.071843
+        },
+        "vs_drawdown": {
+          "samples": 644,
+          "ic": 0.121592,
+          "spread": 0.589286
+        }
+      },
+      "opportunity_cycle": {
+        "vs_return": {
+          "samples": 644,
+          "ic": -0.001519,
+          "spread": -0.042535
+        },
+        "vs_drawdown": {
+          "samples": 644,
+          "ic": -0.097178,
+          "spread": -0.602543
+        }
+      },
+      "opportunity_breadth": {
+        "vs_return": {
+          "samples": 644,
+          "ic": -0.004461,
+          "spread": -0.124381
+        },
+        "vs_drawdown": {
+          "samples": 644,
+          "ic": -0.045392,
+          "spread": -0.24779
+        }
+      },
+      "opportunity_industry_diffusion": {
+        "vs_return": {
+          "samples": 644,
+          "ic": 0.003412,
+          "spread": -0.062046
+        },
+        "vs_drawdown": {
+          "samples": 644,
+          "ic": -0.03694,
+          "spread": -0.367469
+        }
+      },
+      "opportunity_profit_proxy": {
+        "vs_return": {
+          "samples": 644,
+          "ic": -0.038412,
+          "spread": -0.414692
+        },
+        "vs_drawdown": {
+          "samples": 644,
+          "ic": -0.010604,
+          "spread": -0.155968
+        }
+      },
+      "opportunity_liquidity": {
+        "vs_return": {
+          "samples": 644,
+          "ic": -0.00064,
+          "spread": 0.092925
+        },
+        "vs_drawdown": {
+          "samples": 644,
+          "ic": -0.025519,
+          "spread": -0.182893
+        }
+      },
+      "opportunity_growth_confirmation": {
+        "vs_return": {
+          "samples": 644,
+          "ic": 0.048837,
+          "spread": 0.071843
+        },
+        "vs_drawdown": {
+          "samples": 644,
+          "ic": -0.121592,
+          "spread": -0.589286
+        }
+      }
+    },
+    "validation_2024_2025": {
+      "risk_cycle": {
+        "vs_return": {
+          "samples": 425,
+          "ic": -0.04095,
+          "spread": -1.00962
+        },
+        "vs_drawdown": {
+          "samples": 425,
+          "ic": 0.015648,
+          "spread": 0.119197
+        }
+      },
+      "risk_breadth_tail": {
+        "vs_return": {
+          "samples": 425,
+          "ic": 0.055824,
+          "spread": 0.629025
+        },
+        "vs_drawdown": {
+          "samples": 425,
+          "ic": 0.086547,
+          "spread": 0.310468
+        }
+      },
+      "risk_liquidity": {
+        "vs_return": {
+          "samples": 425,
+          "ic": 0.083943,
+          "spread": 1.08052
+        },
+        "vs_drawdown": {
+          "samples": 425,
+          "ic": 0.031189,
+          "spread": -0.221523
+        }
+      },
+      "risk_emotion": {
+        "vs_return": {
+          "samples": 425,
+          "ic": 0.038544,
+          "spread": 0.765474
+        },
+        "vs_drawdown": {
+          "samples": 425,
+          "ic": 0.020612,
+          "spread": 0.151899
+        }
+      },
+      "risk_industry_structure": {
+        "vs_return": {
+          "samples": 425,
+          "ic": 0.064678,
+          "spread": 1.274421
+        },
+        "vs_drawdown": {
+          "samples": 425,
+          "ic": 0.073454,
+          "spread": 0.276503
+        }
+      },
+      "risk_growth_divergence": {
+        "vs_return": {
+          "samples": 425,
+          "ic": 0.068762,
+          "spread": -0.292568
+        },
+        "vs_drawdown": {
+          "samples": 425,
+          "ic": 0.017026,
+          "spread": 0.184582
+        }
+      },
+      "opportunity_cycle": {
+        "vs_return": {
+          "samples": 425,
+          "ic": 0.08967,
+          "spread": -0.126712
+        },
+        "vs_drawdown": {
+          "samples": 425,
+          "ic": -0.034575,
+          "spread": -0.035721
+        }
+      },
+      "opportunity_breadth": {
+        "vs_return": {
+          "samples": 425,
+          "ic": 0.03932,
+          "spread": 0.694968
+        },
+        "vs_drawdown": {
+          "samples": 425,
+          "ic": -0.054665,
+          "spread": 0.026659
+        }
+      },
+      "opportunity_industry_diffusion": {
+        "vs_return": {
+          "samples": 425,
+          "ic": 0.05639,
+          "spread": 0.291491
+        },
+        "vs_drawdown": {
+          "samples": 425,
+          "ic": -0.065233,
+          "spread": -0.415451
+        }
+      },
+      "opportunity_profit_proxy": {
+        "vs_return": {
+          "samples": 425,
+          "ic": 0.103155,
+          "spread": 1.375124
+        },
+        "vs_drawdown": {
+          "samples": 425,
+          "ic": -0.014037,
+          "spread": -0.222505
+        }
+      },
+      "opportunity_liquidity": {
+        "vs_return": {
+          "samples": 425,
+          "ic": 0.083943,
+          "spread": 1.08052
+        },
+        "vs_drawdown": {
+          "samples": 425,
+          "ic": -0.031189,
+          "spread": 0.221523
+        }
+      },
+      "opportunity_growth_confirmation": {
+        "vs_return": {
+          "samples": 425,
+          "ic": 0.068762,
+          "spread": -0.292568
+        },
+        "vs_drawdown": {
+          "samples": 425,
+          "ic": -0.017026,
+          "spread": -0.184582
+        }
+      }
+    },
+    "test_2026": {
+      "risk_cycle": {
+        "vs_return": {
+          "samples": 137,
+          "ic": -0.209793,
+          "spread": -2.054187
+        },
+        "vs_drawdown": {
+          "samples": 137,
+          "ic": 0.003543,
+          "spread": -0.078981
+        }
+      },
+      "risk_breadth_tail": {
+        "vs_return": {
+          "samples": 137,
+          "ic": -0.037859,
+          "spread": -0.069023
+        },
+        "vs_drawdown": {
+          "samples": 137,
+          "ic": 0.08222,
+          "spread": 0.622405
+        }
+      },
+      "risk_liquidity": {
+        "vs_return": {
+          "samples": 137,
+          "ic": -0.029085,
+          "spread": -0.920328
+        },
+        "vs_drawdown": {
+          "samples": 137,
+          "ic": 0.051645,
+          "spread": -0.155369
+        }
+      },
+      "risk_emotion": {
+        "vs_return": {
+          "samples": 137,
+          "ic": -0.139021,
+          "spread": -0.216204
+        },
+        "vs_drawdown": {
+          "samples": 137,
+          "ic": 0.052453,
+          "spread": 0.994247
+        }
+      },
+      "risk_industry_structure": {
+        "vs_return": {
+          "samples": 137,
+          "ic": -0.055125,
+          "spread": -0.141161
+        },
+        "vs_drawdown": {
+          "samples": 137,
+          "ic": 0.10062,
+          "spread": 0.657943
+        }
+      },
+      "risk_growth_divergence": {
+        "vs_return": {
+          "samples": 137,
+          "ic": -0.305813,
+          "spread": -2.793707
+        },
+        "vs_drawdown": {
+          "samples": 137,
+          "ic": -0.183644,
+          "spread": -1.048077
+        }
+      },
+      "opportunity_cycle": {
+        "vs_return": {
+          "samples": 137,
+          "ic": -0.23308,
+          "spread": -2.069642
+        },
+        "vs_drawdown": {
+          "samples": 137,
+          "ic": 0.013665,
+          "spread": -0.013511
+        }
+      },
+      "opportunity_breadth": {
+        "vs_return": {
+          "samples": 137,
+          "ic": -0.070246,
+          "spread": 0.037099
+        },
+        "vs_drawdown": {
+          "samples": 137,
+          "ic": -0.060675,
+          "spread": -0.564539
+        }
+      },
+      "opportunity_industry_diffusion": {
+        "vs_return": {
+          "samples": 137,
+          "ic": -0.042239,
+          "spread": -0.664374
+        },
+        "vs_drawdown": {
+          "samples": 137,
+          "ic": -0.082976,
+          "spread": 0.273867
+        }
+      },
+      "opportunity_profit_proxy": {
+        "vs_return": {
+          "samples": 137,
+          "ic": -0.172642,
+          "spread": -0.786389
+        },
+        "vs_drawdown": {
+          "samples": 137,
+          "ic": 0.008214,
+          "spread": -0.488062
+        }
+      },
+      "opportunity_liquidity": {
+        "vs_return": {
+          "samples": 137,
+          "ic": -0.029085,
+          "spread": -0.920328
+        },
+        "vs_drawdown": {
+          "samples": 137,
+          "ic": -0.051645,
+          "spread": 0.155369
+        }
+      },
+      "opportunity_growth_confirmation": {
+        "vs_return": {
+          "samples": 137,
+          "ic": -0.305813,
+          "spread": -2.793707
+        },
+        "vs_drawdown": {
+          "samples": 137,
+          "ic": 0.183644,
+          "spread": 1.048077
+        }
+      }
+    }
+  },
+  "variant_evaluations": {
+    "current_core": {
+      "train_2020_2023": {
+        "samples": 644,
+        "risk_vs_negative_return": {
+          "samples": 644,
+          "ic": -0.041612,
+          "ci95": [
+            -0.141119,
+            0.043503
+          ],
+          "low": 0.135055,
+          "high": 0.130293,
+          "spread": -0.004762
+        },
+        "risk_vs_drawdown": {
+          "samples": 644,
+          "ic": 0.072702,
+          "ci95": [
+            -0.022839,
+            0.163309
+          ],
+          "low": 1.574307,
+          "high": 2.223538,
+          "spread": 0.649231
+        },
+        "opportunity_vs_return": {
+          "samples": 644,
+          "ic": -0.010887,
+          "ci95": [
+            -0.099272,
+            0.080738
+          ],
+          "low": -0.032137,
+          "high": -0.162933,
+          "spread": -0.130796
+        },
+        "opportunity_vs_negative_drawdown": {
+          "samples": 644,
+          "ic": 0.06218,
+          "ci95": [
+            -0.035466,
+            0.150074
+          ],
+          "low": -2.061634,
+          "high": -1.627299,
+          "spread": 0.434335
+        }
+      },
+      "validation_2024_2025": {
+        "samples": 425,
+        "risk_vs_negative_return": {
+          "samples": 425,
+          "ic": 0.047089,
+          "ci95": [
+            -0.072889,
+            0.156852
+          ],
+          "low": -0.745404,
+          "high": -0.217021,
+          "spread": 0.528383
+        },
+        "risk_vs_drawdown": {
+          "samples": 425,
+          "ic": 0.057705,
+          "ci95": [
+            -0.073947,
+            0.188548
+          ],
+          "low": 1.927869,
+          "high": 2.086127,
+          "spread": 0.158258
+        },
+        "opportunity_vs_return": {
+          "samples": 425,
+          "ic": 0.096323,
+          "ci95": [
+            -0.020543,
+            0.201347
+          ],
+          "low": -0.05587,
+          "high": 0.998591,
+          "spread": 1.054461
+        },
+        "opportunity_vs_negative_drawdown": {
+          "samples": 425,
+          "ic": 0.061602,
+          "ci95": [
+            -0.074307,
+            0.182719
+          ],
+          "low": -2.123528,
+          "high": -2.093444,
+          "spread": 0.030084
+        }
+      },
+      "test_2026": {
+        "samples": 137,
+        "risk_vs_negative_return": {
+          "samples": 137,
+          "ic": -0.171339,
+          "ci95": [
+            -0.369322,
+            0.027357
+          ],
+          "low": 0.40939,
+          "high": -1.233154,
+          "spread": -1.642544
+        },
+        "risk_vs_drawdown": {
+          "samples": 137,
+          "ic": 0.038725,
+          "ci95": [
+            -0.157624,
+            0.188759
+          ],
+          "low": 2.045874,
+          "high": 2.611114,
+          "spread": 0.56524
+        },
+        "opportunity_vs_return": {
+          "samples": 137,
+          "ic": -0.162481,
+          "ci95": [
+            -0.356703,
+            0.005856
+          ],
+          "low": 1.288412,
+          "high": -0.195067,
+          "spread": -1.483479
+        },
+        "opportunity_vs_negative_drawdown": {
+          "samples": 137,
+          "ic": 0.037353,
+          "ci95": [
+            -0.162143,
+            0.208743
+          ],
+          "low": -2.471412,
+          "high": -2.032723,
+          "spread": 0.438689
+        }
+      }
+    },
+    "fast_cycle_candidate": {
+      "train_2020_2023": {
+        "samples": 644,
+        "risk_vs_negative_return": {
+          "samples": 644,
+          "ic": -0.046914,
+          "ci95": [
+            -0.146644,
+            0.050339
+          ],
+          "low": 0.159624,
+          "high": 0.032972,
+          "spread": -0.126652
+        },
+        "risk_vs_drawdown": {
+          "samples": 644,
+          "ic": 0.068375,
+          "ci95": [
+            -0.029821,
+            0.152846
+          ],
+          "low": 1.58176,
+          "high": 2.136597,
+          "spread": 0.554837
+        },
+        "opportunity_vs_return": {
+          "samples": 644,
+          "ic": -0.014488,
+          "ci95": [
+            -0.109902,
+            0.077445
+          ],
+          "low": -0.067192,
+          "high": -0.159876,
+          "spread": -0.092684
+        },
+        "opportunity_vs_negative_drawdown": {
+          "samples": 644,
+          "ic": 0.060098,
+          "ci95": [
+            -0.034097,
+            0.14609
+          ],
+          "low": -2.074159,
+          "high": -1.633214,
+          "spread": 0.440945
+        }
+      },
+      "validation_2024_2025": {
+        "samples": 425,
+        "risk_vs_negative_return": {
+          "samples": 425,
+          "ic": 0.042475,
+          "ci95": [
+            -0.073129,
+            0.14022
+          ],
+          "low": -0.745404,
+          "high": -0.306649,
+          "spread": 0.438755
+        },
+        "risk_vs_drawdown": {
+          "samples": 425,
+          "ic": 0.059915,
+          "ci95": [
+            -0.068801,
+            0.188949
+          ],
+          "low": 1.927869,
+          "high": 2.084181,
+          "spread": 0.156312
+        },
+        "opportunity_vs_return": {
+          "samples": 425,
+          "ic": 0.093173,
+          "ci95": [
+            -0.014349,
+            0.193859
+          ],
+          "low": -0.10291,
+          "high": 1.0722,
+          "spread": 1.17511
+        },
+        "opportunity_vs_negative_drawdown": {
+          "samples": 425,
+          "ic": 0.062437,
+          "ci95": [
+            -0.057815,
+            0.167922
+          ],
+          "low": -2.139519,
+          "high": -2.057337,
+          "spread": 0.082182
+        }
+      },
+      "test_2026": {
+        "samples": 137,
+        "risk_vs_negative_return": {
+          "samples": 137,
+          "ic": -0.159359,
+          "ci95": [
+            -0.326458,
+            0.002916
+          ],
+          "low": 0.40939,
+          "high": -1.385454,
+          "spread": -1.794844
+        },
+        "risk_vs_drawdown": {
+          "samples": 137,
+          "ic": 0.050292,
+          "ci95": [
+            -0.143099,
+            0.20306
+          ],
+          "low": 2.045874,
+          "high": 2.464628,
+          "spread": 0.418754
+        },
+        "opportunity_vs_return": {
+          "samples": 137,
+          "ic": -0.153887,
+          "ci95": [
+            -0.32056,
+            0.019051
+          ],
+          "low": 1.225013,
+          "high": -0.241594,
+          "spread": -1.466607
+        },
+        "opportunity_vs_negative_drawdown": {
+          "samples": 137,
+          "ic": 0.042874,
+          "ci95": [
+            -0.126961,
+            0.189983
+          ],
+          "low": -2.513021,
+          "high": -2.078558,
+          "spread": 0.434463
+        }
+      }
+    },
+    "early_warning_candidate": {
+      "train_2020_2023": {
+        "samples": 644,
+        "risk_vs_negative_return": {
+          "samples": 644,
+          "ic": -0.028582,
+          "ci95": [
+            -0.120426,
+            0.056402
+          ],
+          "low": 0.16548,
+          "high": -0.051344,
+          "spread": -0.216824
+        },
+        "risk_vs_drawdown": {
+          "samples": 644,
+          "ic": 0.083081,
+          "ci95": [
+            -0.003328,
+            0.156005
+          ],
+          "low": 1.589001,
+          "high": 2.09137,
+          "spread": 0.502369
+        },
+        "opportunity_vs_return": {
+          "samples": 644,
+          "ic": -0.012786,
+          "ci95": [
+            -0.104866,
+            0.079296
+          ],
+          "low": -0.03248,
+          "high": -0.195717,
+          "spread": -0.163237
+        },
+        "opportunity_vs_negative_drawdown": {
+          "samples": 644,
+          "ic": 0.061999,
+          "ci95": [
+            -0.031113,
+            0.147343
+          ],
+          "low": -2.088207,
+          "high": -1.639241,
+          "spread": 0.448966
+        }
+      },
+      "validation_2024_2025": {
+        "samples": 425,
+        "risk_vs_negative_return": {
+          "samples": 425,
+          "ic": 0.051676,
+          "ci95": [
+            -0.052136,
+            0.139057
+          ],
+          "low": -1.333287,
+          "high": -0.180807,
+          "spread": 1.15248
+        },
+        "risk_vs_drawdown": {
+          "samples": 425,
+          "ic": 0.098246,
+          "ci95": [
+            -0.011846,
+            0.201637
+          ],
+          "low": 1.767371,
+          "high": 2.193492,
+          "spread": 0.426121
+        },
+        "opportunity_vs_return": {
+          "samples": 425,
+          "ic": 0.092119,
+          "ci95": [
+            -0.014424,
+            0.190475
+          ],
+          "low": 0.01923,
+          "high": 1.204165,
+          "spread": 1.184935
+        },
+        "opportunity_vs_negative_drawdown": {
+          "samples": 425,
+          "ic": 0.059906,
+          "ci95": [
+            -0.06099,
+            0.167268
+          ],
+          "low": -2.061654,
+          "high": -2.008642,
+          "spread": 0.053012
+        }
+      },
+      "test_2026": {
+        "samples": 137,
+        "risk_vs_negative_return": {
+          "samples": 137,
+          "ic": -0.094919,
+          "ci95": [
+            -0.26629,
+            0.044078
+          ],
+          "low": 0.37187,
+          "high": -0.684701,
+          "spread": -1.056571
+        },
+        "risk_vs_drawdown": {
+          "samples": 137,
+          "ic": 0.063129,
+          "ci95": [
+            -0.115445,
+            0.20761
+          ],
+          "low": 2.242369,
+          "high": 2.541448,
+          "spread": 0.299079
+        },
+        "opportunity_vs_return": {
+          "samples": 137,
+          "ic": -0.153105,
+          "ci95": [
+            -0.317874,
+            0.019782
+          ],
+          "low": 1.225013,
+          "high": -0.195067,
+          "spread": -1.42008
+        },
+        "opportunity_vs_negative_drawdown": {
+          "samples": 137,
+          "ic": 0.040562,
+          "ci95": [
+            -0.131234,
+            0.193018
+          ],
+          "low": -2.513021,
+          "high": -2.032723,
+          "spread": 0.480298
+        }
+      }
+    }
+  },
+  "conclusion": {
+    "five_day_directional_ci_pass": false,
+    "fast_cycle_candidate_pass": false,
+    "model_change_allowed": false,
+    "reason": "当前核心方向检验未通过，快速响应候选也未在验证集和2026独立样本同时通过；且完整实时模型尚无足量同口径历史快照，不改写实时总权重或建议仓位。"
+  },
+  "summary": {
+    "method_version": "market-risk-opportunity-core-replay-v1",
+    "status": "中期风险参考",
+    "replayed_rows": 1210,
+    "risk_reference_horizon_days": 20,
+    "risk_drawdown_ic": 0.083118,
+    "risk_drawdown_ci95": [
+      0.012443,
+      0.154792
+    ],
+    "risk_conclusion": "日终重放中，风险指数与未来20日最大回撤呈弱正相关（IC 0.083，95% CI [0.012, 0.155]），仅适合作为中期风险暴露参考。",
+    "opportunity_conclusion": "机遇指数对未来1、3、5、10、20日收益均未通过Bootstrap方向检验，不能作为短线收益预测或单独加仓依据。",
+    "position_conclusion": "建议仓位尚未完成同口径、含交易成本的持仓回测；只能作为宏观情景下的风险预算参考，不能当作短线买卖点。"
+  }
+}

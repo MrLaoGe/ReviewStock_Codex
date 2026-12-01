@@ -1,0 +1,7 @@
+interface:
+  display_name: "小蟹市场情绪与仓位"
+  short_description: "维护大盘周期、题材状态、风险机遇与仓位模型"
+  default_prompt: "使用 $market-emotion-indicator 检查市场情绪、大盘阶段、题材结构状态、风险机遇指数与建议仓位。"
+
+policy:
+  allow_implicit_invocation: true

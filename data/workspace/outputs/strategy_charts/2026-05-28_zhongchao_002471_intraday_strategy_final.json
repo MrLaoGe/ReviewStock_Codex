@@ -1,0 +1,31 @@
+{
+  "stock": "中超控股",
+  "code": "002471",
+  "date": "2026-05-28",
+  "time": "14:14",
+  "current": 7.36,
+  "pct": -1.4725568942436373,
+  "amountYi": 3.48443956,
+  "high": {
+    "time": "09:59",
+    "price": 7.42,
+    "volume": 140428,
+    "amount": 103083235.36
+  },
+  "low": {
+    "time": "13:13",
+    "price": 7.21,
+    "volume": 357907,
+    "amount": 262148889.06
+  },
+  "avg": 7.315164370994119,
+  "prevClose": 7.47,
+  "ma5": 7.784000000000001,
+  "ma7": 7.791428571428573,
+  "ma21": 8.241904761904763,
+  "ma55": 8.626727272727273,
+  "priceMin": 7.05,
+  "priceMax": 8.35,
+  "rows": 196,
+  "output": "E:\\ReviewStock_Codex\\strategy_charts\\2026-05-28_zhongchao_002471_intraday_strategy_final.svg"
+}

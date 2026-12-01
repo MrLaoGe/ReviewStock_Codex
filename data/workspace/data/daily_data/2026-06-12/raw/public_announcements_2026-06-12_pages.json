@@ -1,0 +1,3074 @@
+{
+  "pages": [
+    {
+      "url": "https://np-anotice-stock.eastmoney.com/api/security/ann?page_size=100&page_index=1&ann_type=SHA%2CCYB%2CSZA%2CBJA%2CINV&client_source=web&f_node=0",
+      "items": [
+        {
+          "art_code": "AN202606151823559734",
+          "codes": [
+            {
+              "ann_type": "INV",
+              "inner_code": "41570774817162",
+              "market_code": "0",
+              "short_name": "皖能电力",
+              "stock_code": "000543"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "050003",
+              "column_name": "调研活动"
+            }
+          ],
+          "display_time": "2026-06-15 10:00:58:079",
+          "eiTime": "2026-06-15 10:00:22:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "324",
+          "title": "皖能电力:000543皖能电力投资者关系管理信息2026-05",
+          "title_ch": "皖能电力:000543皖能电力投资者关系管理信息2026-05",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606151823559168",
+          "codes": [
+            {
+              "ann_type": "INV",
+              "inner_code": "40637182329830",
+              "market_code": "0",
+              "short_name": "华宝股份",
+              "stock_code": "300741"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "050003",
+              "column_name": "调研活动"
+            }
+          ],
+          "display_time": "2026-06-15 09:39:09:834",
+          "eiTime": "2026-06-15 09:38:32:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "324",
+          "title": "华宝股份:300741华宝股份投资者关系管理信息20260615",
+          "title_ch": "华宝股份:300741华宝股份投资者关系管理信息20260615",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606151823558696",
+          "codes": [
+            {
+              "ann_type": "INV",
+              "inner_code": "42178200904790",
+              "market_code": "0",
+              "short_name": "华信新材",
+              "stock_code": "300717"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "050003",
+              "column_name": "调研活动"
+            }
+          ],
+          "display_time": "2026-06-15 09:13:03:786",
+          "eiTime": "2026-06-15 09:12:27:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "324",
+          "title": "华信新材:300717华信新材投资者关系管理信息20260615",
+          "title_ch": "华信新材:300717华信新材投资者关系管理信息20260615",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606151823558721",
+          "codes": [
+            {
+              "ann_type": "INV",
+              "inner_code": "16433457369478",
+              "market_code": "0",
+              "short_name": "好想你",
+              "stock_code": "002582"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "050003",
+              "column_name": "调研活动"
+            }
+          ],
+          "display_time": "2026-06-15 09:10:33:851",
+          "eiTime": "2026-06-15 09:10:23:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "324",
+          "title": "好想你:002582好想你投资者关系管理信息20260615",
+          "title_ch": "好想你:002582好想你投资者关系管理信息20260615",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606151823558626",
+          "codes": [
+            {
+              "ann_type": "INV",
+              "inner_code": "10470324747994",
+              "market_code": "0",
+              "short_name": "万兴科技",
+              "stock_code": "300624"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "050003",
+              "column_name": "调研活动"
+            }
+          ],
+          "display_time": "2026-06-15 09:06:09:778",
+          "eiTime": "2026-06-15 09:05:32:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "324",
+          "title": "万兴科技:2026年6月12日投资者关系活动记录表",
+          "title_ch": "万兴科技:2026年6月12日投资者关系活动记录表",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606151823557834",
+          "codes": [
+            {
+              "ann_type": "INV",
+              "inner_code": "43817606988714",
+              "market_code": "0",
+              "short_name": "潍柴动力",
+              "stock_code": "000338"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "050003",
+              "column_name": "调研活动"
+            }
+          ],
+          "display_time": "2026-06-15 08:55:00:823",
+          "eiTime": "2026-06-15 08:54:25:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "324",
+          "title": "潍柴动力:2026年6月12日投资者关系活动记录表",
+          "title_ch": "潍柴动力:2026年6月12日投资者关系活动记录表",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606151823557238",
+          "codes": [
+            {
+              "ann_type": "KZZ,Bond",
+              "inner_code": "43818548097738",
+              "market_code": "0",
+              "short_name": "安克转债",
+              "stock_code": "123257"
+            },
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "23100161211706",
+              "market_code": "0",
+              "short_name": "安克创新",
+              "stock_code": "300866"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002008",
+              "column_name": "其他"
+            },
+            {
+              "column_code": "003014",
+              "column_name": "其它"
+            }
+          ],
+          "display_time": "2026-06-15 07:59:13:415",
+          "eiTime": "2026-06-15 08:00:18:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "333",
+          "title": "安克创新:关于香港联交所审议公司发行H股的公告",
+          "title_ch": "安克创新:关于香港联交所审议公司发行H股的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551815",
+          "codes": [
+            {
+              "ann_type": "A,SHA",
+              "inner_code": "29245296777243",
+              "market_code": "1",
+              "short_name": "ST美克",
+              "stock_code": "600337"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002003001002",
+              "column_name": "召开股东大会通知"
+            }
+          ],
+          "display_time": "2026-06-14 17:41:59:406",
+          "eiTime": "2026-06-14 17:43:05:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "31",
+          "title": "ST美克:美克国际家居用品股份有限公司关于召开2026年第二次临时股东会的通知",
+          "title_ch": "ST美克:美克国际家居用品股份有限公司关于召开2026年第二次临时股东会的通知",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551816",
+          "codes": [
+            {
+              "ann_type": "A,SHA",
+              "inner_code": "29245296777243",
+              "market_code": "1",
+              "short_name": "ST美克",
+              "stock_code": "600337"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002009",
+              "column_name": "董事会决议公告"
+            }
+          ],
+          "display_time": "2026-06-14 17:41:59:399",
+          "eiTime": "2026-06-14 17:43:05:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "31",
+          "title": "ST美克:美克国际家居用品股份有限公司第八届董事会第四十三次会议决议公告",
+          "title_ch": "ST美克:美克国际家居用品股份有限公司第八届董事会第四十三次会议决议公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551814",
+          "codes": [
+            {
+              "ann_type": "A,SHA",
+              "inner_code": "19768882923797",
+              "market_code": "1",
+              "short_name": "必得科技",
+              "stock_code": "605298"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002007003005",
+              "column_name": "股权转让"
+            }
+          ],
+          "display_time": "2026-06-14 17:41:40:726",
+          "eiTime": "2026-06-14 17:42:10:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "31",
+          "title": "必得科技:江苏必得科技股份有限公司关于公司股东协议转让股份的公告",
+          "title_ch": "必得科技:江苏必得科技股份有限公司关于公司股东协议转让股份的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551705",
+          "codes": [
+            {
+              "ann_type": "A,SHA",
+              "inner_code": "30163259975621",
+              "market_code": "1",
+              "short_name": "三星电气",
+              "stock_code": "601567"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002008",
+              "column_name": "其他"
+            }
+          ],
+          "display_time": "2026-06-14 17:23:02:475",
+          "eiTime": "2026-06-14 17:24:10:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "31",
+          "title": "三星电气:三星电气关于向香港联交所递交H股发行上市的申请并刊发申请资料的公告",
+          "title_ch": "三星电气:三星电气关于向香港联交所递交H股发行上市的申请并刊发申请资料的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551242",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "21858800576278",
+              "market_code": "0",
+              "short_name": "友邦吊顶",
+              "stock_code": "002718"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003003002",
+              "column_name": "议事规则/实施细则"
+            }
+          ],
+          "display_time": "2026-06-14 16:43:17:583",
+          "eiTime": "2026-06-14 16:43:45:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "友邦吊顶:总经理工作细则(2026年修订)",
+          "title_ch": "友邦吊顶:总经理工作细则(2026年修订)",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551248",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "21858800576278",
+              "market_code": "0",
+              "short_name": "友邦吊顶",
+              "stock_code": "002718"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003003002",
+              "column_name": "议事规则/实施细则"
+            }
+          ],
+          "display_time": "2026-06-14 16:43:17:436",
+          "eiTime": "2026-06-14 16:44:09:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "友邦吊顶:董事会审计委员会工作细则(2026年修订)",
+          "title_ch": "友邦吊顶:董事会审计委员会工作细则(2026年修订)",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551254",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "21858800576278",
+              "market_code": "0",
+              "short_name": "友邦吊顶",
+              "stock_code": "002718"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003003001",
+              "column_name": "管理办法/制度"
+            }
+          ],
+          "display_time": "2026-06-14 16:43:17:516",
+          "eiTime": "2026-06-14 16:44:09:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "友邦吊顶:对外投资管理制度(2026年修订)",
+          "title_ch": "友邦吊顶:对外投资管理制度(2026年修订)",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551253",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "21858800576278",
+              "market_code": "0",
+              "short_name": "友邦吊顶",
+              "stock_code": "002718"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003003001",
+              "column_name": "管理办法/制度"
+            }
+          ],
+          "display_time": "2026-06-14 16:43:17:436",
+          "eiTime": "2026-06-14 16:44:09:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "友邦吊顶:董事、高级管理人员离职管理制度(2026年修订)",
+          "title_ch": "友邦吊顶:董事、高级管理人员离职管理制度(2026年修订)",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551246",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "21858800576278",
+              "market_code": "0",
+              "short_name": "友邦吊顶",
+              "stock_code": "002718"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003003001",
+              "column_name": "管理办法/制度"
+            }
+          ],
+          "display_time": "2026-06-14 16:43:17:436",
+          "eiTime": "2026-06-14 16:43:45:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "友邦吊顶:募集资金使用管理制度(2026年修订)",
+          "title_ch": "友邦吊顶:募集资金使用管理制度(2026年修订)",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551250",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "21858800576278",
+              "market_code": "0",
+              "short_name": "友邦吊顶",
+              "stock_code": "002718"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003003001",
+              "column_name": "管理办法/制度"
+            }
+          ],
+          "display_time": "2026-06-14 16:43:17:436",
+          "eiTime": "2026-06-14 16:43:45:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "友邦吊顶:内幕信息知情人登记管理制度(2026年修订)",
+          "title_ch": "友邦吊顶:内幕信息知情人登记管理制度(2026年修订)",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551238",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "21858800576278",
+              "market_code": "0",
+              "short_name": "友邦吊顶",
+              "stock_code": "002718"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003003001",
+              "column_name": "管理办法/制度"
+            }
+          ],
+          "display_time": "2026-06-14 16:43:17:435",
+          "eiTime": "2026-06-14 16:43:45:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "友邦吊顶:防范控股股东及关联方占用公司资金专项管理制度",
+          "title_ch": "友邦吊顶:防范控股股东及关联方占用公司资金专项管理制度",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551251",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "21858800576278",
+              "market_code": "0",
+              "short_name": "友邦吊顶",
+              "stock_code": "002718"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003003002",
+              "column_name": "议事规则/实施细则"
+            }
+          ],
+          "display_time": "2026-06-14 16:43:17:393",
+          "eiTime": "2026-06-14 16:44:09:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "友邦吊顶:董事会薪酬与考核委员会工作细则(2026年修订)",
+          "title_ch": "友邦吊顶:董事会薪酬与考核委员会工作细则(2026年修订)",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551256",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "21858800576278",
+              "market_code": "0",
+              "short_name": "友邦吊顶",
+              "stock_code": "002718"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003003001",
+              "column_name": "管理办法/制度"
+            }
+          ],
+          "display_time": "2026-06-14 16:43:17:393",
+          "eiTime": "2026-06-14 16:44:09:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "友邦吊顶:董事、高级管理人员薪酬管理制度(2026年修订)",
+          "title_ch": "友邦吊顶:董事、高级管理人员薪酬管理制度(2026年修订)",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551258",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "21858800576278",
+              "market_code": "0",
+              "short_name": "友邦吊顶",
+              "stock_code": "002718"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003003001",
+              "column_name": "管理办法/制度"
+            }
+          ],
+          "display_time": "2026-06-14 16:43:17:428",
+          "eiTime": "2026-06-14 16:44:09:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "友邦吊顶:重大信息内部报告制度(2026年修订)",
+          "title_ch": "友邦吊顶:重大信息内部报告制度(2026年修订)",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551237",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "21858800576278",
+              "market_code": "0",
+              "short_name": "友邦吊顶",
+              "stock_code": "002718"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003003002",
+              "column_name": "议事规则/实施细则"
+            }
+          ],
+          "display_time": "2026-06-14 16:43:17:404",
+          "eiTime": "2026-06-14 16:44:09:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "友邦吊顶:董事会提名委员会工作细则(2026年修订)",
+          "title_ch": "友邦吊顶:董事会提名委员会工作细则(2026年修订)",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551245",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "21858800576278",
+              "market_code": "0",
+              "short_name": "友邦吊顶",
+              "stock_code": "002718"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002003001002",
+              "column_name": "召开股东大会通知"
+            }
+          ],
+          "display_time": "2026-06-14 16:43:17:436",
+          "eiTime": "2026-06-14 16:43:45:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "友邦吊顶:关于召开2026年第三次临时股东会的通知",
+          "title_ch": "友邦吊顶:关于召开2026年第三次临时股东会的通知",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551249",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "21858800576278",
+              "market_code": "0",
+              "short_name": "友邦吊顶",
+              "stock_code": "002718"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003003002",
+              "column_name": "议事规则/实施细则"
+            }
+          ],
+          "display_time": "2026-06-14 16:43:17:436",
+          "eiTime": "2026-06-14 16:44:09:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "友邦吊顶:股东会累积投票制实施细则(2026年修订)",
+          "title_ch": "友邦吊顶:股东会累积投票制实施细则(2026年修订)",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551257",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "21858800576278",
+              "market_code": "0",
+              "short_name": "友邦吊顶",
+              "stock_code": "002718"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002008",
+              "column_name": "其他"
+            }
+          ],
+          "display_time": "2026-06-14 16:43:17:428",
+          "eiTime": "2026-06-14 16:44:09:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "友邦吊顶:关于购买董事、高级管理人员责任险的公告",
+          "title_ch": "友邦吊顶:关于购买董事、高级管理人员责任险的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551239",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "21858800576278",
+              "market_code": "0",
+              "short_name": "友邦吊顶",
+              "stock_code": "002718"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003003001",
+              "column_name": "管理办法/制度"
+            }
+          ],
+          "display_time": "2026-06-14 16:43:17:427",
+          "eiTime": "2026-06-14 16:44:09:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "友邦吊顶:对外担保管理制度(2026年修订)",
+          "title_ch": "友邦吊顶:对外担保管理制度(2026年修订)",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551247",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "21858800576278",
+              "market_code": "0",
+              "short_name": "友邦吊顶",
+              "stock_code": "002718"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003003002",
+              "column_name": "议事规则/实施细则"
+            }
+          ],
+          "display_time": "2026-06-14 16:43:17:435",
+          "eiTime": "2026-06-14 16:44:09:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "友邦吊顶:董事会秘书工作细则(2026年修订)",
+          "title_ch": "友邦吊顶:董事会秘书工作细则(2026年修订)",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551255",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "21858800576278",
+              "market_code": "0",
+              "short_name": "友邦吊顶",
+              "stock_code": "002718"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002009",
+              "column_name": "董事会决议公告"
+            }
+          ],
+          "display_time": "2026-06-14 16:43:17:427",
+          "eiTime": "2026-06-14 16:43:45:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "友邦吊顶:第七届董事会第二次会议决议公告",
+          "title_ch": "友邦吊顶:第七届董事会第二次会议决议公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551240",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "21858800576278",
+              "market_code": "0",
+              "short_name": "友邦吊顶",
+              "stock_code": "002718"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003003002",
+              "column_name": "议事规则/实施细则"
+            }
+          ],
+          "display_time": "2026-06-14 16:43:17:427",
+          "eiTime": "2026-06-14 16:44:09:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "友邦吊顶:董事会战略委员会工作细则(2026年修订)",
+          "title_ch": "友邦吊顶:董事会战略委员会工作细则(2026年修订)",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551241",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "21858800576278",
+              "market_code": "0",
+              "short_name": "友邦吊顶",
+              "stock_code": "002718"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003003001",
+              "column_name": "管理办法/制度"
+            }
+          ],
+          "display_time": "2026-06-14 16:43:17:405",
+          "eiTime": "2026-06-14 16:43:45:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "友邦吊顶:信息披露管理制度(2026年修订)",
+          "title_ch": "友邦吊顶:信息披露管理制度(2026年修订)",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551243",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "21858800576278",
+              "market_code": "0",
+              "short_name": "友邦吊顶",
+              "stock_code": "002718"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003003001",
+              "column_name": "管理办法/制度"
+            }
+          ],
+          "display_time": "2026-06-14 16:43:17:428",
+          "eiTime": "2026-06-14 16:44:09:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "友邦吊顶:舆情管理制度(2026年修订)",
+          "title_ch": "友邦吊顶:舆情管理制度(2026年修订)",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551252",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "21858800576278",
+              "market_code": "0",
+              "short_name": "友邦吊顶",
+              "stock_code": "002718"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003003001",
+              "column_name": "管理办法/制度"
+            }
+          ],
+          "display_time": "2026-06-14 16:43:17:404",
+          "eiTime": "2026-06-14 16:44:09:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "友邦吊顶:关联交易管理制度(2026年修订)",
+          "title_ch": "友邦吊顶:关联交易管理制度(2026年修订)",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551244",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "21858800576278",
+              "market_code": "0",
+              "short_name": "友邦吊顶",
+              "stock_code": "002718"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003003001",
+              "column_name": "管理办法/制度"
+            }
+          ],
+          "display_time": "2026-06-14 16:43:17:392",
+          "eiTime": "2026-06-14 16:43:45:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "友邦吊顶:董事、高级管理人员所持公司股份及其变动管理办法(2026年修订)",
+          "title_ch": "友邦吊顶:董事、高级管理人员所持公司股份及其变动管理办法(2026年修订)",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551206",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "44355677237002",
+              "market_code": "0",
+              "short_name": "贝瑞基因",
+              "stock_code": "000710"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002005002",
+              "column_name": "高管人员任职变动"
+            }
+          ],
+          "display_time": "2026-06-14 16:39:09:425",
+          "eiTime": "2026-06-14 16:40:12:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "贝瑞基因:关于提名非独立董事候选人的公告",
+          "title_ch": "贝瑞基因:关于提名非独立董事候选人的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551204",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "12111581368406",
+              "market_code": "0",
+              "short_name": "东莞控股",
+              "stock_code": "000828"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003003001",
+              "column_name": "管理办法/制度"
+            }
+          ],
+          "display_time": "2026-06-14 16:39:09:451",
+          "eiTime": "2026-06-14 16:40:12:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "东莞控股:公司债券募集资金管理制度",
+          "title_ch": "东莞控股:公司债券募集资金管理制度",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551205",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "44355677237002",
+              "market_code": "0",
+              "short_name": "贝瑞基因",
+              "stock_code": "000710"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002005001008002",
+              "column_name": "审计机构变更"
+            }
+          ],
+          "display_time": "2026-06-14 16:39:09:425",
+          "eiTime": "2026-06-14 16:40:12:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "贝瑞基因:关于聘请2026年度审计机构的公告",
+          "title_ch": "贝瑞基因:关于聘请2026年度审计机构的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551209",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "44355677237002",
+              "market_code": "0",
+              "short_name": "贝瑞基因",
+              "stock_code": "000710"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002003001002",
+              "column_name": "召开股东大会通知"
+            }
+          ],
+          "display_time": "2026-06-14 16:39:09:425",
+          "eiTime": "2026-06-14 16:39:37:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "贝瑞基因:关于召开2026年第一次临时股东会的通知",
+          "title_ch": "贝瑞基因:关于召开2026年第一次临时股东会的通知",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551203",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "44355677237002",
+              "market_code": "0",
+              "short_name": "贝瑞基因",
+              "stock_code": "000710"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002005002",
+              "column_name": "高管人员任职变动"
+            },
+            {
+              "column_code": "001002009",
+              "column_name": "董事会决议公告"
+            }
+          ],
+          "display_time": "2026-06-14 16:39:09:426",
+          "eiTime": "2026-06-14 16:40:12:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "贝瑞基因:第十届董事会第二十三次会议决议公告",
+          "title_ch": "贝瑞基因:第十届董事会第二十三次会议决议公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551201",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "44355677237002",
+              "market_code": "0",
+              "short_name": "贝瑞基因",
+              "stock_code": "000710"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002008",
+              "column_name": "其他"
+            }
+          ],
+          "display_time": "2026-06-14 16:39:09:426",
+          "eiTime": "2026-06-14 16:40:12:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "贝瑞基因:关于将前次股东会未获通过提案再次提交股东会审议的说明公告",
+          "title_ch": "贝瑞基因:关于将前次股东会未获通过提案再次提交股东会审议的说明公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551200",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "12111581368406",
+              "market_code": "0",
+              "short_name": "东莞控股",
+              "stock_code": "000828"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002009",
+              "column_name": "董事会决议公告"
+            }
+          ],
+          "display_time": "2026-06-14 16:39:09:444",
+          "eiTime": "2026-06-14 16:40:12:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "东莞控股:第九届董事会第三次会议决议公告",
+          "title_ch": "东莞控股:第九届董事会第三次会议决议公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551207",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "12111581368406",
+              "market_code": "0",
+              "short_name": "东莞控股",
+              "stock_code": "000828"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003003001",
+              "column_name": "管理办法/制度"
+            }
+          ],
+          "display_time": "2026-06-14 16:39:09:403",
+          "eiTime": "2026-06-14 16:40:12:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "东莞控股:公司董事、高级管理人员薪酬管理制度",
+          "title_ch": "东莞控股:公司董事、高级管理人员薪酬管理制度",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551202",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "12111581368406",
+              "market_code": "0",
+              "short_name": "东莞控股",
+              "stock_code": "000828"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002003001002",
+              "column_name": "召开股东大会通知"
+            }
+          ],
+          "display_time": "2026-06-14 16:39:09:403",
+          "eiTime": "2026-06-14 16:40:12:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "东莞控股:关于召开2026年第二次临时股东会的通知",
+          "title_ch": "东莞控股:关于召开2026年第二次临时股东会的通知",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551208",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "44355677237002",
+              "market_code": "0",
+              "short_name": "贝瑞基因",
+              "stock_code": "000710"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003003001",
+              "column_name": "管理办法/制度"
+            }
+          ],
+          "display_time": "2026-06-14 16:39:09:298",
+          "eiTime": "2026-06-14 16:39:37:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "贝瑞基因:董事、高级管理人员绩效考核与薪酬激励制度",
+          "title_ch": "贝瑞基因:董事、高级管理人员绩效考核与薪酬激励制度",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551192",
+          "codes": [
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "34302403601782",
+              "market_code": "0",
+              "short_name": "天亿马",
+              "stock_code": "301178"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002003001002",
+              "column_name": "召开股东大会通知"
+            }
+          ],
+          "display_time": "2026-06-14 16:37:11:514",
+          "eiTime": "2026-06-14 16:37:37:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "333",
+          "title": "天亿马:广东天亿马信息产业股份有限公司关于召开2026年第二次临时股东会的通知",
+          "title_ch": "天亿马:广东天亿马信息产业股份有限公司关于召开2026年第二次临时股东会的通知",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551195",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "27418804596678",
+              "market_code": "0",
+              "short_name": "宝武镁业",
+              "stock_code": "002182"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002003001002",
+              "column_name": "召开股东大会通知"
+            }
+          ],
+          "display_time": "2026-06-14 16:37:11:515",
+          "eiTime": "2026-06-14 16:37:37:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "宝武镁业:关于召开2026年第一次临时股东会的通知",
+          "title_ch": "宝武镁业:关于召开2026年第一次临时股东会的通知",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551194",
+          "codes": [
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "34302403601782",
+              "market_code": "0",
+              "short_name": "天亿马",
+              "stock_code": "301178"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003003001",
+              "column_name": "管理办法/制度"
+            }
+          ],
+          "display_time": "2026-06-14 16:37:11:516",
+          "eiTime": "2026-06-14 16:38:11:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "333",
+          "title": "天亿马:广东天亿马信息产业股份有限公司董事、高级管理人员薪酬与考核管理制度",
+          "title_ch": "天亿马:广东天亿马信息产业股份有限公司董事、高级管理人员薪酬与考核管理制度",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551196",
+          "codes": [
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "34302403601782",
+              "market_code": "0",
+              "short_name": "天亿马",
+              "stock_code": "301178"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002009",
+              "column_name": "董事会决议公告"
+            }
+          ],
+          "display_time": "2026-06-14 16:37:11:515",
+          "eiTime": "2026-06-14 16:38:15:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "333",
+          "title": "天亿马:第四届董事会第八次会议决议公告",
+          "title_ch": "天亿马:第四届董事会第八次会议决议公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551193",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "27418804596678",
+              "market_code": "0",
+              "short_name": "宝武镁业",
+              "stock_code": "002182"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002009",
+              "column_name": "董事会决议公告"
+            }
+          ],
+          "display_time": "2026-06-14 16:37:11:510",
+          "eiTime": "2026-06-14 16:38:15:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "宝武镁业:第七届董事会第十六次会议决议公告",
+          "title_ch": "宝武镁业:第七届董事会第十六次会议决议公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551197",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "27418804596678",
+              "market_code": "0",
+              "short_name": "宝武镁业",
+              "stock_code": "002182"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003003001",
+              "column_name": "管理办法/制度"
+            }
+          ],
+          "display_time": "2026-06-14 16:37:11:511",
+          "eiTime": "2026-06-14 16:37:37:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "宝武镁业:宝武镁业董事及高级管理人员薪酬管理制度(2026年6月)",
+          "title_ch": "宝武镁业:宝武镁业董事及高级管理人员薪酬管理制度(2026年6月)",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551131",
+          "codes": [
+            {
+              "ann_type": "KZZ,Bond",
+              "inner_code": "34817226354966",
+              "market_code": "0",
+              "short_name": "阳谷转债",
+              "stock_code": "123211"
+            },
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "20107844729638",
+              "market_code": "0",
+              "short_name": "阳谷华泰",
+              "stock_code": "300121"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002006016",
+              "column_name": "重大事故损失"
+            },
+            {
+              "column_code": "003014",
+              "column_name": "其它"
+            }
+          ],
+          "display_time": "2026-06-14 16:29:11:416",
+          "eiTime": "2026-06-14 16:30:06:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "333",
+          "title": "阳谷华泰:关于公司发生安全事故的公告",
+          "title_ch": "阳谷华泰:关于公司发生安全事故的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551097",
+          "codes": [
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "44974410838586",
+              "market_code": "0",
+              "short_name": "辰安科技",
+              "stock_code": "300523"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002009",
+              "column_name": "董事会决议公告"
+            }
+          ],
+          "display_time": "2026-06-14 16:23:20:730",
+          "eiTime": "2026-06-14 16:24:30:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "333",
+          "title": "辰安科技:第四届董事会第二十六次会议决议公告",
+          "title_ch": "辰安科技:第四届董事会第二十六次会议决议公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551098",
+          "codes": [
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "44974410838586",
+              "market_code": "0",
+              "short_name": "辰安科技",
+              "stock_code": "300523"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002008",
+              "column_name": "其他"
+            }
+          ],
+          "display_time": "2026-06-14 16:23:20:722",
+          "eiTime": "2026-06-14 16:24:14:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "333",
+          "title": "辰安科技:关于2026年度董事、高级管理人员薪酬方案的公告",
+          "title_ch": "辰安科技:关于2026年度董事、高级管理人员薪酬方案的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551100",
+          "codes": [
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "44974410838586",
+              "market_code": "0",
+              "short_name": "辰安科技",
+              "stock_code": "300523"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002003001002",
+              "column_name": "召开股东大会通知"
+            }
+          ],
+          "display_time": "2026-06-14 16:23:20:752",
+          "eiTime": "2026-06-14 16:23:56:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "333",
+          "title": "辰安科技:关于召开2026年第二次临时股东会的通知",
+          "title_ch": "辰安科技:关于召开2026年第二次临时股东会的通知",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551099",
+          "codes": [
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "44974410838586",
+              "market_code": "0",
+              "short_name": "辰安科技",
+              "stock_code": "300523"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003003001",
+              "column_name": "管理办法/制度"
+            }
+          ],
+          "display_time": "2026-06-14 16:23:20:724",
+          "eiTime": "2026-06-14 16:24:14:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "333",
+          "title": "辰安科技:董事、高级管理人员薪酬管理制度(2026年6月)",
+          "title_ch": "辰安科技:董事、高级管理人员薪酬管理制度(2026年6月)",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551062",
+          "codes": [
+            {
+              "ann_type": "A,SHA",
+              "inner_code": "11566712219035",
+              "market_code": "1",
+              "short_name": "ST中路",
+              "stock_code": "600818"
+            },
+            {
+              "ann_type": "B,SHB",
+              "inner_code": "45137205837365",
+              "market_code": "1",
+              "short_name": "ST中路B",
+              "stock_code": "900915"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002002005",
+              "column_name": "权益变动报告书"
+            }
+          ],
+          "display_time": "2026-06-14 16:20:15:510",
+          "eiTime": "2026-06-14 16:19:48:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "31",
+          "title": "ST中路:关于持股5%以上股东权益变动触及1%刻度的提示性公告",
+          "title_ch": "ST中路:关于持股5%以上股东权益变动触及1%刻度的提示性公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551044",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "39182636403686",
+              "market_code": "0",
+              "short_name": "富奥股份",
+              "stock_code": "000030"
+            },
+            {
+              "ann_type": "B,SZB",
+              "inner_code": "30819271635654",
+              "market_code": "0",
+              "short_name": "富奥B",
+              "stock_code": "200030"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002009",
+              "column_name": "董事会决议公告"
+            }
+          ],
+          "display_time": "2026-06-14 16:17:12:586",
+          "eiTime": "2026-06-14 16:16:39:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "富奥股份:董事会决议公告",
+          "title_ch": "富奥股份:董事会决议公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551041",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "39182636403686",
+              "market_code": "0",
+              "short_name": "富奥股份",
+              "stock_code": "000030"
+            },
+            {
+              "ann_type": "B,SZB",
+              "inner_code": "30819271635654",
+              "market_code": "0",
+              "short_name": "富奥B",
+              "stock_code": "200030"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002006011003",
+              "column_name": "提供/对外担保公告"
+            }
+          ],
+          "display_time": "2026-06-14 16:17:12:592",
+          "eiTime": "2026-06-14 16:16:39:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "富奥股份:对外担保公告",
+          "title_ch": "富奥股份:对外担保公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551042",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "39182636403686",
+              "market_code": "0",
+              "short_name": "富奥股份",
+              "stock_code": "000030"
+            },
+            {
+              "ann_type": "B,SZB",
+              "inner_code": "30819271635654",
+              "market_code": "0",
+              "short_name": "富奥B",
+              "stock_code": "200030"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002003001002",
+              "column_name": "召开股东大会通知"
+            }
+          ],
+          "display_time": "2026-06-14 16:17:12:582",
+          "eiTime": "2026-06-14 16:16:39:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "富奥股份:关于召开2026年第三次临时股东会的通知",
+          "title_ch": "富奥股份:关于召开2026年第三次临时股东会的通知",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551043",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "48780942960886",
+              "market_code": "0",
+              "short_name": "中色股份",
+              "stock_code": "000758"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002008",
+              "column_name": "其他"
+            }
+          ],
+          "display_time": "2026-06-14 16:15:32:394",
+          "eiTime": "2026-06-14 16:16:39:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "中色股份:关于控股子公司赤峰中色白音诺尔矿业有限公司投资165万吨年铅锌矿采选扩建项目的进展公告",
+          "title_ch": "中色股份:关于控股子公司赤峰中色白音诺尔矿业有限公司投资165万吨年铅锌矿采选扩建项目的进展公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551005",
+          "codes": [
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "45617958003994",
+              "market_code": "0",
+              "short_name": "神思电子",
+              "stock_code": "300479"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003003001",
+              "column_name": "管理办法/制度"
+            }
+          ],
+          "display_time": "2026-06-14 16:13:10:157",
+          "eiTime": "2026-06-14 16:13:40:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "333",
+          "title": "神思电子:薪酬管理制度",
+          "title_ch": "神思电子:薪酬管理制度",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551009",
+          "codes": [
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "45617958003994",
+              "market_code": "0",
+              "short_name": "神思电子",
+              "stock_code": "300479"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002009",
+              "column_name": "董事会决议公告"
+            }
+          ],
+          "display_time": "2026-06-14 16:13:10:157",
+          "eiTime": "2026-06-14 16:14:10:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "333",
+          "title": "神思电子:第五届董事会2026年第五次会议决议的公告",
+          "title_ch": "神思电子:第五届董事会2026年第五次会议决议的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551008",
+          "codes": [
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "15993479139094",
+              "market_code": "0",
+              "short_name": "英搏尔",
+              "stock_code": "300681"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002007003005",
+              "column_name": "股权转让"
+            }
+          ],
+          "display_time": "2026-06-14 16:13:10:157",
+          "eiTime": "2026-06-14 16:14:10:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "333",
+          "title": "英搏尔:关于全资子公司股权转让完成的公告",
+          "title_ch": "英搏尔:关于全资子公司股权转让完成的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551010",
+          "codes": [
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "45617958003994",
+              "market_code": "0",
+              "short_name": "神思电子",
+              "stock_code": "300479"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002003001002",
+              "column_name": "召开股东大会通知"
+            }
+          ],
+          "display_time": "2026-06-14 16:13:09:598",
+          "eiTime": "2026-06-14 16:13:40:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "333",
+          "title": "神思电子:关于召开2026年第二次临时股东会的通知",
+          "title_ch": "神思电子:关于召开2026年第二次临时股东会的通知",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551007",
+          "codes": [
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "29530408423894",
+              "market_code": "0",
+              "short_name": "匠心家居",
+              "stock_code": "301061"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002008",
+              "column_name": "其他"
+            }
+          ],
+          "display_time": "2026-06-14 16:13:09:543",
+          "eiTime": "2026-06-14 16:14:10:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "333",
+          "title": "匠心家居:关于举办2025年度暨2026年第一季度网上业绩说明会的公告",
+          "title_ch": "匠心家居:关于举办2025年度暨2026年第一季度网上业绩说明会的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823551006",
+          "codes": [
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "45617958003994",
+              "market_code": "0",
+              "short_name": "神思电子",
+              "stock_code": "300479"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003003002",
+              "column_name": "议事规则/实施细则"
+            }
+          ],
+          "display_time": "2026-06-14 16:13:09:371",
+          "eiTime": "2026-06-14 16:14:10:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "333",
+          "title": "神思电子:董事会秘书工作细则",
+          "title_ch": "神思电子:董事会秘书工作细则",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823550817",
+          "codes": [
+            {
+              "ann_type": "A,KCB,SHA",
+              "inner_code": "41964639253211",
+              "market_code": "1",
+              "short_name": "百奥泰",
+              "stock_code": "688177"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002008",
+              "column_name": "其他"
+            }
+          ],
+          "display_time": "2026-06-14 15:46:02:357",
+          "eiTime": "2026-06-14 15:47:03:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "313",
+          "title": "百奥泰:百奥泰关于永和工厂EUGMP检查情况的公告",
+          "title_ch": "百奥泰:百奥泰关于永和工厂EUGMP检查情况的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823550788",
+          "codes": [
+            {
+              "ann_type": "A,SHA",
+              "inner_code": "17301770458299",
+              "market_code": "1",
+              "short_name": "北京人力",
+              "stock_code": "600861"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002005002",
+              "column_name": "高管人员任职变动"
+            },
+            {
+              "column_code": "001002009",
+              "column_name": "董事会决议公告"
+            }
+          ],
+          "display_time": "2026-06-14 15:43:30:687",
+          "eiTime": "2026-06-14 15:44:26:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "31",
+          "title": "北京人力:北京人力第十届董事会第二十六次会议决议公告",
+          "title_ch": "北京人力:北京人力第十届董事会第二十六次会议决议公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823550791",
+          "codes": [
+            {
+              "ann_type": "A,SHA",
+              "inner_code": "17301770458299",
+              "market_code": "1",
+              "short_name": "北京人力",
+              "stock_code": "600861"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002003001002",
+              "column_name": "召开股东大会通知"
+            }
+          ],
+          "display_time": "2026-06-14 15:43:30:643",
+          "eiTime": "2026-06-14 15:43:53:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "31",
+          "title": "北京人力:北京人力关于召开2026年第一次临时股东会的通知",
+          "title_ch": "北京人力:北京人力关于召开2026年第一次临时股东会的通知",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823550789",
+          "codes": [
+            {
+              "ann_type": "A,SHA",
+              "inner_code": "17301770458299",
+              "market_code": "1",
+              "short_name": "北京人力",
+              "stock_code": "600861"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003003001",
+              "column_name": "管理办法/制度"
+            }
+          ],
+          "display_time": "2026-06-14 15:43:30:643",
+          "eiTime": "2026-06-14 15:44:26:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "31",
+          "title": "北京人力:北京人力董事及高级管理人员薪酬管理制度",
+          "title_ch": "北京人力:北京人力董事及高级管理人员薪酬管理制度",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823550790",
+          "codes": [
+            {
+              "ann_type": "A,SHA",
+              "inner_code": "17301770458299",
+              "market_code": "1",
+              "short_name": "北京人力",
+              "stock_code": "600861"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002005002",
+              "column_name": "高管人员任职变动"
+            }
+          ],
+          "display_time": "2026-06-14 15:43:30:610",
+          "eiTime": "2026-06-14 15:44:26:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "31",
+          "title": "北京人力:北京人力董事辞职暨选举董事的公告",
+          "title_ch": "北京人力:北京人力董事辞职暨选举董事的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823550783",
+          "codes": [
+            {
+              "ann_type": "A,SHA",
+              "inner_code": "30945570920725",
+              "market_code": "1",
+              "short_name": "森林包装",
+              "stock_code": "605500"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003001001002",
+              "column_name": "独立董事提名人声明"
+            }
+          ],
+          "display_time": "2026-06-14 15:41:29:434",
+          "eiTime": "2026-06-14 15:41:37:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "31",
+          "title": "森林包装:独立董事提名人声明与承诺(林加连)",
+          "title_ch": "森林包装:独立董事提名人声明与承诺(林加连)",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823550781",
+          "codes": [
+            {
+              "ann_type": "A,SHA",
+              "inner_code": "30945570920725",
+              "market_code": "1",
+              "short_name": "森林包装",
+              "stock_code": "605500"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002005002",
+              "column_name": "高管人员任职变动"
+            },
+            {
+              "column_code": "001002009",
+              "column_name": "董事会决议公告"
+            }
+          ],
+          "display_time": "2026-06-14 15:41:20:656",
+          "eiTime": "2026-06-14 15:41:52:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "31",
+          "title": "森林包装:森林包装集团股份有限公司第三届董事会第二十次会议决议公告",
+          "title_ch": "森林包装:森林包装集团股份有限公司第三届董事会第二十次会议决议公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823550780",
+          "codes": [
+            {
+              "ann_type": "A,SHA",
+              "inner_code": "30945570920725",
+              "market_code": "1",
+              "short_name": "森林包装",
+              "stock_code": "605500"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003001001002",
+              "column_name": "独立董事提名人声明"
+            }
+          ],
+          "display_time": "2026-06-14 15:41:20:651",
+          "eiTime": "2026-06-14 15:41:37:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "31",
+          "title": "森林包装:独立董事提名人声明与承诺(林启法)",
+          "title_ch": "森林包装:独立董事提名人声明与承诺(林启法)",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823550779",
+          "codes": [
+            {
+              "ann_type": "A,SHA",
+              "inner_code": "30945570920725",
+              "market_code": "1",
+              "short_name": "森林包装",
+              "stock_code": "605500"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002005002",
+              "column_name": "高管人员任职变动"
+            }
+          ],
+          "display_time": "2026-06-14 15:41:20:719",
+          "eiTime": "2026-06-14 15:41:37:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "31",
+          "title": "森林包装:森林包装集团股份有限公司关于董事会换届选举的公告",
+          "title_ch": "森林包装:森林包装集团股份有限公司关于董事会换届选举的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823550785",
+          "codes": [
+            {
+              "ann_type": "A,SHA",
+              "inner_code": "30945570920725",
+              "market_code": "1",
+              "short_name": "森林包装",
+              "stock_code": "605500"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003001001002",
+              "column_name": "独立董事提名人声明"
+            }
+          ],
+          "display_time": "2026-06-14 15:41:20:659",
+          "eiTime": "2026-06-14 15:41:37:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "31",
+          "title": "森林包装:独立董事提名人声明与承诺(林启军)",
+          "title_ch": "森林包装:独立董事提名人声明与承诺(林启军)",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823550787",
+          "codes": [
+            {
+              "ann_type": "A,SHA",
+              "inner_code": "30945570920725",
+              "market_code": "1",
+              "short_name": "森林包装",
+              "stock_code": "605500"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002003001002",
+              "column_name": "召开股东大会通知"
+            }
+          ],
+          "display_time": "2026-06-14 15:41:20:539",
+          "eiTime": "2026-06-14 15:41:37:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "31",
+          "title": "森林包装:森林包装集团股份有限公司关于召开2026年第一次临时股东会的通知",
+          "title_ch": "森林包装:森林包装集团股份有限公司关于召开2026年第一次临时股东会的通知",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823550784",
+          "codes": [
+            {
+              "ann_type": "A,SHA",
+              "inner_code": "30945570920725",
+              "market_code": "1",
+              "short_name": "森林包装",
+              "stock_code": "605500"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003001001001",
+              "column_name": "独立董事候选人声明"
+            }
+          ],
+          "display_time": "2026-06-14 15:41:20:719",
+          "eiTime": "2026-06-14 15:41:09:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "31",
+          "title": "森林包装:独立董事候选人声明与承诺(胡苏芬)",
+          "title_ch": "森林包装:独立董事候选人声明与承诺(胡苏芬)",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823550782",
+          "codes": [
+            {
+              "ann_type": "A,SHA",
+              "inner_code": "30945570920725",
+              "market_code": "1",
+              "short_name": "森林包装",
+              "stock_code": "605500"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003001001001",
+              "column_name": "独立董事候选人声明"
+            }
+          ],
+          "display_time": "2026-06-14 15:41:11:493",
+          "eiTime": "2026-06-14 15:41:37:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "31",
+          "title": "森林包装:独立董事候选人声明与承诺(方年锁)",
+          "title_ch": "森林包装:独立董事候选人声明与承诺(方年锁)",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823550786",
+          "codes": [
+            {
+              "ann_type": "A,SHA",
+              "inner_code": "30945570920725",
+              "market_code": "1",
+              "short_name": "森林包装",
+              "stock_code": "605500"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003001001001",
+              "column_name": "独立董事候选人声明"
+            }
+          ],
+          "display_time": "2026-06-14 15:41:11:259",
+          "eiTime": "2026-06-14 15:41:37:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "31",
+          "title": "森林包装:独立董事候选人声明与承诺(颜建伟)",
+          "title_ch": "森林包装:独立董事候选人声明与承诺(颜建伟)",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823550756",
+          "codes": [
+            {
+              "ann_type": "A,SHA",
+              "inner_code": "40627917272443",
+              "market_code": "1",
+              "short_name": "松发股份",
+              "stock_code": "603268"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002001002001004",
+              "column_name": "增发获准公告"
+            }
+          ],
+          "display_time": "2026-06-14 15:40:35:637",
+          "eiTime": "2026-06-14 15:41:37:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "31",
+          "title": "松发股份:关于向特定对象发行股票申请获得中国证监会同意注册批复的公告",
+          "title_ch": "松发股份:关于向特定对象发行股票申请获得中国证监会同意注册批复的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823550676",
+          "codes": [
+            {
+              "ann_type": "Bond,SZBond",
+              "market_code": "0",
+              "short_name": "三江转债",
+              "stock_code": "123273"
+            },
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "36736271471226",
+              "market_code": "0",
+              "short_name": "金三江",
+              "stock_code": "301059"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002008",
+              "column_name": "其他"
+            },
+            {
+              "column_code": "003009001001",
+              "column_name": "首次评级公告"
+            }
+          ],
+          "display_time": "2026-06-14 15:31:52:731",
+          "eiTime": "2026-06-14 15:32:25:000",
+          "language": "0",
+          "listing_state": "9",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "333",
+          "title": "金三江:金三江(肇庆)硅材料股份有限公司向不特定对象发行可转换公司债券信用评级报告",
+          "title_ch": "金三江:金三江(肇庆)硅材料股份有限公司向不特定对象发行可转换公司债券信用评级报告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823550674",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "33893751611450",
+              "market_code": "0",
+              "short_name": "平安电工",
+              "stock_code": "001359"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002002001005",
+              "column_name": "分配方案实施"
+            }
+          ],
+          "display_time": "2026-06-14 15:31:52:723",
+          "eiTime": "2026-06-14 15:32:58:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "平安电工:2025年年度权益分派实施公告",
+          "title_ch": "平安电工:2025年年度权益分派实施公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823550714",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "23431770026058",
+              "market_code": "0",
+              "short_name": "电光科技",
+              "stock_code": "002730"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002006012002003",
+              "column_name": "募集资金使用情况报告"
+            }
+          ],
+          "display_time": "2026-06-14 15:31:52:731",
+          "eiTime": "2026-06-14 15:32:25:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "电光科技:电光防爆科技股份有限公司董事会关于前次募集资金使用情况的报告",
+          "title_ch": "电光科技:电光防爆科技股份有限公司董事会关于前次募集资金使用情况的报告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823550728",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "27354714485686",
+              "market_code": "0",
+              "short_name": "露笑科技",
+              "stock_code": "002617"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002005002",
+              "column_name": "高管人员任职变动"
+            }
+          ],
+          "display_time": "2026-06-14 15:31:52:731",
+          "eiTime": "2026-06-14 15:32:21:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "露笑科技:关于非独立董事辞任暨选举职工代表董事的公告",
+          "title_ch": "露笑科技:关于非独立董事辞任暨选举职工代表董事的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823550700",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "23431770026058",
+              "market_code": "0",
+              "short_name": "电光科技",
+              "stock_code": "002730"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002006013004",
+              "column_name": "处罚"
+            }
+          ],
+          "display_time": "2026-06-14 15:31:52:703",
+          "eiTime": "2026-06-14 15:32:58:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "电光科技:电光防爆科技股份有限公司关于最近五年不存在被证券监管部门和交易所采取监管措施或处罚情况的公告",
+          "title_ch": "电光科技:电光防爆科技股份有限公司关于最近五年不存在被证券监管部门和交易所采取监管措施或处罚情况的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823550703",
+          "codes": [
+            {
+              "ann_type": "A,ZXB,SZA",
+              "inner_code": "27998342006566",
+              "market_code": "0",
+              "short_name": "*ST摩登",
+              "stock_code": "002656"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002002005",
+              "column_name": "权益变动报告书"
+            }
+          ],
+          "display_time": "2026-06-14 15:31:52:677",
+          "eiTime": "2026-06-14 15:32:58:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "*ST摩登:关于公司持股5%以上股东权益变动比例触及1%刻度的提示性公告",
+          "title_ch": "*ST摩登:关于公司持股5%以上股东权益变动比例触及1%刻度的提示性公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823550711",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "25064387317434",
+              "market_code": "0",
+              "short_name": "兴瑞科技",
+              "stock_code": "002937"
+            },
+            {
+              "ann_type": "KZZ,Bond",
+              "inner_code": "45552269864474",
+              "market_code": "0",
+              "short_name": "兴瑞转债",
+              "stock_code": "127090"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002008",
+              "column_name": "其他"
+            },
+            {
+              "column_code": "003012002003",
+              "column_name": "赎回提示性公告"
+            }
+          ],
+          "display_time": "2026-06-14 15:31:52:676",
+          "eiTime": "2026-06-14 15:32:25:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "兴瑞科技:关于“兴瑞转债”即将停止转股暨赎回前最后一个交易日的重要提示性公告",
+          "title_ch": "兴瑞科技:关于“兴瑞转债”即将停止转股暨赎回前最后一个交易日的重要提示性公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823550685",
+          "codes": [
+            {
+              "ann_type": "Bond,SZBond",
+              "market_code": "0",
+              "short_name": "三江转债",
+              "stock_code": "123273"
+            },
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "36736271471226",
+              "market_code": "0",
+              "short_name": "金三江",
+              "stock_code": "301059"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002008",
+              "column_name": "其他"
+            },
+            {
+              "column_code": "003006002009007",
+              "column_name": "一般债券网上路演"
+            }
+          ],
+          "display_time": "2026-06-14 15:31:52:731",
+          "eiTime": "2026-06-14 15:32:58:000",
+          "language": "0",
+          "listing_state": "9",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "333",
+          "title": "金三江:金三江(肇庆)硅材料股份有限公司向不特定对象发行可转换公司债券网上路演公告",
+          "title_ch": "金三江:金三江(肇庆)硅材料股份有限公司向不特定对象发行可转换公司债券网上路演公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823550677",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "13878899604086",
+              "market_code": "0",
+              "short_name": "湘佳股份",
+              "stock_code": "002982"
+            },
+            {
+              "ann_type": "KZZ,Bond",
+              "inner_code": "41629245053558",
+              "market_code": "0",
+              "short_name": "湘佳转债",
+              "stock_code": "127060"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002008",
+              "column_name": "其他"
+            },
+            {
+              "column_code": "003012001002",
+              "column_name": "回售提示性公告"
+            }
+          ],
+          "display_time": "2026-06-14 15:31:52:703",
+          "eiTime": "2026-06-14 15:32:58:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "湘佳股份:关于湘佳转债回售的第五次提示性公告",
+          "title_ch": "湘佳股份:关于湘佳转债回售的第五次提示性公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823550705",
+          "codes": [
+            {
+              "ann_type": "Bond,SZBond",
+              "market_code": "0",
+              "short_name": "三江转债",
+              "stock_code": "123273"
+            },
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "36736271471226",
+              "market_code": "0",
+              "short_name": "金三江",
+              "stock_code": "301059"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002008",
+              "column_name": "其他"
+            },
+            {
+              "column_code": "003006002009002",
+              "column_name": "一般债券发行公告"
+            }
+          ],
+          "display_time": "2026-06-14 15:31:52:723",
+          "eiTime": "2026-06-14 15:32:25:000",
+          "language": "0",
+          "listing_state": "9",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "333",
+          "title": "金三江:金三江(肇庆)硅材料股份有限公司向不特定对象发行可转换公司债券发行公告",
+          "title_ch": "金三江:金三江(肇庆)硅材料股份有限公司向不特定对象发行可转换公司债券发行公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823550686",
+          "codes": [
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "29296170186474",
+              "market_code": "0",
+              "short_name": "川宁生物",
+              "stock_code": "301301"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003003002",
+              "column_name": "议事规则/实施细则"
+            }
+          ],
+          "display_time": "2026-06-14 15:31:52:626",
+          "eiTime": "2026-06-14 15:32:25:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "333",
+          "title": "川宁生物:伊犁川宁生物技术股份有限公司董事会议事规则",
+          "title_ch": "川宁生物:伊犁川宁生物技术股份有限公司董事会议事规则",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823550722",
+          "codes": [
+            {
+              "ann_type": "KZZ,Bond",
+              "inner_code": "16693176885994",
+              "market_code": "0",
+              "short_name": "温氏转债",
+              "stock_code": "123107"
+            },
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "31462366988298",
+              "market_code": "0",
+              "short_name": "温氏股份",
+              "stock_code": "300498"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002002003",
+              "column_name": "限售股份上市流通"
+            },
+            {
+              "column_code": "001002007001007001",
+              "column_name": "股权激励进展公告"
+            },
+            {
+              "column_code": "003014",
+              "column_name": "其它"
+            }
+          ],
+          "display_time": "2026-06-14 15:31:52:626",
+          "eiTime": "2026-06-14 15:32:25:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "333",
+          "title": "温氏股份:关于公司第四期限制性股票激励计划第二类限制性股票首次授予部分第三个归属期、预留授予部分第二个归属期限制性股票归属结果暨股份上市的公告",
+          "title_ch": "温氏股份:关于公司第四期限制性股票激励计划第二类限制性股票首次授予部分第三个归属期、预留授予部分第二个归属期限制性股票归属结果暨股份上市的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823550721",
+          "codes": [
+            {
+              "ann_type": "Bond,SZBond",
+              "market_code": "0",
+              "short_name": "三江转债",
+              "stock_code": "123273"
+            },
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "36736271471226",
+              "market_code": "0",
+              "short_name": "金三江",
+              "stock_code": "301059"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002008",
+              "column_name": "其他"
+            },
+            {
+              "column_code": "003006001005001",
+              "column_name": "一般债券募集说明书"
+            }
+          ],
+          "display_time": "2026-06-14 15:31:52:702",
+          "eiTime": "2026-06-14 15:32:25:000",
+          "language": "0",
+          "listing_state": "9",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "333",
+          "title": "金三江:金三江(肇庆)硅材料股份有限公司向不特定对象发行可转换公司债券募集说明书",
+          "title_ch": "金三江:金三江(肇庆)硅材料股份有限公司向不特定对象发行可转换公司债券募集说明书",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823550708",
+          "codes": [
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "29296170186474",
+              "market_code": "0",
+              "short_name": "川宁生物",
+              "stock_code": "301301"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002003001002",
+              "column_name": "召开股东大会通知"
+            }
+          ],
+          "display_time": "2026-06-14 15:31:52:676",
+          "eiTime": "2026-06-14 15:32:58:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "333",
+          "title": "川宁生物:伊犁川宁生物技术股份有限公司关于召开2026年第二次临时股东会的通知",
+          "title_ch": "川宁生物:伊犁川宁生物技术股份有限公司关于召开2026年第二次临时股东会的通知",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823550690",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "15697650654406",
+              "market_code": "0",
+              "short_name": "闽东电力",
+              "stock_code": "000993"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003002001",
+              "column_name": "保荐/核查意见"
+            }
+          ],
+          "display_time": "2026-06-14 15:31:52:691",
+          "eiTime": "2026-06-14 15:32:58:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "闽东电力:中信建投证券股份有限公司关于福建闽东电力集团股份有限公司非公开发行限售股份上市流通的核查意见",
+          "title_ch": "闽东电力:中信建投证券股份有限公司关于福建闽东电力集团股份有限公司非公开发行限售股份上市流通的核查意见",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823550726",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "23431770026058",
+              "market_code": "0",
+              "short_name": "电光科技",
+              "stock_code": "002730"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002001002001001",
+              "column_name": "增发预案"
+            }
+          ],
+          "display_time": "2026-06-14 15:31:52:676",
+          "eiTime": "2026-06-14 15:32:58:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "电光科技:电光防爆科技股份有限公司2026年度向特定对象发行A股股票的预案",
+          "title_ch": "电光科技:电光防爆科技股份有限公司2026年度向特定对象发行A股股票的预案",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823550667",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "23431770026058",
+              "market_code": "0",
+              "short_name": "电光科技",
+              "stock_code": "002730"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002001002001001",
+              "column_name": "增发预案"
+            },
+            {
+              "column_code": "001002009",
+              "column_name": "董事会决议公告"
+            }
+          ],
+          "display_time": "2026-06-14 15:31:52:676",
+          "eiTime": "2026-06-14 15:32:25:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "331",
+          "title": "电光科技:电光防爆科技股份有限公司第六届董事会第六次会议决议公告",
+          "title_ch": "电光科技:电光防爆科技股份有限公司第六届董事会第六次会议决议公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823550702",
+          "codes": [
+            {
+              "ann_type": "KZZ,Bond",
+              "inner_code": "38932460268474",
+              "market_code": "0",
+              "short_name": "泰福转债",
+              "stock_code": "123160"
+            },
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "24395370341738",
+              "market_code": "0",
+              "short_name": "泰福泵业",
+              "stock_code": "300992"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002002003",
+              "column_name": "限售股份上市流通"
+            },
+            {
+              "column_code": "003014",
+              "column_name": "其它"
+            }
+          ],
+          "display_time": "2026-06-14 15:31:52:626",
+          "eiTime": "2026-06-14 15:32:21:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "333",
+          "title": "泰福泵业:关于公司2024年限制性股票激励计划第二个归属期归属结果暨股份上市的公告",
+          "title_ch": "泰福泵业:关于公司2024年限制性股票激励计划第二个归属期归属结果暨股份上市的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823550688",
+          "codes": [
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "36736271471226",
+              "market_code": "0",
+              "short_name": "金三江",
+              "stock_code": "301059"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002008",
+              "column_name": "其他"
+            }
+          ],
+          "display_time": "2026-06-14 15:31:52:625",
+          "eiTime": "2026-06-14 15:32:21:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "333",
+          "title": "金三江:第三届独立董事专门会议第二次会议决议公告",
+          "title_ch": "金三江:第三届独立董事专门会议第二次会议决议公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202606141823550717",
+          "codes": [
+            {
+              "ann_type": "Bond,SZBond",
+              "market_code": "0",
+              "short_name": "三江转债",
+              "stock_code": "123273"
+            },
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "36736271471226",
+              "market_code": "0",
+              "short_name": "金三江",
+              "stock_code": "301059"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002008",
+              "column_name": "其他"
+            },
+            {
+              "column_code": "003006001005003",
+              "column_name": "一般债券募集说明书提示性公告"
+            }
+          ],
+          "display_time": "2026-06-14 15:31:52:568",
+          "eiTime": "2026-06-14 15:32:25:000",
+          "language": "0",
+          "listing_state": "9",
+          "notice_date": "2026-06-15 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-06-15 12:00:00",
+          "source_type": "333",
+          "title": "金三江:金三江(肇庆)硅材料股份有限公司向不特定对象发行可转换公司债券募集说明书提示性公告",
+          "title_ch": "金三江:金三江(肇庆)硅材料股份有限公司向不特定对象发行可转换公司债券募集说明书提示性公告",
+          "title_en": ""
+        }
+      ]
+    }
+  ],
+  "related": []
+}

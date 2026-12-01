@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>尾盘隔夜法操作台 · 小蟹量化决策模型</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="../assets/xiaoxie-favicon.svg">
+  <link rel="stylesheet" href="../frontend/styles.css">
+  <link rel="stylesheet" href="../frontend/tail-close.css">
+</head>
+<body data-page="tail-close-tool">
+  <nav class="navbar">
+    <div class="nav-links">
+      <a class="nav-pill" href="../../../index.html#home">概览</a>
+      <a class="nav-pill" href="../../../index.html#calendar">复盘日历</a>
+      <a class="nav-pill" href="../../../index.html#reviews">每日复盘</a>
+      <a class="nav-pill is-current" href="tail-close-overnight.html">尾盘隔夜法</a>
+    </div>
+  </nav>
+
+  <main class="tail-console-page">
+    <section class="tail-hero">
+      <div class="shell tail-hero-grid">
+        <div class="tail-title-block">
+          <p class="kicker">量化交易 · 尾盘隔夜法</p>
+          <h1>尾盘买入，隔日按纪律退出</h1>
+          <p>把尾盘隔夜法拆成三件事：收盘前筛选、最后十分钟确认、次日早盘或尾盘退出。少判断，多执行。</p>
+          <div class="tail-chip-row">
+            <span>保守单 55%</span>
+            <span>激进单 45%</span>
+            <span>手动下单</span>
+          </div>
+        </div>
+        <div class="tail-stage-board" aria-label="尾盘隔夜法执行流程">
+          <div class="stage-card stage-codex">
+            <span>14:30</span>
+            <strong>Codex 选股</strong>
+            <p>更新市场分级，输出候选和不买原因。</p>
+          </div>
+          <div class="stage-card stage-check">
+            <span>14:45</span>
+            <strong>人工排除</strong>
+            <p>只查风险、公告、封板和盘口可成交性。</p>
+          </div>
+          <div class="stage-card stage-buy">
+            <span>14:50</span>
+            <strong>触发才买</strong>
+            <p>实时监控提示出现后，按 100 股整数倍手动下单。</p>
+          </div>
+          <div class="stage-card stage-sell">
+            <span>T+1</span>
+            <strong>卖出纪律</strong>
+            <p>保守单开盘处理，激进单按高开、平开、低开分流。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell tail-command">
+      <div class="tail-section-title">
+        <span>Codex 今日指令</span>
+        <h2>生成今日尾盘隔夜候选</h2>
+      </div>
+      <pre><code>读取 README.md、workspace/WORKSPACE.md 和 tail-close-overnight-strategy skill。
+使用今天日期，更新市场分级，并输出今日“尾盘隔夜法”候选股票、买入理由、不买原因、保守单/激进单仓位。</code></pre>
+    </section>
+
+    <section class="shell tail-flow">
+      <div class="tail-flow-head">
+        <span>执行顺序</span>
+        <h2>当天只做这四步</h2>
+      </div>
+      <article>
+        <b>01</b>
+        <h3>14:30 选股</h3>
+        <p>无候选、市场规避、盘口不可成交时，当天不做这套策略。</p>
+      </article>
+      <article>
+        <b>02</b>
+        <h3>14:45 排除</h3>
+        <p>不主观加入模型外股票，只排除封板、公告、板块塌陷和流动性异常。</p>
+      </article>
+      <article>
+        <b>03</b>
+        <h3>14:50 买入</h3>
+        <p>只有出现买入提示且盘口可成交，才在券商软件手动买入。</p>
+      </article>
+      <article>
+        <b>04</b>
+        <h3>T+1 卖出</h3>
+        <p>保守单默认开盘卖；激进单根据开盘强弱进入对应纪律。</p>
+      </article>
+    </section>
+
+    <section class="shell tail-split">
+      <article class="tail-block">
+        <div class="tail-section-title">
+          <span>T 日</span>
+          <h2>尾盘买入纪律</h2>
+        </div>
+        <div class="tail-table">
+          <div><strong>14:30-14:45</strong><span>生成候选</span><p>更新市场分级，输出候选、买入因子和不买原因。</p></div>
+          <div><strong>14:45-14:50</strong><span>人工排除</span><p>只查风险和可成交性，不主观加入模型外股票。</p></div>
+          <div><strong>14:50-14:56:30</strong><span>买入监控</span><p>出现买入提示且盘口可成交，按 100 股整数倍下单。</p></div>
+          <div><strong>15:00 后</strong><span>记录交易</span><p>拆分保守单和激进单，记录成本、数量和计划卖出日。</p></div>
+        </div>
+      </article>
+
+      <article class="tail-block accent">
+        <div class="tail-section-title">
+          <span>T+1</span>
+          <h2>持仓卖出纪律</h2>
+        </div>
+        <div class="tail-rule-stack">
+          <div><strong>保守单</strong><p>09:30-09:35 默认卖出；涨停锁仓例外，第一天不再涨停时默认开盘卖出。</p></div>
+          <div><strong>激进单高开</strong><p>如果 T+1 开盘价高于 T 日买入参考价，09:30-09:35 附近卖出。</p></div>
+          <div><strong>激进单平开或低开</strong><p>默认观察到尾盘，14:50-14:56:30 卖出；弱于 VWAP、跌破开盘价、板块走弱时提前风控。</p></div>
+          <div><strong>异常走势</strong><p>接近 -3% 可提前卖出，接近 -5% 优先卖出；跌停无法卖出时挂卖，不加仓。</p></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="shell tail-tool-strip">
+      <div class="tail-section-title">
+        <span>BAT</span>
+        <h2>实时监控入口</h2>
+      </div>
+      <pre><code>E:\ReviewStock_Codex\tools\尾盘监控.bat</code></pre>
+      <div class="tail-mini-grid">
+        <div><strong>实盘监控</strong><p>交易时间内请求 zhituapi-plus 实时行情；普通状态约 10 秒刷新，关键窗口约 5 秒刷新。</p></div>
+        <div><strong>买入监控</strong><p>用于 T 日 14:50-14:56:30，判断是否触发尾盘买入提示。</p></div>
+        <div><strong>卖出监控</strong><p>支持保守单、激进单和双单模式，激进单需要输入 T 日买入参考价。</p></div>
+      </div>
+    </section>
+
+    <section class="shell tail-split">
+      <article class="tail-block">
+        <div class="tail-section-title">
+          <span>模拟</span>
+          <h2>非交易时间调试</h2>
+        </div>
+        <p>模拟回放会优先读取本地快照。第一次没有快照时抓取一次数据并保存，后续同一股票、同一日期默认不再请求 API。</p>
+        <pre><code>E:\ReviewStock_Codex\workspace\outputs\tools\tail_close_monitor\sim_cache\</code></pre>
+        <p>需要刷新快照时，在 BAT 提示“是否重新抓取快照”处输入 <code>y</code>。</p>
+      </article>
+
+      <article class="tail-block warning">
+        <div class="tail-section-title">
+          <span>风险边界</span>
+          <h2>空仓也是策略的一部分</h2>
+        </div>
+        <p>拒绝不可成交涨停、拒绝模型外临时加戏、T+1 按纪律卖出。工具只提示，不自动交易；真实执行始终以账户风险和盘口可成交性为准。</p>
+      </article>
+    </section>
+
+    <section class="shell tail-records">
+      <div class="tail-section-title">
+        <span>记录</span>
+        <h2>交易记录字段</h2>
+      </div>
+      <div class="tail-record-grid">
+        <span>交易日期</span><span>股票代码</span><span>股票名称</span><span>单子类型</span>
+        <span>买入时间</span><span>买入价格</span><span>买入数量</span><span>买入金额</span>
+        <span>T 日参考价</span><span>卖出日期</span><span>卖出价格</span><span>退出原因</span>
+      </div>
+      <p>同一只股票如果同时持有保守单和激进单，要拆成两行记录。提前风控退出标记为 <code>manual_risk_exit</code>。</p>
+    </section>
+  </main>
+
+  <footer class="footer shell">
+    <div>Generated by <span>爱小蟹</span> · 数据仅用于复盘与策略训练，不构成投资建议</div>
+    <div>ReviewStock Codex</div>
+  </footer>
+  <div class="custom-scroll" aria-hidden="true">
+    <div class="custom-scroll-track"></div>
+    <div class="custom-scroll-thumb"><span></span></div>
+  </div>
+  <script src="../backend/review-data.js"></script>
+  <script>
+    (() => {
+      const data = window.REVIEW_BACKEND || {};
+      const items = data.historySummaries || [];
+      if (!items.length) return;
+      const escapeHtml = (value) => String(value ?? "").replace(/[&<>"']/g, (char) => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        "\"": "&quot;",
+        "'": "&#039;"
+      }[char]));
+      const buttons = items.map((item, index) => `
+        <button class="history-note history-note-${index + 1}" type="button" data-history="${escapeHtml(item.slug)}">
+          <span>${escapeHtml(item.badge || "总结")}</span>
+          <strong>${escapeHtml(item.title || "")}</strong>
+        </button>`).join("");
+      const dock = `
+        <aside class="history-dock" aria-label="历史总结">${buttons}</aside>
+        <div class="history-modal" aria-hidden="true">
+          <div class="history-modal-backdrop" data-history-close></div>
+          <section class="history-page" role="dialog" aria-modal="true" aria-labelledby="history-modal-title">
+            <button class="history-close" type="button" data-history-close aria-label="关闭历史总结">×</button>
+            <div class="history-page-head">
+              <span class="history-kicker">历史总结</span>
+              <h2 id="history-modal-title">历史总结</h2>
+              <p class="history-source"></p>
+            </div>
+            <article class="article history-article"></article>
+          </section>
+        </div>`;
+      const nav = document.querySelector(".navbar");
+      if (nav) {
+        nav.insertAdjacentHTML("afterend", dock);
+      } else {
+        document.body.insertAdjacentHTML("afterbegin", dock);
+      }
+
+      const modal = document.querySelector(".history-modal");
+      const title = modal && modal.querySelector("#history-modal-title");
+      const source = modal && modal.querySelector(".history-source");
+      const article = modal && modal.querySelector(".history-article");
+      if (!modal || !title || !source || !article) return;
+      const openModal = (slug) => {
+        const item = items.find((entry) => entry.slug === slug);
+        if (!item) return;
+        title.textContent = item.title || "历史总结";
+        source.textContent = item.summary || item.source || "";
+        article.innerHTML = item.articleHtml || "";
+        modal.classList.add("is-open");
+        modal.setAttribute("aria-hidden", "false");
+      };
+      const closeModal = () => {
+        modal.classList.remove("is-open");
+        modal.setAttribute("aria-hidden", "true");
+      };
+      document.querySelectorAll(".history-note").forEach((button) => {
+        button.addEventListener("click", () => openModal(button.dataset.history));
+      });
+      modal.querySelectorAll("[data-history-close]").forEach((button) => {
+        button.addEventListener("click", closeModal);
+      });
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") closeModal();
+      });
+    })();
+
+    (() => {
+      const indicator = document.querySelector(".custom-scroll");
+      const thumb = indicator && indicator.querySelector(".custom-scroll-thumb");
+      if (!indicator || !thumb) return;
+      let raf = 0;
+      const update = () => {
+        raf = 0;
+        const doc = document.documentElement;
+        const maxScroll = Math.max(0, doc.scrollHeight - window.innerHeight);
+        const ratio = maxScroll > 0 ? Math.min(1, Math.max(0, window.scrollY / maxScroll)) : 0;
+        const travel = Math.max(0, indicator.clientHeight - thumb.offsetHeight);
+        thumb.style.transform = `translate(-50%, ${Math.round(travel * ratio)}px)`;
+        indicator.classList.toggle("is-static", maxScroll <= 4);
+      };
+      const requestUpdate = () => {
+        if (raf) return;
+        const scheduleFrame = window.requestAnimationFrame || ((callback) => window.setTimeout(callback, 16));
+        raf = scheduleFrame(update);
+      };
+      window.addEventListener("scroll", requestUpdate, { passive: true });
+      window.addEventListener("resize", requestUpdate);
+      requestUpdate();
+    })();
+  </script>
+</body>
+</html>
+

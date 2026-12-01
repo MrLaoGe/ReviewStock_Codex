@@ -1,0 +1,3 @@
+display_name: "小蟹部署恢复"
+short_description: "指导小蟹在新机器或新克隆中的部署恢复，确保 skill、workspace、token、本地配置和验证链路正确。"
+default_prompt: "使用 小蟹部署恢复，按小蟹 3.0 的中文规则完成任务。"

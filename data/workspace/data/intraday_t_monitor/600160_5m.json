@@ -1,0 +1,1 @@
+{"data": null, "meta": {"source": "zhituapi-plus", "token_index": null, "errors": [{"source": "zhituapi-plus", "token_index": 0, "error": "<HTTPError 400: 'Bad Request'>"}]}, "path": "hs/latest/600160.SH/5m/n?limit=80"}

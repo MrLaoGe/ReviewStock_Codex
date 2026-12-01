@@ -1,0 +1,5018 @@
+{
+  "generated_at": "2026-09-09T17:25:11",
+  "schema_version": "0.1.0",
+  "source_root": ".",
+  "skills": [
+    {
+      "id": "daily-analysis-pipeline",
+      "name": "daily-analysis-pipeline",
+      "title": "小蟹日线分析全链路",
+      "summary": "沉淀小蟹日线分析全链路的工程模式，指导数据回退、上下文打包、结构化模型输出、报告渲染和诊断流。",
+      "category": "复盘生成",
+      "status": "active",
+      "owner/module": "复盘生成",
+      "inputs": [
+        "小蟹现有复盘/个股分析链路、外部 daily_stock_analysis 参考、数据源和任务队列设计需求。"
+      ],
+      "outputs": [
+        "链路设计建议、接入边界、数据质量要求、诊断流程和工程改造方案。"
+      ],
+      "dependsOn": [
+        "skill-asset-registry"
+      ],
+      "usedBy": [],
+      "scripts": [],
+      "documents": [
+        "daily-analysis-pipeline/references/daily-stock-analysis-pattern.md",
+        "daily-analysis-pipeline/references/data-source-map.md"
+      ],
+      "tags": [
+        "复盘生成",
+        "standalone-utility"
+      ],
+      "notes": "工具/基础设施类 Skill，可独立调用。",
+      "orphanClass": "standalone-utility",
+      "missingTemplateFieldsBefore": []
+    },
+    {
+      "id": "daily-review-report",
+      "name": "daily-review-report",
+      "title": "每日复盘生成",
+      "summary": "整合市场、持仓、关注池、盘前预测评估、分时量能和模型学习，生成正式每日复盘。",
+      "category": "复盘生成",
+      "status": "active",
+      "owner/module": "复盘生成",
+      "inputs": [
+        "目标日期、3.0 独立股票池、盘前计划、盘中笔记、行情缓存、涨停/龙虎榜/公告数据。"
+      ],
+      "outputs": [
+        "每日复盘 Markdown、盘前预测评估明细、缓存摘要、策略报告索引可读摘要和必要调试文件。"
+      ],
+      "dependsOn": [
+        "skill-asset-registry",
+        "strategy-report-workflow"
+      ],
+      "usedBy": [
+        "task:daily-review"
+      ],
+      "scripts": [
+        "daily-review-report/scripts/api_client.py",
+        "daily-review-report/scripts/generate_daily_review.py",
+        "daily-review-report/scripts/market_data.py",
+        "daily-review-report/scripts/review_renderer.py"
+      ],
+      "documents": [
+        "daily-review-report/references/data-contract.md",
+        "daily-review-report/references/decision-model-learning.md",
+        "daily-review-report/references/holding-target-price.md",
+        "daily-review-report/references/market-emotion.md",
+        "daily-review-report/references/review-contract.md"
+      ],
+      "tags": [
+        "复盘生成",
+        "connected"
+      ],
+      "notes": "已由 task_manifest 登记。",
+      "orphanClass": "connected",
+      "missingTemplateFieldsBefore": []
+    },
+    {
+      "id": "deployment-recovery",
+      "name": "deployment-recovery",
+      "title": "小蟹部署恢复",
+      "summary": "指导小蟹在新机器或新克隆中的部署恢复，确保 skill、workspace、token、本地配置和验证链路正确。",
+      "category": "部署与工作流",
+      "status": "active",
+      "owner/module": "部署与工作流",
+      "inputs": [
+        "仓库根目录、部署路径、Git 跟踪文件、本地 token/config、workspace 和恢复清单。"
+      ],
+      "outputs": [
+        "恢复步骤、路径校验、计划书备份状态、缺失项清单、验证命令和部署风险提示。"
+      ],
+      "dependsOn": [
+        "skill-asset-registry"
+      ],
+      "usedBy": [],
+      "scripts": [],
+      "documents": [
+        "deployment-recovery/references/deployment-paths.md",
+        "deployment-recovery/references/recovery-checklist.md"
+      ],
+      "tags": [
+        "部署与工作流",
+        "standalone-utility"
+      ],
+      "notes": "工具/基础设施类 Skill，可独立调用。",
+      "orphanClass": "standalone-utility",
+      "missingTemplateFieldsBefore": []
+    },
+    {
+      "id": "eastmoney-market-data",
+      "name": "eastmoney-market-data",
+      "title": "Eastmoney Market Data",
+      "summary": "维护东方财富作为低优先级兜底与快速盘中快照数据源，覆盖全A快照、板块、资金流、龙虎榜、公告、快讯、全球指数和少量历史K线补缺。",
+      "category": "数据与行情",
+      "status": "active",
+      "owner/module": "数据与行情",
+      "inputs": [
+        "Tushare/知兔失败或不适用后的字段缺口。",
+        "东方财富公开接口、已有缓存、源更新时间、字段覆盖率和错误信息。",
+        "下游模块的盘中快照、资金流、公告快讯或兜底需求。"
+      ],
+      "outputs": [
+        "东方财富可用字段、接口、缓存状态、兜底原因和低置信度标记。",
+        "过期缓存、跨日数据、口径不一致和禁止替代说明。"
+      ],
+      "dependsOn": [
+        "skill-asset-registry"
+      ],
+      "usedBy": [],
+      "scripts": [],
+      "documents": [
+        "eastmoney-market-data/references/eastmoney-data-source.md"
+      ],
+      "tags": [
+        "数据与行情",
+        "standalone-utility"
+      ],
+      "notes": "工具/基础设施类 Skill，可独立调用。",
+      "orphanClass": "standalone-utility",
+      "missingTemplateFieldsBefore": []
+    },
+    {
+      "id": "intraday-note-archive",
+      "name": "intraday-note-archive",
+      "title": "盘中笔记沉淀",
+      "summary": "将用户输入的盘前、盘中、心理、政策或个股案例笔记沉淀为可复盘材料。",
+      "category": "盘中监控",
+      "status": "needs-review",
+      "owner/module": "盘中监控",
+      "inputs": [
+        "用户文本、目标日期、股票池状态和笔记目录。"
+      ],
+      "outputs": [
+        "结构化笔记、股票关联、标签、验证点和复盘可读取的案例材料。",
+        "盘中笔记作为 `strategy-report-workflow` 的补充证据，不独立改写盘前命题；正式盘中报告只更新命题状态和证据。"
+      ],
+      "dependsOn": [
+        "skill-asset-registry",
+        "strategy-report-workflow"
+      ],
+      "usedBy": [],
+      "scripts": [],
+      "documents": [
+        "intraday-note-archive/references/case-schema.md",
+        "intraday-note-archive/references/input-contract.md"
+      ],
+      "tags": [
+        "盘中监控",
+        "needs-review"
+      ],
+      "notes": "未发现稳定上游入口，需要人工确认是否接入主流程。",
+      "orphanClass": "needs-review",
+      "missingTemplateFieldsBefore": []
+    },
+    {
+      "id": "intraday-strategy-report",
+      "name": "intraday-strategy-report",
+      "title": "盘中策略报告",
+      "summary": "为尚未定义的盘中验证报告保留独立规范入口，当前只固定边界和空正文行为。",
+      "category": "盘中监控",
+      "status": "active",
+      "owner/module": "盘中监控",
+      "inputs": [
+        "用户后续确认的盘中模块、字段和数据口径。",
+        "盘前报告中的待验证命题和截至快照时点的盘中证据。"
+      ],
+      "outputs": [
+        "当前只输出共享顶部结构，正文为空。",
+        "模块确认后输出独立盘中规范、生成器、样品和测试。"
+      ],
+      "dependsOn": [
+        "skill-asset-registry",
+        "strategy-report-workflow"
+      ],
+      "usedBy": [
+        "task:strategy-report-intraday-1000",
+        "task:strategy-report-intraday-1130",
+        "task:strategy-report-intraday-1400"
+      ],
+      "scripts": [],
+      "documents": [],
+      "tags": [
+        "盘中监控",
+        "connected"
+      ],
+      "notes": "已由 task_manifest 登记。",
+      "orphanClass": "connected",
+      "missingTemplateFieldsBefore": []
+    },
+    {
+      "id": "intraday-t-monitoring",
+      "name": "intraday-t-monitoring",
+      "title": "日内分时 T 监控",
+      "summary": "监控已有持仓或指定股票的日内正 T/反 T 条件，输出纪律复核信号，不执行真实交易；当前 3.0 主产品先定位为信息驾驶舱，本模块暂不进入主导航。",
+      "category": "盘中监控",
+      "status": "active",
+      "owner/module": "盘中监控",
+      "inputs": [
+        "已有持仓或显式股票、token.json、日内监控 JSON、实时行情、5 分钟分时和历史日线。"
+      ],
+      "outputs": [
+        "运行快照、监控日志、中文纪律复核表和风险提示；不作为信息驾驶舱首页主结论。"
+      ],
+      "dependsOn": [
+        "skill-asset-registry"
+      ],
+      "usedBy": [
+        "task:intraday-t-monitor"
+      ],
+      "scripts": [
+        "intraday-t-monitoring/scripts/intraday_t_monitor.py"
+      ],
+      "documents": [
+        "intraday-t-monitoring/references/intraday-t-strategy.md"
+      ],
+      "tags": [
+        "盘中监控",
+        "connected"
+      ],
+      "notes": "已由 task_manifest 登记。",
+      "orphanClass": "connected",
+      "missingTemplateFieldsBefore": []
+    },
+    {
+      "id": "joinquant-strategy-export",
+      "name": "joinquant-strategy-export",
+      "title": "JoinQuant 策略移植",
+      "summary": "把小蟹模型信号和规则转换为 JoinQuant 可运行策略，说明 API 映射、限制和回测/模拟边界。",
+      "category": "策略移植",
+      "status": "active",
+      "owner/module": "策略移植",
+      "inputs": [
+        "小蟹模型输出、尾盘候选文件、市场评分 JSON、转换规格和 JoinQuant API 参考。"
+      ],
+      "outputs": [
+        "JoinQuant Python 策略、信号规格、转换说明和风险/限制备注。"
+      ],
+      "dependsOn": [
+        "skill-asset-registry"
+      ],
+      "usedBy": [],
+      "scripts": [
+        "joinquant-strategy-export/scripts/generate_joinquant_strategy.py"
+      ],
+      "documents": [
+        "joinquant-strategy-export/references/codex-to-joinquant.md",
+        "joinquant-strategy-export/references/joinquant-api-summary.md"
+      ],
+      "tags": [
+        "策略移植",
+        "standalone"
+      ],
+      "notes": "场景型 Skill，可能不在固定任务链路中。",
+      "orphanClass": "standalone",
+      "missingTemplateFieldsBefore": []
+    },
+    {
+      "id": "llm-integration",
+      "name": "llm-integration",
+      "title": "LLM 接入治理",
+      "summary": "统一管理小蟹 3.0 的 LLM 接入方式、配置优先级、OpenAI-compatible 网关模式、业务输出契约、安全边界、失败兜底、状态审计和跨业务复用规范。",
+      "category": "基础能力",
+      "status": "active",
+      "owner/module": "基础能力",
+      "inputs": [
+        "`config/config.local.json` 中的 `llm` 配置。",
+        "`XIAOXIE3_LLM_BASE_URL`、`XIAOXIE3_LLM_API_KEY`、`XIAOXIE3_LLM_MODEL`、`XIAOXIE3_LLM_API_MODE`、`XIAOXIE3_LLM_TIMEOUT` 等临时环境变量覆盖。",
+        "业务模块提供的结构化输入、规则 baseline、输出 schema 和安全边界。",
+        "已有后端配置模型：`apps/backend/xiaoxie3/config.py`。",
+        "已有新闻 LLM 调用实现：`apps/backend/xiaoxie3/news_llm.py`。"
+      ],
+      "outputs": [
+        "可复用的 LLM 配置和接入规范。",
+        "业务侧 JSON schema、提示词约束、兜底策略和状态字段建议。",
+        "LLM 调用排障步骤、成本控制建议和安全注意事项。",
+        "供新闻、盘前、复盘、个股分析和报告业务引用的共享 Skill 文档。"
+      ],
+      "dependsOn": [
+        "skill-asset-registry"
+      ],
+      "usedBy": [],
+      "scripts": [],
+      "documents": [
+        "llm-integration/references/configuration.md",
+        "llm-integration/references/consumer-contract.md",
+        "llm-integration/references/safety-and-operations.md"
+      ],
+      "tags": [
+        "基础能力",
+        "standalone-utility"
+      ],
+      "notes": "工具/基础设施类 Skill，可独立调用。",
+      "orphanClass": "standalone-utility",
+      "missingTemplateFieldsBefore": []
+    },
+    {
+      "id": "main-uptrend-decision",
+      "name": "main-uptrend-decision",
+      "title": "主升决策系统",
+      "summary": "编排市场阶段、主线识别、主线股票筛选、交易计划和逃顶风险，输出一体化主升决策报告。",
+      "category": "主升/交易模型",
+      "status": "active",
+      "owner/module": "主升/交易模型",
+      "inputs": [
+        "目标日期、每日复盘、盘前计划、知兔市场池、本地市场池缓存和交易模型参考。"
+      ],
+      "outputs": [
+        "决策系统 Markdown 报告和 JSON 结构化结果。"
+      ],
+      "dependsOn": [
+        "skill-asset-registry"
+      ],
+      "usedBy": [
+        "task:main-uptrend-decision"
+      ],
+      "scripts": [
+        "main-uptrend-decision/scripts/decision_system/__init__.py",
+        "main-uptrend-decision/scripts/decision_system/financial_filters.py",
+        "main-uptrend-decision/scripts/decision_system/inputs.py",
+        "main-uptrend-decision/scripts/decision_system/mainlines.py",
+        "main-uptrend-decision/scripts/decision_system/market.py",
+        "main-uptrend-decision/scripts/decision_system/market_data.py",
+        "main-uptrend-decision/scripts/decision_system/paths.py",
+        "main-uptrend-decision/scripts/decision_system/pipeline.py",
+        "main-uptrend-decision/scripts/decision_system/plans.py",
+        "main-uptrend-decision/scripts/decision_system/renderer.py",
+        "main-uptrend-decision/scripts/decision_system/stocks.py",
+        "main-uptrend-decision/scripts/decision_system/text_tools.py",
+        "main-uptrend-decision/scripts/decision_system/top_risk.py",
+        "main-uptrend-decision/scripts/generate_decision_report.py"
+      ],
+      "documents": [
+        "main-uptrend-decision/references/mainline-contract.md",
+        "main-uptrend-decision/references/market-cycle-contract.md",
+        "main-uptrend-decision/references/stock-selection-contract.md",
+        "main-uptrend-decision/references/top-risk-contract.md",
+        "main-uptrend-decision/references/trade-plan-contract.md"
+      ],
+      "tags": [
+        "主升/交易模型",
+        "connected"
+      ],
+      "notes": "已由 task_manifest 登记。",
+      "orphanClass": "connected",
+      "missingTemplateFieldsBefore": []
+    },
+    {
+      "id": "market-crowding-monitor",
+      "name": "market-crowding-monitor",
+      "title": "Market Crowding Monitor",
+      "summary": "维护 `market-crowding-v1` 的全市场日K仓库，量化并解释大盘、申万一级行业、概念板块与用户自选股拥挤度，并统一记录 Tushare、知兔和东方财富的数据能力与补缺优先级。",
+      "category": "数据与行情",
+      "status": "active",
+      "owner/module": "数据与行情",
+      "inputs": [
+        "Tushare 股票基础、行情、每日指标、财务、资金流、行业/概念、指数、基金、期货期权、宏观和AI适配数据。",
+        "知兔股票清单、申万分类、实时行情、指数行情、历史K线、市场池、板块目录和成分。",
+        "东方财富全A盘中快照、逐股/板块K线、板块列表与成分、资金流、龙虎榜、公告和快讯兜底数据。",
+        "`runtime/market_crowding/` 中的DuckDB、快照、进度和用户自选股。",
+        "用户指定的运行模式或最多30只六位A股代码。"
+      ],
+      "outputs": [
+        "大盘与板块15分钟盘中估算、个股正式日K快照，以及对应历史曲线、因子贡献、覆盖率和告警。",
+        "可恢复的历史回补进度、来源状态、申万/概念分榜及个股跟踪结果。",
+        "字段级来源审计，说明每个缺口由 Tushare、知兔还是东方财富补齐。"
+      ],
+      "dependsOn": [
+        "skill-asset-registry"
+      ],
+      "usedBy": [
+        "task:market-crowding-bootstrap",
+        "task:market-crowding-catch-up",
+        "task:market-crowding-estimate",
+        "task:market-crowding-official"
+      ],
+      "scripts": [
+        "market-crowding-monitor/scripts/refresh_market_crowding.py"
+      ],
+      "documents": [
+        "market-crowding-monitor/references/crowding-model.md",
+        "market-crowding-monitor/references/data-contract.md",
+        "market-crowding-monitor/references/operations.md",
+        "market-crowding-monitor/references/theme-leadership-calendar.md",
+        "market-crowding-monitor/references/watchlist-on-demand.md"
+      ],
+      "tags": [
+        "数据与行情",
+        "connected"
+      ],
+      "notes": "已由 task_manifest 登记。",
+      "orphanClass": "connected",
+      "missingTemplateFieldsBefore": []
+    },
+    {
+      "id": "market-data-source-router",
+      "name": "market-data-source-router",
+      "title": "Market Data Source Router",
+      "summary": "统一维护 Tushare、知兔、东方财富三套数据源的可获取数据、字段口径、优先级和补缺规则，是小蟹行情数据接入前必须先查的总入口。",
+      "category": "数据与行情",
+      "status": "active",
+      "owner/module": "数据与行情",
+      "inputs": [
+        "用户或业务模块提出的数据字段、行情模块、历史回补、实时刷新、资金流、公告、事件或模型因子需求。",
+        "Tushare、知兔、东方财富已有 Provider、官方文档、缓存快照、字段覆盖率和错误信息。",
+        "下游 Skill 的数据缺口或来源冲突。"
+      ],
+      "outputs": [
+        "字段级数据源选择结论。",
+        "`Tushare > 知兔 > 东方财富` 的补缺链路。",
+        "来源审计字段、缺失原因、置信度和禁止混用的口径说明。"
+      ],
+      "dependsOn": [
+        "skill-asset-registry"
+      ],
+      "usedBy": [],
+      "scripts": [],
+      "documents": [
+        "market-data-source-router/references/data-source-capability-map.md"
+      ],
+      "tags": [
+        "数据与行情",
+        "standalone-utility"
+      ],
+      "notes": "工具/基础设施类 Skill，可独立调用。",
+      "orphanClass": "standalone-utility",
+      "missingTemplateFieldsBefore": []
+    },
+    {
+      "id": "market-emotion-indicator",
+      "name": "market-emotion-indicator",
+      "title": "小蟹市场情绪值",
+      "summary": "维护小蟹 3.0 情绪与仓位系统：版本化规则模型分别输出大盘七阶段与题材结构状态，再合成风险指数、机遇指数及建议仓位。",
+      "category": "未分类",
+      "status": "active",
+      "owner/module": "未分类",
+      "inputs": [
+        "情绪快照、指数历史日线、实时指数 quote、全A宽度、热力图行业聚合、刷新任务、API 返回、前端页面截图和展示调整要求。"
+      ],
+      "outputs": [
+        "情绪值与风险机遇公式解释、数据缺口诊断、周期位置、大盘阶段、题材状态、仓位结果、页面改动、刷新脚本维护方案和验收说明。"
+      ],
+      "dependsOn": [
+        "skill-asset-registry"
+      ],
+      "usedBy": [
+        "task:market-profit-loss-bootstrap",
+        "task:market-profit-loss-official",
+        "task:market-risk-opportunity-audit",
+        "task:market-risk-opportunity-refresh"
+      ],
+      "scripts": [
+        "market-emotion-indicator/scripts/audit_market_risk_opportunity.py",
+        "market-emotion-indicator/scripts/refresh_market_profit_loss.py",
+        "market-emotion-indicator/scripts/refresh_market_risk_opportunity.py"
+      ],
+      "documents": [
+        "market-emotion-indicator/references/composite-arbr-model.md",
+        "market-emotion-indicator/references/emotion-architecture.md",
+        "market-emotion-indicator/references/risk-opportunity-position-model.md"
+      ],
+      "tags": [
+        "未分类",
+        "connected"
+      ],
+      "notes": "已由 task_manifest 登记。",
+      "orphanClass": "connected",
+      "missingTemplateFieldsBefore": []
+    },
+    {
+      "id": "market-event-calendar",
+      "name": "market-event-calendar",
+      "title": "市场事件日历",
+      "summary": "维护近期大事件的确认、流言和已结束三分组，以及可追溯的来源核验、生命周期与网页展示。",
+      "category": "市场事件",
+      "status": "active",
+      "owner/module": "市场事件",
+      "inputs": [
+        "`references/event-policy.md`、`references/calendar-contract.md`、`data/market_events/major_events.json` 和 `data/market_events/source_watchlist.json`。",
+        "政府、监管、交易所、主办方、央企、上市公司和重点产业公司的直达公开信息。",
+        "可追溯的权威交叉信息或未确认市场线索，以及相关 API、页面和测试实现。"
+      ],
+      "outputs": [
+        "更新后的 `data/market_events/major_events.json`、长期监控表、`runtime/market_events/latest_candidates.json` 及按日归档候选快照。",
+        "`/api/market-events` 的进行中已确认、市场流言和已结束三分组响应。",
+        "与接口一致的网页“近期大事件”模块、测试和资产注册表记录。"
+      ],
+      "dependsOn": [
+        "news-intelligence",
+        "skill-asset-registry"
+      ],
+      "usedBy": [
+        "task:market-events-refresh",
+        "task:market-events-validate"
+      ],
+      "scripts": [
+        "market-event-calendar/scripts/manage_market_events.py",
+        "market-event-calendar/scripts/refresh_market_events.py"
+      ],
+      "documents": [
+        "market-event-calendar/references/calendar-contract.md",
+        "market-event-calendar/references/event-policy.md"
+      ],
+      "tags": [
+        "市场事件",
+        "connected"
+      ],
+      "notes": "已由 task_manifest 登记。",
+      "orphanClass": "connected",
+      "missingTemplateFieldsBefore": []
+    },
+    {
+      "id": "market-heatmap",
+      "name": "market-heatmap",
+      "title": "小蟹市场云图",
+      "summary": "构建和解释小蟹市场云图，用面积、颜色、宽度指标和快照展示 A 股市场结构。",
+      "category": "数据与行情",
+      "status": "active",
+      "owner/module": "数据与行情",
+      "inputs": [
+        "市场/行业/个股数据、云图数据契约、样本快照、站点接入需求和开源参考。"
+      ],
+      "outputs": [
+        "云图设计、`MarketHeatmap` 数据结构、中文标签、统一数据源状态、市场监控摘要、兜底快照和站点接入说明。"
+      ],
+      "dependsOn": [
+        "skill-asset-registry"
+      ],
+      "usedBy": [
+        "task:heatmap-market-cap-refresh"
+      ],
+      "scripts": [
+        "market-heatmap/scripts/refresh_market_cap_cache.py"
+      ],
+      "documents": [
+        "market-heatmap/references/a-share-heatmap-pattern.md",
+        "market-heatmap/references/data-source-map.md"
+      ],
+      "tags": [
+        "数据与行情",
+        "connected"
+      ],
+      "notes": "已由 task_manifest 登记。",
+      "orphanClass": "connected",
+      "missingTemplateFieldsBefore": []
+    },
+    {
+      "id": "market-pass-line",
+      "name": "market-pass-line",
+      "title": "今日及格收益线",
+      "summary": "计算剔除无成交与极端涨跌样本后的全A市场中位收益率，作为“今天做到多少收益才算及格”的客观盘中参考。",
+      "category": "数据与行情",
+      "status": "active",
+      "owner/module": "数据与行情",
+      "inputs": [
+        "`market_breadth` 全A实时行情快照，至少包含涨跌幅、成交额、来源时间和覆盖率信息。",
+        "`total_stock_count` 全A底座股票数量。",
+        "当前行情快照时间和上一有效市场宽度缓存。"
+      ],
+      "outputs": [
+        "`pass_return_pct`：今日及格收益率，或数据不足时为 `null`。",
+        "样本数、报价数、覆盖率、过滤数量、更新时间、方法版本、刷新周期和过期状态。",
+        "市场宽度页面的“今日及格线”展示及数据质量提示。"
+      ],
+      "dependsOn": [
+        "eastmoney-market-data",
+        "market-data-source-router",
+        "market-heatmap",
+        "skill-asset-registry"
+      ],
+      "usedBy": [
+        "task:market-pass-line-refresh"
+      ],
+      "scripts": [],
+      "documents": [
+        "market-pass-line/references/data-contract.md",
+        "market-pass-line/references/methodology.md",
+        "market-pass-line/references/operations.md"
+      ],
+      "tags": [
+        "数据与行情",
+        "connected"
+      ],
+      "notes": "已由 task_manifest 登记。",
+      "orphanClass": "connected",
+      "missingTemplateFieldsBefore": []
+    },
+    {
+      "id": "mom-index-observer",
+      "name": "mom-index-observer",
+      "title": "宝妈指数观察器",
+      "summary": "维护宝妈指数的东方财富题材搜索、成员更新、帖子评论采集、LLM 分析、快照、周榜、来源健康状态和自动恢复探针任务。",
+      "category": "registry",
+      "status": "active",
+      "owner/module": "registry",
+      "inputs": [
+        "`apps/backend/xiaoxie3/mom_index/*`",
+        "`data/skills/current/mom-index-observer/references/*`",
+        "`data/skills/current/mom-index-observer/scripts/run_mom_index.py`",
+        "`data/skills/current/_shared/references/task_manifest.json`"
+      ],
+      "outputs": [
+        "`data/runtime/mom_index/mom_index.duckdb`",
+        "`apps/backend/xiaoxie3/mom_index` 的运行结果与快照",
+        "`apps/backend/tests/test_mom_index.py`"
+      ],
+      "dependsOn": [
+        "skill-asset-registry"
+      ],
+      "usedBy": [
+        "task:mom-index-hourly-collect",
+        "task:mom-index-hourly-llm",
+        "task:mom-index-membership-daily",
+        "task:mom-index-weekly-rollup"
+      ],
+      "scripts": [
+        "mom-index-observer/scripts/run_mom_index.py"
+      ],
+      "documents": [
+        "mom-index-observer/references/data-contract.md",
+        "mom-index-observer/references/methodology.md",
+        "mom-index-observer/references/operations.md"
+      ],
+      "tags": [
+        "registry",
+        "connected"
+      ],
+      "notes": "已由 task_manifest 登记。",
+      "orphanClass": "connected",
+      "missingTemplateFieldsBefore": []
+    },
+    {
+      "id": "news-intelligence",
+      "name": "news-intelligence",
+      "title": "新闻情报雷达",
+      "summary": "把财联社电报和东方财富公告整理为新闻情报雷达，提供结构化事件流、SQLite 入库去重、股票/板块/关键词映射、个股倒排索引、确定性评分、主题聚合、LLM 文字解读、智能排序、统一搜索、忽略标星、分页展示和失败回退。",
+      "category": "数据情报",
+      "status": "active",
+      "owner/module": "数据情报",
+      "inputs": [
+        "`GET /api/data-sources/news`：财联社电报的统一路由结果。",
+        "`GET /api/data-sources/announcements`：东方财富公告池的统一路由结果。",
+        "`llm-integration` Skill 管理的共享 LLM 配置、调用契约和安全边界。",
+        "`config/config.local.json` 的 `llm`、`news` 等用户长期配置节点；`XIAOXIE3_LLM_*` 只作临时覆盖。",
+        "`runtime/news/latest.json`、`runtime/data_sources/**/latest.json` 等本地快照。",
+        "`runtime/xiaoxie3.sqlite3` 中的新闻情报表。"
+      ],
+      "outputs": [
+        "`/api/news/timeline`：兼容旧页面和任务的结构化 `NewsEvent` 列表。",
+        "`/api/news/radar`：雷达摘要、主题聚合、分页事件、LLM 状态和来源状态。",
+        "`/api/news/events/{event_id}`：单条事件详情、解读和所属主题。",
+        "`/api/news/events/{event_id}/mark`：忽略、取消忽略、标星状态。",
+        "`runtime/news/latest.json` 和 `runtime/news/history/YYYY-MM-DD/HH-MM-SS.json`。",
+        "`news_intel_events`、`news_intel_insights`、`news_intel_topics`、`news_intel_event_targets` SQLite 记录。"
+      ],
+      "dependsOn": [
+        "llm-integration",
+        "skill-asset-registry"
+      ],
+      "usedBy": [
+        "task:news-reindex",
+        "task:news-sync"
+      ],
+      "scripts": [
+        "news-intelligence/scripts/reindex_news_events.py",
+        "news-intelligence/scripts/sync_news_events.py"
+      ],
+      "documents": [
+        "news-intelligence/references/architecture.md",
+        "news-intelligence/references/llm-reading.md",
+        "news-intelligence/references/maintenance-runbook.md",
+        "news-intelligence/references/sources-and-sync.md"
+      ],
+      "tags": [
+        "数据情报",
+        "connected"
+      ],
+      "notes": "已由 task_manifest 登记。",
+      "orphanClass": "connected",
+      "missingTemplateFieldsBefore": []
+    },
+    {
+      "id": "open-source-integration",
+      "name": "open-source-integration",
+      "title": "小蟹开源项目吸收",
+      "summary": "评估并吸收外部 A 股量化开源项目的可用能力，明确优先级、接入边界和禁止照搬内容。",
+      "category": "部署与工作流",
+      "status": "active",
+      "owner/module": "部署与工作流",
+      "inputs": [
+        ".github 下开源项目、项目清单、需求类型、3.0 架构目标和安全边界。"
+      ],
+      "outputs": [
+        "项目比较、吸收建议、适配边界、禁止项和对应小蟹模块。"
+      ],
+      "dependsOn": [
+        "skill-asset-registry"
+      ],
+      "usedBy": [],
+      "scripts": [],
+      "documents": [
+        "open-source-integration/references/data-source-index.md",
+        "open-source-integration/references/project-inventory.md",
+        "open-source-integration/references/projects/a-share-heatmap.md",
+        "open-source-integration/references/projects/adata.md",
+        "open-source-integration/references/projects/akshare.md",
+        "open-source-integration/references/projects/Ashare.md",
+        "open-source-integration/references/projects/daily_stock_analysis.md",
+        "open-source-integration/references/projects/easyquotation.md",
+        "open-source-integration/references/projects/hikyuu.md",
+        "open-source-integration/references/projects/mootdx.md",
+        "open-source-integration/references/projects/pytdx.md",
+        "open-source-integration/references/projects/Qbot.md",
+        "open-source-integration/references/projects/qlib.md",
+        "open-source-integration/references/projects/QUANTAXIS.md",
+        "open-source-integration/references/projects/rqalpha.md",
+        "open-source-integration/references/projects/vnpy.md",
+        "open-source-integration/references/projects/zvt.md"
+      ],
+      "tags": [
+        "部署与工作流",
+        "standalone-utility"
+      ],
+      "notes": "工具/基础设施类 Skill，可独立调用。",
+      "orphanClass": "standalone-utility",
+      "missingTemplateFieldsBefore": []
+    },
+    {
+      "id": "postmarket-strategy-report",
+      "name": "postmarket-strategy-report",
+      "title": "盘后策略报告",
+      "summary": "为尚未定义的盘后复盘报告保留独立规范入口，当前只固定边界和空正文行为。",
+      "category": "盘后复盘",
+      "status": "active",
+      "owner/module": "盘后复盘",
+      "inputs": [
+        "用户后续确认的盘后模块、字段和结算口径。",
+        "盘前命题、盘中验证记录和收盘后可用数据。"
+      ],
+      "outputs": [
+        "当前只输出共享顶部结构，正文为空。",
+        "模块确认后输出独立盘后规范、生成器、样品和测试。"
+      ],
+      "dependsOn": [
+        "skill-asset-registry",
+        "strategy-report-workflow"
+      ],
+      "usedBy": [
+        "task:strategy-report-postmarket-draft",
+        "task:strategy-report-postmarket-final"
+      ],
+      "scripts": [],
+      "documents": [],
+      "tags": [
+        "盘后复盘",
+        "connected"
+      ],
+      "notes": "已由 task_manifest 登记。",
+      "orphanClass": "connected",
+      "missingTemplateFieldsBefore": []
+    },
+    {
+      "id": "premarket-trading-plan",
+      "name": "premarket-trading-plan",
+      "title": "盘前策略报告",
+      "summary": "以不可变08:50证据、规则化方向倾向和11:30结算，统一生成可回放的盘前预测。",
+      "category": "盘前策略",
+      "status": "active",
+      "owner/module": "盘前策略",
+      "inputs": [
+        "目标交易日、上一交易日和截至08:50的可验证证据。",
+        "市场监控、新闻雷达、市场事件日历、严格申万一级数据和重点方向数据。"
+      ],
+      "outputs": [
+        "`premarket-0850-evidence.json`、`today-forecast-0850.json`、`premarket-0850.json/.md/.html`。",
+        "`today-forecast-0850-settlement.json`，仅记录11:30结算，不改变未定义的盘后页面。"
+      ],
+      "dependsOn": [
+        "market-event-calendar",
+        "skill-asset-registry",
+        "strategy-report-workflow"
+      ],
+      "usedBy": [
+        "task:strategy-report-premarket",
+        "task:strategy-report-premarket-settle"
+      ],
+      "scripts": [
+        "premarket-trading-plan/scripts/generate_premarket_forecast.py"
+      ],
+      "documents": [
+        "premarket-trading-plan/references/forecast-evaluation.md",
+        "premarket-trading-plan/references/forecast-factor-model.md",
+        "premarket-trading-plan/references/forecast-output-contract.md",
+        "premarket-trading-plan/references/forecast-workflow.md",
+        "premarket-trading-plan/references/news-scope.md",
+        "premarket-trading-plan/references/output-contract.md",
+        "premarket-trading-plan/references/report-structure.md",
+        "premarket-trading-plan/references/sector-rotation.md",
+        "premarket-trading-plan/references/trading-mode-coach.md",
+        "premarket-trading-plan/references/us-market-mapping.md"
+      ],
+      "tags": [
+        "盘前策略",
+        "connected"
+      ],
+      "notes": "已由 task_manifest 登记。",
+      "orphanClass": "connected",
+      "missingTemplateFieldsBefore": []
+    },
+    {
+      "id": "project-maintenance",
+      "name": "project-maintenance",
+      "title": "小蟹项目维护",
+      "summary": "承接由 skill-asset-registry 路由过来的项目维护任务，集中管理编码巡检、健康检查、启动修复和依赖恢复。",
+      "category": "项目维护",
+      "status": "needs-review",
+      "owner/module": "项目维护",
+      "inputs": [
+        "3.0 项目目录、ops/scripts 运维脚本、前后端代码、Skill 目录、任务清单、健康检查结果、编码巡检结果、用户截图或报错。"
+      ],
+      "outputs": [
+        "维护诊断结论、修复后的脚本/配置/Skill 文档、计划书备份快照、巡检结果、健康检查结果、必要的后续验证命令。"
+      ],
+      "dependsOn": [
+        "deployment-recovery",
+        "skill-asset-registry"
+      ],
+      "usedBy": [],
+      "scripts": [],
+      "documents": [
+        "project-maintenance/references/maintenance-runbook.md"
+      ],
+      "tags": [
+        "项目维护",
+        "needs-review"
+      ],
+      "notes": "未发现稳定上游入口，需要人工确认是否接入主流程。",
+      "orphanClass": "needs-review",
+      "missingTemplateFieldsBefore": []
+    },
+    {
+      "id": "repository-git-workflow",
+      "name": "repository-git-workflow",
+      "title": "ReviewStock Git 工作流",
+      "summary": "规范 ReviewStock 主仓 Git 提交和推送，保护 token、缓存、运行产物、历史归档和嵌套仓库。",
+      "category": "部署与工作流",
+      "status": "active",
+      "owner/module": "部署与工作流",
+      "inputs": [
+        "git status、待提交变更、版本号、更新说明、安全忽略规则和 git-contract。"
+      ],
+      "outputs": [
+        "安全暂存、提交、推送结果、提交信息和被忽略敏感路径说明。"
+      ],
+      "dependsOn": [
+        "skill-asset-registry"
+      ],
+      "usedBy": [],
+      "scripts": [],
+      "documents": [
+        "repository-git-workflow/references/git-contract.md"
+      ],
+      "tags": [
+        "部署与工作流",
+        "standalone-utility"
+      ],
+      "notes": "工具/基础设施类 Skill，可独立调用。",
+      "orphanClass": "standalone-utility",
+      "missingTemplateFieldsBefore": []
+    },
+    {
+      "id": "review-poster-generator",
+      "name": "review-poster-generator",
+      "title": "复盘海报生成",
+      "summary": "TODO: 根据现有 Skill 内容补充一句中文功能摘要。当前描述参考：用于把正式复盘生成可读的长图或海报，并复用小蟹既有品牌角色和版式契约。",
+      "category": "复盘生成",
+      "status": "needs-review",
+      "owner/module": "复盘生成",
+      "inputs": [
+        "TODO: 补充该 Skill 需要读取的数据、文件、用户输入或前置任务。"
+      ],
+      "outputs": [
+        "TODO: 补充该 Skill 会生成的结论、文件、页面、数据或动作建议。"
+      ],
+      "dependsOn": [
+        "skill-asset-registry"
+      ],
+      "usedBy": [],
+      "scripts": [],
+      "documents": [
+        "review-poster-generator/references/mascot-contract.md",
+        "review-poster-generator/references/poster-contract.md"
+      ],
+      "tags": [
+        "复盘生成",
+        "needs-review"
+      ],
+      "notes": "未发现稳定上游入口，需要人工确认是否接入主流程。",
+      "orphanClass": "needs-review",
+      "missingTemplateFieldsBefore": []
+    },
+    {
+      "id": "review-site-builder",
+      "name": "review-site-builder",
+      "title": "复盘网站生成",
+      "summary": "把复盘与盘前计划渲染到小蟹静态网站，生成首页、详情页、后端数据、情绪日历和必要前端资源。",
+      "category": "复盘生成",
+      "status": "active",
+      "owner/module": "复盘生成",
+      "inputs": [
+        "正式复盘 Markdown、盘前计划 Markdown、站点模板、情绪快照和市场云图数据。"
+      ],
+      "outputs": [
+        "index.html、workspace/site 后端数据、前端资源、复盘详情页和盘前详情页。"
+      ],
+      "dependsOn": [
+        "skill-asset-registry"
+      ],
+      "usedBy": [
+        "task:emotion-server",
+        "task:market-emotion-refresh",
+        "task:site"
+      ],
+      "scripts": [
+        "review-site-builder/scripts/generate_review_site.py",
+        "review-site-builder/scripts/refresh_market_emotion.py",
+        "review-site-builder/scripts/serve_live_emotion.py"
+      ],
+      "documents": [
+        "review-site-builder/references/site-contract.md"
+      ],
+      "tags": [
+        "复盘生成",
+        "connected"
+      ],
+      "notes": "已由 task_manifest 登记。",
+      "orphanClass": "connected",
+      "missingTemplateFieldsBefore": []
+    },
+    {
+      "id": "single-stock-analysis",
+      "name": "single-stock-analysis",
+      "title": "个股分析",
+      "summary": "TODO: 根据现有 Skill 内容补充一句中文功能摘要。当前描述参考：用于指定 A 股个股的中短线、波段和趋势研究，输出证据化的市场环境、行业、基本面、估值、技术结构、风险边界、条件化动作和固定 HTML 报告；不用于无约束批量荐股。",
+      "category": "未分类",
+      "status": "active",
+      "owner/module": "未分类",
+      "inputs": [
+        "股票名称或代码、行情缓存、业务/风险资料、策略模型和技术指标参考。"
+      ],
+      "outputs": [
+        "个股分析结论、风险边界、持仓/非持仓动作，以及固定格式 HTML 研究报告。"
+      ],
+      "dependsOn": [
+        "skill-asset-registry"
+      ],
+      "usedBy": [
+        "task:single-stock-analysis-report"
+      ],
+      "scripts": [
+        "single-stock-analysis/scripts/analyze_boyun_model.py",
+        "single-stock-analysis/scripts/generate_intraday_strategy_charts.py",
+        "single-stock-analysis/scripts/render_holding_debug.py",
+        "single-stock-analysis/scripts/render_stock_analysis.py"
+      ],
+      "documents": [
+        "single-stock-analysis/references/analysis-contract.md",
+        "single-stock-analysis/references/report-contract.md",
+        "single-stock-analysis/references/risk-business-contract.md",
+        "single-stock-analysis/references/strategy-models.md",
+        "single-stock-analysis/references/technical-indicators.md"
+      ],
+      "tags": [
+        "未分类",
+        "connected"
+      ],
+      "notes": "已由 task_manifest 登记。",
+      "orphanClass": "connected",
+      "missingTemplateFieldsBefore": [
+        "中文功能摘要",
+        "依赖",
+        "适用场景"
+      ]
+    },
+    {
+      "id": "skill-asset-registry",
+      "name": "skill-asset-registry",
+      "title": "Skill 总管",
+      "summary": "统一登记小蟹 3.0 所有 Skill、脚本、文档、依赖、复用关系和治理异常，是维护 Skill 体系前必须先读取的总管入口。",
+      "category": "registry",
+      "status": "active",
+      "owner/module": "registry",
+      "inputs": [
+        "`data/skills/current/*/SKILL.md`",
+        "`data/skills/current/*/scripts/`",
+        "`data/skills/current/*/references/`",
+        "`data/skills/current/_shared/references/task_manifest.json`",
+        "3.0 蓝图扫描结果和依赖校验结果。"
+      ],
+      "outputs": [
+        "`references/skill-asset-registry.json`",
+        "`references/skill-asset-registry.md`",
+        "`references/scripts-index.md`",
+        "`references/docs-index.md`",
+        "`references/asset-audit-report.md`"
+      ],
+      "dependsOn": [],
+      "usedBy": [
+        "task:skill-registry"
+      ],
+      "scripts": [],
+      "documents": [
+        "skill-asset-registry/references/asset-audit-report.md",
+        "skill-asset-registry/references/docs-index.md",
+        "skill-asset-registry/references/scripts-index.md",
+        "skill-asset-registry/references/skill-asset-registry.json",
+        "skill-asset-registry/references/skill-asset-registry.md"
+      ],
+      "tags": [
+        "registry",
+        "connected"
+      ],
+      "notes": "已由 task_manifest 登记。",
+      "orphanClass": "connected",
+      "missingTemplateFieldsBefore": []
+    },
+    {
+      "id": "stock-pool-management",
+      "name": "stock-pool-management",
+      "title": "股票池管理",
+      "summary": "维护根目录股票池，处理股票跨池移动、代码映射、板块筛选和候选晋级前的硬过滤。",
+      "category": "数据与行情",
+      "status": "active",
+      "owner/module": "数据与行情",
+      "inputs": [
+        "review_stock_pool.xlsx、股票名称/代码、板块范围、财务数据、代码映射和筛选规则。"
+      ],
+      "outputs": [
+        "更新后的股票池、代码映射、候选清单和需要人工复核的数据缺口。"
+      ],
+      "dependsOn": [
+        "skill-asset-registry"
+      ],
+      "usedBy": [],
+      "scripts": [
+        "stock-pool-management/scripts/select_tau_law_stocks.py"
+      ],
+      "documents": [
+        "stock-pool-management/references/code-map-contract.md",
+        "stock-pool-management/references/excel-contract.md",
+        "stock-pool-management/references/selection-contract.md"
+      ],
+      "tags": [
+        "数据与行情",
+        "standalone"
+      ],
+      "notes": "场景型 Skill，可能不在固定任务链路中。",
+      "orphanClass": "standalone",
+      "missingTemplateFieldsBefore": []
+    },
+    {
+      "id": "strategy-report-workflow",
+      "name": "strategy-report-workflow",
+      "title": "三段式策略报告",
+      "summary": "以“盘前提出假设、盘中验证修正、盘后结算学习”为统一业务链生成结构化策略报告。",
+      "category": "未分类",
+      "status": "needs-review",
+      "owner/module": "未分类",
+      "inputs": [
+        "交易日、报告阶段、快照时间、市场监控、新闻雷达、情绪、热力图和股票池。"
+      ],
+      "outputs": [
+        "`data/workspace/outputs/strategy_reports/YYYY-MM-DD/` 下的规范 JSON 和 Markdown。"
+      ],
+      "dependsOn": [
+        "skill-asset-registry"
+      ],
+      "usedBy": [],
+      "scripts": [
+        "strategy-report-workflow/scripts/generate_strategy_report.py"
+      ],
+      "documents": [
+        "strategy-report-workflow/references/report-contract.md"
+      ],
+      "tags": [
+        "未分类",
+        "needs-review"
+      ],
+      "notes": "未发现稳定上游入口，需要人工确认是否接入主流程。",
+      "orphanClass": "needs-review",
+      "missingTemplateFieldsBefore": []
+    },
+    {
+      "id": "tail-close-overnight-strategy",
+      "name": "tail-close-overnight-strategy",
+      "title": "尾盘隔夜超短",
+      "summary": "维护尾盘隔夜超短模型，先更新全市场评分，再按市场门槛和尾盘确认生成 0-10 个条件候选，并支持无未来函数回测。",
+      "category": "主升/交易模型",
+      "status": "active",
+      "owner/module": "主升/交易模型",
+      "inputs": [
+        "目标日期、知兔活跃池、每日复盘、市场评分文件、尾盘行情、手续费/滑点参数和模型规则。"
+      ],
+      "outputs": [
+        "市场评分 JSON、尾盘候选 Markdown/JSON、资本曲线回测和参数诊断。"
+      ],
+      "dependsOn": [
+        "skill-asset-registry"
+      ],
+      "usedBy": [
+        "task:tail-close-select",
+        "task:tail-close-update-market"
+      ],
+      "scripts": [
+        "tail-close-overnight-strategy/scripts/backtest_tail_close_capital.py",
+        "tail-close-overnight-strategy/scripts/backtest_tail_close_capital_nofuture_v1.py",
+        "tail-close-overnight-strategy/scripts/backtest_tail_close_from_may.py",
+        "tail-close-overnight-strategy/scripts/backtest_tail_close_holding_returns.py",
+        "tail-close-overnight-strategy/scripts/backtest_tail_close_month.py",
+        "tail-close-overnight-strategy/scripts/optimize_tail_close_grid.py",
+        "tail-close-overnight-strategy/scripts/select_tail_close_candidates.py",
+        "tail-close-overnight-strategy/scripts/select_tail_close_candidates_nofuture_v1.py",
+        "tail-close-overnight-strategy/scripts/update_tail_close_market.py",
+        "tail-close-overnight-strategy/scripts/update_tail_close_market_nofuture_v1.py"
+      ],
+      "documents": [
+        "tail-close-overnight-strategy/references/operations-runbook.md",
+        "tail-close-overnight-strategy/references/signal-contract.md"
+      ],
+      "tags": [
+        "主升/交易模型",
+        "connected"
+      ],
+      "notes": "已由 task_manifest 登记。",
+      "orphanClass": "connected",
+      "missingTemplateFieldsBefore": []
+    },
+    {
+      "id": "trading-model-library",
+      "name": "trading-model-library",
+      "title": "小蟹交易模型库",
+      "summary": "统一管理小蟹交易模型、技术指标、盘前命题、复盘评分、个股形态、持仓纪律和失败原因沉淀。",
+      "category": "主升/交易模型",
+      "status": "needs-review",
+      "owner/module": "主升/交易模型",
+      "inputs": [
+        "市场环境、个股结构、盘前命题、复盘结果、技术指标、模型参考和失败案例。"
+      ],
+      "outputs": [
+        "条件化模型判断、评分/回测模板、模型修正规则和中文纪律建议。"
+      ],
+      "dependsOn": [
+        "skill-asset-registry"
+      ],
+      "usedBy": [],
+      "scripts": [
+        "trading-model-library/scripts/analyze_morning_limit_break_next_day.py",
+        "trading-model-library/scripts/premarket_prediction_backtest.py"
+      ],
+      "documents": [
+        "trading-model-library/references/individual-stock-models.md",
+        "trading-model-library/references/mainline-models.md",
+        "trading-model-library/references/model-index.md",
+        "trading-model-library/references/position-risk-models.md",
+        "trading-model-library/references/premarket-prediction-model.md",
+        "trading-model-library/references/scoring-and-backtest.md",
+        "trading-model-library/references/technical-indicator-playbook.md"
+      ],
+      "tags": [
+        "主升/交易模型",
+        "needs-review"
+      ],
+      "notes": "未发现稳定上游入口，需要人工确认是否接入主流程。",
+      "orphanClass": "needs-review",
+      "missingTemplateFieldsBefore": []
+    },
+    {
+      "id": "tushare-market-data",
+      "name": "tushare-market-data",
+      "title": "Tushare Market Data",
+      "summary": "维护 Tushare 作为最高优先级结构化数据源，覆盖 A股基础、行情、每日指标、估值、市值、财务、资金流、行业概念、指数、ETF基金、期货期权、宏观和 AI 适配规则。",
+      "category": "数据与行情",
+      "status": "active",
+      "owner/module": "数据与行情",
+      "inputs": [
+        "Tushare token、本地配置、官方接口文档、权限/积分说明。",
+        "下游模块需要的字段、交易日、股票代码、指数代码、行业/概念代码。",
+        "Tushare接口响应、错误、限流、空数据和字段覆盖率。"
+      ],
+      "outputs": [
+        "Tushare字段取数方案、API选择、批量策略和权限判断。",
+        "可写入后端审计的来源状态、覆盖率、失败原因和降级建议。"
+      ],
+      "dependsOn": [
+        "skill-asset-registry"
+      ],
+      "usedBy": [],
+      "scripts": [],
+      "documents": [
+        "tushare-market-data/references/tushare-data-source.md"
+      ],
+      "tags": [
+        "数据与行情",
+        "standalone-utility"
+      ],
+      "notes": "工具/基础设施类 Skill，可独立调用。",
+      "orphanClass": "standalone-utility",
+      "missingTemplateFieldsBefore": []
+    },
+    {
+      "id": "vocechat-bot-maintenance",
+      "name": "vocechat-bot-maintenance",
+      "title": "VoceChat Bot 维护",
+      "summary": "用于配置、开发、接入、排障和回滚小蟹 3.0 的 VoceChat bot 五段式市场摘要推送链路；当需要修改频道推送、机器人客户端、定时消息、market-daily 摘要、Markdown/文本发送、失败重试、本地配置、测试或维护文档时使用。必须避免推送个股买卖指令、策略结论和复盘正文。",
+      "category": "项目维护",
+      "status": "needs-review",
+      "owner/module": "项目维护",
+      "inputs": [
+        "VoceChat base URL、API Key、频道 `group_id`、推送时间段。",
+        "`market_monitor`、`market_crowding`、`theme_leadership` 返回的结构化市场数据。",
+        "现有 scheduler / task center / notification 结构。"
+      ],
+      "outputs": [
+        "可运行的 VoceChat 市场摘要推送任务。",
+        "可复用的 dry-run、配置检查、错误日志和单元测试。",
+        "接入说明、回滚说明、维护说明。"
+      ],
+      "dependsOn": [
+        "skill-asset-registry"
+      ],
+      "usedBy": [],
+      "scripts": [],
+      "documents": [
+        "vocechat-bot-maintenance/references/vocechat-bot-maintenance.md"
+      ],
+      "tags": [
+        "项目维护",
+        "needs-review"
+      ],
+      "notes": "未发现稳定上游入口，需要人工确认是否接入主流程。",
+      "orphanClass": "needs-review",
+      "missingTemplateFieldsBefore": []
+    },
+    {
+      "id": "zhitu-market-data",
+      "name": "zhitu-market-data",
+      "title": "小蟹知兔数据",
+      "summary": "统一小蟹行情数据入口，管理知兔 token、接口选择、缓存、限速、对子数测试和公开源兜底。",
+      "category": "数据与行情",
+      "status": "active",
+      "owner/module": "数据与行情",
+      "inputs": [
+        "token.json、知兔接口、行情查询参数、日期范围、缓存目录和数据需求。"
+      ],
+      "outputs": [
+        "标准 `DataResult`、市场监控聚合数据、行情缓存、调试输出、对子数统计、接口来源记录、数据质量说明、数据可得性审计状态和字段/限频/兜底缺口说明。"
+      ],
+      "dependsOn": [
+        "skill-asset-registry"
+      ],
+      "usedBy": [],
+      "scripts": [
+        "zhitu-market-data/scripts/query_pair_price_pattern.py"
+      ],
+      "documents": [
+        "zhitu-market-data/references/capital-flow-industry-classification.md",
+        "zhitu-market-data/references/data-source-map.md",
+        "zhitu-market-data/references/zhitu-api-map.md",
+        "zhitu-market-data/references/zhitu-official-api-docs.md"
+      ],
+      "tags": [
+        "数据与行情",
+        "standalone-utility"
+      ],
+      "notes": "工具/基础设施类 Skill，可独立调用。",
+      "orphanClass": "standalone-utility",
+      "missingTemplateFieldsBefore": []
+    }
+  ],
+  "scripts": [
+    {
+      "id": "script:_shared/scripts/api_client.py",
+      "path": "_shared/scripts/api_client.py",
+      "name": "api_client.py",
+      "purpose": "数据接口/客户端脚本",
+      "usedBySkills": [],
+      "shared": true,
+      "status": "active",
+      "exists": true,
+      "notes": "共享脚本，由 _shared 管理。"
+    },
+    {
+      "id": "script:_shared/scripts/govern_skill_assets.py",
+      "path": "_shared/scripts/govern_skill_assets.py",
+      "name": "govern_skill_assets.py",
+      "purpose": "Skill 运行脚本",
+      "usedBySkills": [
+        "skill-asset-registry",
+        "task:skill-registry"
+      ],
+      "shared": true,
+      "status": "active",
+      "exists": true,
+      "notes": "共享脚本，由 _shared 管理。"
+    },
+    {
+      "id": "script:_shared/scripts/task.py",
+      "path": "_shared/scripts/task.py",
+      "name": "task.py",
+      "purpose": "Skill 运行脚本",
+      "usedBySkills": [],
+      "shared": true,
+      "status": "active",
+      "exists": true,
+      "notes": "共享脚本，由 _shared 管理。"
+    },
+    {
+      "id": "script:_shared/scripts/verify.py",
+      "path": "_shared/scripts/verify.py",
+      "name": "verify.py",
+      "purpose": "校验/测试脚本",
+      "usedBySkills": [],
+      "shared": true,
+      "status": "active",
+      "exists": true,
+      "notes": "共享脚本，由 _shared 管理。"
+    },
+    {
+      "id": "script:daily-review-report/scripts/api_client.py",
+      "path": "daily-review-report/scripts/api_client.py",
+      "name": "api_client.py",
+      "purpose": "数据接口/客户端脚本",
+      "usedBySkills": [
+        "daily-review-report"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:daily-review-report/scripts/generate_daily_review.py",
+      "path": "daily-review-report/scripts/generate_daily_review.py",
+      "name": "generate_daily_review.py",
+      "purpose": "生成类脚本",
+      "usedBySkills": [
+        "daily-review-report"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:daily-review-report/scripts/market_data.py",
+      "path": "daily-review-report/scripts/market_data.py",
+      "name": "market_data.py",
+      "purpose": "Skill 运行脚本",
+      "usedBySkills": [
+        "daily-review-report"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:daily-review-report/scripts/review_renderer.py",
+      "path": "daily-review-report/scripts/review_renderer.py",
+      "name": "review_renderer.py",
+      "purpose": "Skill 运行脚本",
+      "usedBySkills": [
+        "daily-review-report"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:intraday-t-monitoring/scripts/intraday_t_monitor.py",
+      "path": "intraday-t-monitoring/scripts/intraday_t_monitor.py",
+      "name": "intraday_t_monitor.py",
+      "purpose": "Skill 运行脚本",
+      "usedBySkills": [
+        "intraday-t-monitoring"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:joinquant-strategy-export/scripts/generate_joinquant_strategy.py",
+      "path": "joinquant-strategy-export/scripts/generate_joinquant_strategy.py",
+      "name": "generate_joinquant_strategy.py",
+      "purpose": "生成类脚本",
+      "usedBySkills": [
+        "joinquant-strategy-export"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:main-uptrend-decision/scripts/decision_system/__init__.py",
+      "path": "main-uptrend-decision/scripts/decision_system/__init__.py",
+      "name": "__init__.py",
+      "purpose": "Skill 运行脚本",
+      "usedBySkills": [
+        "main-uptrend-decision"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:main-uptrend-decision/scripts/decision_system/financial_filters.py",
+      "path": "main-uptrend-decision/scripts/decision_system/financial_filters.py",
+      "name": "financial_filters.py",
+      "purpose": "Skill 运行脚本",
+      "usedBySkills": [
+        "main-uptrend-decision"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:main-uptrend-decision/scripts/decision_system/inputs.py",
+      "path": "main-uptrend-decision/scripts/decision_system/inputs.py",
+      "name": "inputs.py",
+      "purpose": "Skill 运行脚本",
+      "usedBySkills": [
+        "main-uptrend-decision"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:main-uptrend-decision/scripts/decision_system/mainlines.py",
+      "path": "main-uptrend-decision/scripts/decision_system/mainlines.py",
+      "name": "mainlines.py",
+      "purpose": "Skill 运行脚本",
+      "usedBySkills": [
+        "main-uptrend-decision"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:main-uptrend-decision/scripts/decision_system/market.py",
+      "path": "main-uptrend-decision/scripts/decision_system/market.py",
+      "name": "market.py",
+      "purpose": "Skill 运行脚本",
+      "usedBySkills": [
+        "main-uptrend-decision"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:main-uptrend-decision/scripts/decision_system/market_data.py",
+      "path": "main-uptrend-decision/scripts/decision_system/market_data.py",
+      "name": "market_data.py",
+      "purpose": "Skill 运行脚本",
+      "usedBySkills": [
+        "main-uptrend-decision"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:main-uptrend-decision/scripts/decision_system/paths.py",
+      "path": "main-uptrend-decision/scripts/decision_system/paths.py",
+      "name": "paths.py",
+      "purpose": "Skill 运行脚本",
+      "usedBySkills": [
+        "main-uptrend-decision"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:main-uptrend-decision/scripts/decision_system/pipeline.py",
+      "path": "main-uptrend-decision/scripts/decision_system/pipeline.py",
+      "name": "pipeline.py",
+      "purpose": "Skill 运行脚本",
+      "usedBySkills": [
+        "main-uptrend-decision"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:main-uptrend-decision/scripts/decision_system/plans.py",
+      "path": "main-uptrend-decision/scripts/decision_system/plans.py",
+      "name": "plans.py",
+      "purpose": "Skill 运行脚本",
+      "usedBySkills": [
+        "main-uptrend-decision"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:main-uptrend-decision/scripts/decision_system/renderer.py",
+      "path": "main-uptrend-decision/scripts/decision_system/renderer.py",
+      "name": "renderer.py",
+      "purpose": "Skill 运行脚本",
+      "usedBySkills": [
+        "main-uptrend-decision"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:main-uptrend-decision/scripts/decision_system/stocks.py",
+      "path": "main-uptrend-decision/scripts/decision_system/stocks.py",
+      "name": "stocks.py",
+      "purpose": "Skill 运行脚本",
+      "usedBySkills": [
+        "main-uptrend-decision"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:main-uptrend-decision/scripts/decision_system/text_tools.py",
+      "path": "main-uptrend-decision/scripts/decision_system/text_tools.py",
+      "name": "text_tools.py",
+      "purpose": "Skill 运行脚本",
+      "usedBySkills": [
+        "main-uptrend-decision"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:main-uptrend-decision/scripts/decision_system/top_risk.py",
+      "path": "main-uptrend-decision/scripts/decision_system/top_risk.py",
+      "name": "top_risk.py",
+      "purpose": "Skill 运行脚本",
+      "usedBySkills": [
+        "main-uptrend-decision"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:main-uptrend-decision/scripts/generate_decision_report.py",
+      "path": "main-uptrend-decision/scripts/generate_decision_report.py",
+      "name": "generate_decision_report.py",
+      "purpose": "生成类脚本",
+      "usedBySkills": [
+        "main-uptrend-decision"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:market-crowding-monitor/scripts/refresh_market_crowding.py",
+      "path": "market-crowding-monitor/scripts/refresh_market_crowding.py",
+      "name": "refresh_market_crowding.py",
+      "purpose": "数据刷新/更新脚本",
+      "usedBySkills": [
+        "market-crowding-monitor"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:market-emotion-indicator/scripts/audit_market_risk_opportunity.py",
+      "path": "market-emotion-indicator/scripts/audit_market_risk_opportunity.py",
+      "name": "audit_market_risk_opportunity.py",
+      "purpose": "Skill 运行脚本",
+      "usedBySkills": [
+        "market-emotion-indicator"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:market-emotion-indicator/scripts/refresh_market_profit_loss.py",
+      "path": "market-emotion-indicator/scripts/refresh_market_profit_loss.py",
+      "name": "refresh_market_profit_loss.py",
+      "purpose": "数据刷新/更新脚本",
+      "usedBySkills": [
+        "market-emotion-indicator"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:market-emotion-indicator/scripts/refresh_market_risk_opportunity.py",
+      "path": "market-emotion-indicator/scripts/refresh_market_risk_opportunity.py",
+      "name": "refresh_market_risk_opportunity.py",
+      "purpose": "数据刷新/更新脚本",
+      "usedBySkills": [
+        "market-emotion-indicator"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:market-event-calendar/scripts/manage_market_events.py",
+      "path": "market-event-calendar/scripts/manage_market_events.py",
+      "name": "manage_market_events.py",
+      "purpose": "Skill 运行脚本",
+      "usedBySkills": [
+        "market-event-calendar"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:market-event-calendar/scripts/refresh_market_events.py",
+      "path": "market-event-calendar/scripts/refresh_market_events.py",
+      "name": "refresh_market_events.py",
+      "purpose": "数据刷新/更新脚本",
+      "usedBySkills": [
+        "market-event-calendar"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:market-heatmap/scripts/refresh_market_cap_cache.py",
+      "path": "market-heatmap/scripts/refresh_market_cap_cache.py",
+      "name": "refresh_market_cap_cache.py",
+      "purpose": "数据刷新/更新脚本",
+      "usedBySkills": [
+        "market-heatmap"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:mom-index-observer/scripts/run_mom_index.py",
+      "path": "mom-index-observer/scripts/run_mom_index.py",
+      "name": "run_mom_index.py",
+      "purpose": "Skill 运行脚本",
+      "usedBySkills": [
+        "mom-index-observer"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:news-intelligence/scripts/reindex_news_events.py",
+      "path": "news-intelligence/scripts/reindex_news_events.py",
+      "name": "reindex_news_events.py",
+      "purpose": "Skill 运行脚本",
+      "usedBySkills": [
+        "news-intelligence"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:news-intelligence/scripts/sync_news_events.py",
+      "path": "news-intelligence/scripts/sync_news_events.py",
+      "name": "sync_news_events.py",
+      "purpose": "Skill 运行脚本",
+      "usedBySkills": [
+        "news-intelligence"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:premarket-trading-plan/scripts/generate_premarket_forecast.py",
+      "path": "premarket-trading-plan/scripts/generate_premarket_forecast.py",
+      "name": "generate_premarket_forecast.py",
+      "purpose": "生成类脚本",
+      "usedBySkills": [
+        "premarket-trading-plan"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:review-site-builder/scripts/generate_review_site.py",
+      "path": "review-site-builder/scripts/generate_review_site.py",
+      "name": "generate_review_site.py",
+      "purpose": "生成类脚本",
+      "usedBySkills": [
+        "review-site-builder"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:review-site-builder/scripts/refresh_market_emotion.py",
+      "path": "review-site-builder/scripts/refresh_market_emotion.py",
+      "name": "refresh_market_emotion.py",
+      "purpose": "数据刷新/更新脚本",
+      "usedBySkills": [
+        "review-site-builder"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:review-site-builder/scripts/serve_live_emotion.py",
+      "path": "review-site-builder/scripts/serve_live_emotion.py",
+      "name": "serve_live_emotion.py",
+      "purpose": "Skill 运行脚本",
+      "usedBySkills": [
+        "review-site-builder"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:single-stock-analysis/scripts/analyze_boyun_model.py",
+      "path": "single-stock-analysis/scripts/analyze_boyun_model.py",
+      "name": "analyze_boyun_model.py",
+      "purpose": "Skill 运行脚本",
+      "usedBySkills": [
+        "single-stock-analysis"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:single-stock-analysis/scripts/generate_intraday_strategy_charts.py",
+      "path": "single-stock-analysis/scripts/generate_intraday_strategy_charts.py",
+      "name": "generate_intraday_strategy_charts.py",
+      "purpose": "生成类脚本",
+      "usedBySkills": [
+        "single-stock-analysis"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:single-stock-analysis/scripts/render_holding_debug.py",
+      "path": "single-stock-analysis/scripts/render_holding_debug.py",
+      "name": "render_holding_debug.py",
+      "purpose": "Skill 运行脚本",
+      "usedBySkills": [
+        "single-stock-analysis"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:single-stock-analysis/scripts/render_stock_analysis.py",
+      "path": "single-stock-analysis/scripts/render_stock_analysis.py",
+      "name": "render_stock_analysis.py",
+      "purpose": "Skill 运行脚本",
+      "usedBySkills": [
+        "single-stock-analysis"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:stock-pool-management/scripts/select_tau_law_stocks.py",
+      "path": "stock-pool-management/scripts/select_tau_law_stocks.py",
+      "name": "select_tau_law_stocks.py",
+      "purpose": "Skill 运行脚本",
+      "usedBySkills": [
+        "stock-pool-management"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:strategy-report-workflow/scripts/generate_strategy_report.py",
+      "path": "strategy-report-workflow/scripts/generate_strategy_report.py",
+      "name": "generate_strategy_report.py",
+      "purpose": "生成类脚本",
+      "usedBySkills": [
+        "strategy-report-workflow"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:tail-close-overnight-strategy/scripts/backtest_tail_close_capital.py",
+      "path": "tail-close-overnight-strategy/scripts/backtest_tail_close_capital.py",
+      "name": "backtest_tail_close_capital.py",
+      "purpose": "校验/测试脚本",
+      "usedBySkills": [
+        "tail-close-overnight-strategy"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:tail-close-overnight-strategy/scripts/backtest_tail_close_capital_nofuture_v1.py",
+      "path": "tail-close-overnight-strategy/scripts/backtest_tail_close_capital_nofuture_v1.py",
+      "name": "backtest_tail_close_capital_nofuture_v1.py",
+      "purpose": "校验/测试脚本",
+      "usedBySkills": [
+        "tail-close-overnight-strategy"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:tail-close-overnight-strategy/scripts/backtest_tail_close_from_may.py",
+      "path": "tail-close-overnight-strategy/scripts/backtest_tail_close_from_may.py",
+      "name": "backtest_tail_close_from_may.py",
+      "purpose": "校验/测试脚本",
+      "usedBySkills": [
+        "tail-close-overnight-strategy"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:tail-close-overnight-strategy/scripts/backtest_tail_close_holding_returns.py",
+      "path": "tail-close-overnight-strategy/scripts/backtest_tail_close_holding_returns.py",
+      "name": "backtest_tail_close_holding_returns.py",
+      "purpose": "校验/测试脚本",
+      "usedBySkills": [
+        "tail-close-overnight-strategy"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:tail-close-overnight-strategy/scripts/backtest_tail_close_month.py",
+      "path": "tail-close-overnight-strategy/scripts/backtest_tail_close_month.py",
+      "name": "backtest_tail_close_month.py",
+      "purpose": "校验/测试脚本",
+      "usedBySkills": [
+        "tail-close-overnight-strategy"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:tail-close-overnight-strategy/scripts/optimize_tail_close_grid.py",
+      "path": "tail-close-overnight-strategy/scripts/optimize_tail_close_grid.py",
+      "name": "optimize_tail_close_grid.py",
+      "purpose": "Skill 运行脚本",
+      "usedBySkills": [
+        "tail-close-overnight-strategy"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:tail-close-overnight-strategy/scripts/select_tail_close_candidates.py",
+      "path": "tail-close-overnight-strategy/scripts/select_tail_close_candidates.py",
+      "name": "select_tail_close_candidates.py",
+      "purpose": "Skill 运行脚本",
+      "usedBySkills": [
+        "tail-close-overnight-strategy"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:tail-close-overnight-strategy/scripts/select_tail_close_candidates_nofuture_v1.py",
+      "path": "tail-close-overnight-strategy/scripts/select_tail_close_candidates_nofuture_v1.py",
+      "name": "select_tail_close_candidates_nofuture_v1.py",
+      "purpose": "Skill 运行脚本",
+      "usedBySkills": [
+        "tail-close-overnight-strategy"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:tail-close-overnight-strategy/scripts/update_tail_close_market.py",
+      "path": "tail-close-overnight-strategy/scripts/update_tail_close_market.py",
+      "name": "update_tail_close_market.py",
+      "purpose": "数据刷新/更新脚本",
+      "usedBySkills": [
+        "tail-close-overnight-strategy"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:tail-close-overnight-strategy/scripts/update_tail_close_market_nofuture_v1.py",
+      "path": "tail-close-overnight-strategy/scripts/update_tail_close_market_nofuture_v1.py",
+      "name": "update_tail_close_market_nofuture_v1.py",
+      "purpose": "数据刷新/更新脚本",
+      "usedBySkills": [
+        "tail-close-overnight-strategy"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:trading-model-library/scripts/analyze_morning_limit_break_next_day.py",
+      "path": "trading-model-library/scripts/analyze_morning_limit_break_next_day.py",
+      "name": "analyze_morning_limit_break_next_day.py",
+      "purpose": "Skill 运行脚本",
+      "usedBySkills": [
+        "trading-model-library"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:trading-model-library/scripts/premarket_prediction_backtest.py",
+      "path": "trading-model-library/scripts/premarket_prediction_backtest.py",
+      "name": "premarket_prediction_backtest.py",
+      "purpose": "校验/测试脚本",
+      "usedBySkills": [
+        "trading-model-library"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    },
+    {
+      "id": "script:zhitu-market-data/scripts/query_pair_price_pattern.py",
+      "path": "zhitu-market-data/scripts/query_pair_price_pattern.py",
+      "name": "query_pair_price_pattern.py",
+      "purpose": "Skill 运行脚本",
+      "usedBySkills": [
+        "zhitu-market-data"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill 管理。"
+    }
+  ],
+  "documents": [
+    {
+      "id": "document:_shared/references/base-tags.md",
+      "path": "_shared/references/base-tags.md",
+      "name": "base-tags.md",
+      "purpose": "全局中文输出与基础标签规范",
+      "usedBySkills": [
+        "daily-review-report",
+        "intraday-note-archive",
+        "review-poster-generator"
+      ],
+      "shared": true,
+      "status": "active",
+      "exists": true,
+      "notes": "共享文档，由 _shared 管理。"
+    },
+    {
+      "id": "document:_shared/references/skill-optimization-playbook.md",
+      "path": "_shared/references/skill-optimization-playbook.md",
+      "name": "skill-optimization-playbook.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "共享文档，由 _shared 管理。"
+    },
+    {
+      "id": "document:_shared/references/task_manifest.json",
+      "path": "_shared/references/task_manifest.json",
+      "name": "task_manifest.json",
+      "purpose": "3.0 任务入口和校验清单",
+      "usedBySkills": [
+        "market-pass-line",
+        "mom-index-observer",
+        "skill-asset-registry"
+      ],
+      "shared": true,
+      "status": "active",
+      "exists": true,
+      "notes": "共享文档，由 _shared 管理。"
+    },
+    {
+      "id": "document:_shared/references/technical-indicator-playbook.md",
+      "path": "_shared/references/technical-indicator-playbook.md",
+      "name": "technical-indicator-playbook.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "daily-review-report",
+        "intraday-t-monitoring",
+        "single-stock-analysis"
+      ],
+      "shared": true,
+      "status": "active",
+      "exists": true,
+      "notes": "共享文档，由 _shared 管理。"
+    },
+    {
+      "id": "document:daily-analysis-pipeline/references/daily-stock-analysis-pattern.md",
+      "path": "daily-analysis-pipeline/references/daily-stock-analysis-pattern.md",
+      "name": "daily-stock-analysis-pattern.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "daily-analysis-pipeline",
+        "daily-review-report"
+      ],
+      "shared": true,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:daily-analysis-pipeline/references/data-source-map.md",
+      "path": "daily-analysis-pipeline/references/data-source-map.md",
+      "name": "data-source-map.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "daily-analysis-pipeline"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:daily-review-report/references/data-contract.md",
+      "path": "daily-review-report/references/data-contract.md",
+      "name": "data-contract.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "daily-review-report"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:daily-review-report/references/decision-model-learning.md",
+      "path": "daily-review-report/references/decision-model-learning.md",
+      "name": "decision-model-learning.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "daily-review-report"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:daily-review-report/references/holding-target-price.md",
+      "path": "daily-review-report/references/holding-target-price.md",
+      "name": "holding-target-price.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "daily-review-report"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:daily-review-report/references/market-emotion.md",
+      "path": "daily-review-report/references/market-emotion.md",
+      "name": "market-emotion.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "daily-review-report"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:daily-review-report/references/review-contract.md",
+      "path": "daily-review-report/references/review-contract.md",
+      "name": "review-contract.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "daily-review-report"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:deployment-recovery/references/deployment-paths.md",
+      "path": "deployment-recovery/references/deployment-paths.md",
+      "name": "deployment-paths.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "deployment-recovery"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:deployment-recovery/references/recovery-checklist.md",
+      "path": "deployment-recovery/references/recovery-checklist.md",
+      "name": "recovery-checklist.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "deployment-recovery"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:eastmoney-market-data/references/eastmoney-data-source.md",
+      "path": "eastmoney-market-data/references/eastmoney-data-source.md",
+      "name": "eastmoney-data-source.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "eastmoney-market-data",
+        "market-data-source-router"
+      ],
+      "shared": true,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:intraday-note-archive/references/case-schema.md",
+      "path": "intraday-note-archive/references/case-schema.md",
+      "name": "case-schema.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "intraday-note-archive"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:intraday-note-archive/references/input-contract.md",
+      "path": "intraday-note-archive/references/input-contract.md",
+      "name": "input-contract.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "intraday-note-archive"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:intraday-t-monitoring/references/intraday-t-strategy.md",
+      "path": "intraday-t-monitoring/references/intraday-t-strategy.md",
+      "name": "intraday-t-strategy.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "intraday-t-monitoring"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:joinquant-strategy-export/references/codex-to-joinquant.md",
+      "path": "joinquant-strategy-export/references/codex-to-joinquant.md",
+      "name": "codex-to-joinquant.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "joinquant-strategy-export"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:joinquant-strategy-export/references/joinquant-api-summary.md",
+      "path": "joinquant-strategy-export/references/joinquant-api-summary.md",
+      "name": "joinquant-api-summary.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "joinquant-strategy-export"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:llm-integration/references/configuration.md",
+      "path": "llm-integration/references/configuration.md",
+      "name": "configuration.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "llm-integration"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:llm-integration/references/consumer-contract.md",
+      "path": "llm-integration/references/consumer-contract.md",
+      "name": "consumer-contract.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "llm-integration"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:llm-integration/references/safety-and-operations.md",
+      "path": "llm-integration/references/safety-and-operations.md",
+      "name": "safety-and-operations.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "llm-integration"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:main-uptrend-decision/references/mainline-contract.md",
+      "path": "main-uptrend-decision/references/mainline-contract.md",
+      "name": "mainline-contract.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "main-uptrend-decision"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:main-uptrend-decision/references/market-cycle-contract.md",
+      "path": "main-uptrend-decision/references/market-cycle-contract.md",
+      "name": "market-cycle-contract.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "main-uptrend-decision"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:main-uptrend-decision/references/stock-selection-contract.md",
+      "path": "main-uptrend-decision/references/stock-selection-contract.md",
+      "name": "stock-selection-contract.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "main-uptrend-decision"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:main-uptrend-decision/references/top-risk-contract.md",
+      "path": "main-uptrend-decision/references/top-risk-contract.md",
+      "name": "top-risk-contract.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "main-uptrend-decision"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:main-uptrend-decision/references/trade-plan-contract.md",
+      "path": "main-uptrend-decision/references/trade-plan-contract.md",
+      "name": "trade-plan-contract.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "main-uptrend-decision"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:market-crowding-monitor/references/crowding-model.md",
+      "path": "market-crowding-monitor/references/crowding-model.md",
+      "name": "crowding-model.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "market-crowding-monitor"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:market-crowding-monitor/references/data-contract.md",
+      "path": "market-crowding-monitor/references/data-contract.md",
+      "name": "data-contract.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "market-crowding-monitor"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:market-crowding-monitor/references/operations.md",
+      "path": "market-crowding-monitor/references/operations.md",
+      "name": "operations.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "market-crowding-monitor"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:market-crowding-monitor/references/theme-leadership-calendar.md",
+      "path": "market-crowding-monitor/references/theme-leadership-calendar.md",
+      "name": "theme-leadership-calendar.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "market-crowding-monitor"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:market-crowding-monitor/references/watchlist-on-demand.md",
+      "path": "market-crowding-monitor/references/watchlist-on-demand.md",
+      "name": "watchlist-on-demand.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "market-crowding-monitor"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:market-data-source-router/references/data-source-capability-map.md",
+      "path": "market-data-source-router/references/data-source-capability-map.md",
+      "name": "data-source-capability-map.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "eastmoney-market-data",
+        "market-crowding-monitor",
+        "market-data-source-router",
+        "tushare-market-data"
+      ],
+      "shared": true,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:market-emotion-indicator/references/composite-arbr-model.md",
+      "path": "market-emotion-indicator/references/composite-arbr-model.md",
+      "name": "composite-arbr-model.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "market-emotion-indicator"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:market-emotion-indicator/references/emotion-architecture.md",
+      "path": "market-emotion-indicator/references/emotion-architecture.md",
+      "name": "emotion-architecture.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "market-emotion-indicator"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:market-emotion-indicator/references/risk-opportunity-position-model.md",
+      "path": "market-emotion-indicator/references/risk-opportunity-position-model.md",
+      "name": "risk-opportunity-position-model.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "market-emotion-indicator"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:market-event-calendar/references/calendar-contract.md",
+      "path": "market-event-calendar/references/calendar-contract.md",
+      "name": "calendar-contract.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "market-event-calendar"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:market-event-calendar/references/event-policy.md",
+      "path": "market-event-calendar/references/event-policy.md",
+      "name": "event-policy.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "market-event-calendar"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:market-heatmap/references/a-share-heatmap-pattern.md",
+      "path": "market-heatmap/references/a-share-heatmap-pattern.md",
+      "name": "a-share-heatmap-pattern.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "market-heatmap"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:market-heatmap/references/data-source-map.md",
+      "path": "market-heatmap/references/data-source-map.md",
+      "name": "data-source-map.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "market-heatmap"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:market-pass-line/references/data-contract.md",
+      "path": "market-pass-line/references/data-contract.md",
+      "name": "data-contract.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "market-pass-line"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:market-pass-line/references/methodology.md",
+      "path": "market-pass-line/references/methodology.md",
+      "name": "methodology.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "market-pass-line"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:market-pass-line/references/operations.md",
+      "path": "market-pass-line/references/operations.md",
+      "name": "operations.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "market-pass-line"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:mom-index-observer/references/data-contract.md",
+      "path": "mom-index-observer/references/data-contract.md",
+      "name": "data-contract.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "mom-index-observer"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:mom-index-observer/references/methodology.md",
+      "path": "mom-index-observer/references/methodology.md",
+      "name": "methodology.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "mom-index-observer"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:mom-index-observer/references/operations.md",
+      "path": "mom-index-observer/references/operations.md",
+      "name": "operations.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "mom-index-observer"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:news-intelligence/references/architecture.md",
+      "path": "news-intelligence/references/architecture.md",
+      "name": "architecture.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "news-intelligence"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:news-intelligence/references/llm-reading.md",
+      "path": "news-intelligence/references/llm-reading.md",
+      "name": "llm-reading.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "llm-integration",
+        "news-intelligence"
+      ],
+      "shared": true,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:news-intelligence/references/maintenance-runbook.md",
+      "path": "news-intelligence/references/maintenance-runbook.md",
+      "name": "maintenance-runbook.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "news-intelligence"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:news-intelligence/references/sources-and-sync.md",
+      "path": "news-intelligence/references/sources-and-sync.md",
+      "name": "sources-and-sync.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "news-intelligence"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:open-source-integration/references/data-source-index.md",
+      "path": "open-source-integration/references/data-source-index.md",
+      "name": "data-source-index.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "open-source-integration"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:open-source-integration/references/project-inventory.md",
+      "path": "open-source-integration/references/project-inventory.md",
+      "name": "project-inventory.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "open-source-integration"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:open-source-integration/references/projects/Ashare.md",
+      "path": "open-source-integration/references/projects/Ashare.md",
+      "name": "Ashare.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "open-source-integration"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:open-source-integration/references/projects/QUANTAXIS.md",
+      "path": "open-source-integration/references/projects/QUANTAXIS.md",
+      "name": "QUANTAXIS.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "open-source-integration"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:open-source-integration/references/projects/Qbot.md",
+      "path": "open-source-integration/references/projects/Qbot.md",
+      "name": "Qbot.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "open-source-integration"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:open-source-integration/references/projects/a-share-heatmap.md",
+      "path": "open-source-integration/references/projects/a-share-heatmap.md",
+      "name": "a-share-heatmap.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "open-source-integration"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:open-source-integration/references/projects/adata.md",
+      "path": "open-source-integration/references/projects/adata.md",
+      "name": "adata.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "open-source-integration"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:open-source-integration/references/projects/akshare.md",
+      "path": "open-source-integration/references/projects/akshare.md",
+      "name": "akshare.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "open-source-integration"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:open-source-integration/references/projects/daily_stock_analysis.md",
+      "path": "open-source-integration/references/projects/daily_stock_analysis.md",
+      "name": "daily_stock_analysis.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "open-source-integration"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:open-source-integration/references/projects/easyquotation.md",
+      "path": "open-source-integration/references/projects/easyquotation.md",
+      "name": "easyquotation.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "open-source-integration"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:open-source-integration/references/projects/hikyuu.md",
+      "path": "open-source-integration/references/projects/hikyuu.md",
+      "name": "hikyuu.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "open-source-integration"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:open-source-integration/references/projects/mootdx.md",
+      "path": "open-source-integration/references/projects/mootdx.md",
+      "name": "mootdx.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "open-source-integration"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:open-source-integration/references/projects/pytdx.md",
+      "path": "open-source-integration/references/projects/pytdx.md",
+      "name": "pytdx.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "open-source-integration"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:open-source-integration/references/projects/qlib.md",
+      "path": "open-source-integration/references/projects/qlib.md",
+      "name": "qlib.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "open-source-integration"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:open-source-integration/references/projects/rqalpha.md",
+      "path": "open-source-integration/references/projects/rqalpha.md",
+      "name": "rqalpha.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "open-source-integration"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:open-source-integration/references/projects/vnpy.md",
+      "path": "open-source-integration/references/projects/vnpy.md",
+      "name": "vnpy.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "open-source-integration"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:open-source-integration/references/projects/zvt.md",
+      "path": "open-source-integration/references/projects/zvt.md",
+      "name": "zvt.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "open-source-integration"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:premarket-trading-plan/references/forecast-evaluation.md",
+      "path": "premarket-trading-plan/references/forecast-evaluation.md",
+      "name": "forecast-evaluation.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "premarket-trading-plan"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:premarket-trading-plan/references/forecast-factor-model.md",
+      "path": "premarket-trading-plan/references/forecast-factor-model.md",
+      "name": "forecast-factor-model.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "premarket-trading-plan"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:premarket-trading-plan/references/forecast-output-contract.md",
+      "path": "premarket-trading-plan/references/forecast-output-contract.md",
+      "name": "forecast-output-contract.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "premarket-trading-plan"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:premarket-trading-plan/references/forecast-workflow.md",
+      "path": "premarket-trading-plan/references/forecast-workflow.md",
+      "name": "forecast-workflow.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "premarket-trading-plan"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:premarket-trading-plan/references/news-scope.md",
+      "path": "premarket-trading-plan/references/news-scope.md",
+      "name": "news-scope.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "news-intelligence",
+        "premarket-trading-plan"
+      ],
+      "shared": true,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:premarket-trading-plan/references/output-contract.md",
+      "path": "premarket-trading-plan/references/output-contract.md",
+      "name": "output-contract.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "premarket-trading-plan"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:premarket-trading-plan/references/report-structure.md",
+      "path": "premarket-trading-plan/references/report-structure.md",
+      "name": "report-structure.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "premarket-trading-plan"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:premarket-trading-plan/references/sector-rotation.md",
+      "path": "premarket-trading-plan/references/sector-rotation.md",
+      "name": "sector-rotation.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "premarket-trading-plan"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:premarket-trading-plan/references/trading-mode-coach.md",
+      "path": "premarket-trading-plan/references/trading-mode-coach.md",
+      "name": "trading-mode-coach.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "premarket-trading-plan"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:premarket-trading-plan/references/us-market-mapping.md",
+      "path": "premarket-trading-plan/references/us-market-mapping.md",
+      "name": "us-market-mapping.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "premarket-trading-plan"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:project-maintenance/references/maintenance-runbook.md",
+      "path": "project-maintenance/references/maintenance-runbook.md",
+      "name": "maintenance-runbook.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "project-maintenance",
+        "vocechat-bot-maintenance"
+      ],
+      "shared": true,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:repository-git-workflow/references/git-contract.md",
+      "path": "repository-git-workflow/references/git-contract.md",
+      "name": "git-contract.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "repository-git-workflow"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:review-poster-generator/references/mascot-contract.md",
+      "path": "review-poster-generator/references/mascot-contract.md",
+      "name": "mascot-contract.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "review-poster-generator"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:review-poster-generator/references/poster-contract.md",
+      "path": "review-poster-generator/references/poster-contract.md",
+      "name": "poster-contract.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "review-poster-generator"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:review-site-builder/references/site-contract.md",
+      "path": "review-site-builder/references/site-contract.md",
+      "name": "site-contract.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "review-site-builder"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:single-stock-analysis/references/analysis-contract.md",
+      "path": "single-stock-analysis/references/analysis-contract.md",
+      "name": "analysis-contract.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "single-stock-analysis"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:single-stock-analysis/references/report-contract.md",
+      "path": "single-stock-analysis/references/report-contract.md",
+      "name": "report-contract.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "single-stock-analysis"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:single-stock-analysis/references/risk-business-contract.md",
+      "path": "single-stock-analysis/references/risk-business-contract.md",
+      "name": "risk-business-contract.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "single-stock-analysis"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:single-stock-analysis/references/strategy-models.md",
+      "path": "single-stock-analysis/references/strategy-models.md",
+      "name": "strategy-models.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "single-stock-analysis"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:single-stock-analysis/references/technical-indicators.md",
+      "path": "single-stock-analysis/references/technical-indicators.md",
+      "name": "technical-indicators.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "single-stock-analysis"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:skill-asset-registry/references/asset-audit-report.md",
+      "path": "skill-asset-registry/references/asset-audit-report.md",
+      "name": "asset-audit-report.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "skill-asset-registry"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:skill-asset-registry/references/docs-index.md",
+      "path": "skill-asset-registry/references/docs-index.md",
+      "name": "docs-index.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "skill-asset-registry"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:skill-asset-registry/references/scripts-index.md",
+      "path": "skill-asset-registry/references/scripts-index.md",
+      "name": "scripts-index.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "skill-asset-registry"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:skill-asset-registry/references/skill-asset-registry.json",
+      "path": "skill-asset-registry/references/skill-asset-registry.json",
+      "name": "skill-asset-registry.json",
+      "purpose": "Skill 参考资源",
+      "usedBySkills": [
+        "skill-asset-registry"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:skill-asset-registry/references/skill-asset-registry.md",
+      "path": "skill-asset-registry/references/skill-asset-registry.md",
+      "name": "skill-asset-registry.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "skill-asset-registry"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:stock-pool-management/references/code-map-contract.md",
+      "path": "stock-pool-management/references/code-map-contract.md",
+      "name": "code-map-contract.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "stock-pool-management"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:stock-pool-management/references/excel-contract.md",
+      "path": "stock-pool-management/references/excel-contract.md",
+      "name": "excel-contract.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "stock-pool-management"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:stock-pool-management/references/selection-contract.md",
+      "path": "stock-pool-management/references/selection-contract.md",
+      "name": "selection-contract.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "stock-pool-management"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:strategy-report-workflow/references/report-contract.md",
+      "path": "strategy-report-workflow/references/report-contract.md",
+      "name": "report-contract.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "strategy-report-workflow"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:tail-close-overnight-strategy/references/operations-runbook.md",
+      "path": "tail-close-overnight-strategy/references/operations-runbook.md",
+      "name": "operations-runbook.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "tail-close-overnight-strategy"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:tail-close-overnight-strategy/references/signal-contract.md",
+      "path": "tail-close-overnight-strategy/references/signal-contract.md",
+      "name": "signal-contract.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "tail-close-overnight-strategy"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:trading-model-library/references/individual-stock-models.md",
+      "path": "trading-model-library/references/individual-stock-models.md",
+      "name": "individual-stock-models.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "trading-model-library"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:trading-model-library/references/mainline-models.md",
+      "path": "trading-model-library/references/mainline-models.md",
+      "name": "mainline-models.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "trading-model-library"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:trading-model-library/references/model-index.md",
+      "path": "trading-model-library/references/model-index.md",
+      "name": "model-index.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "trading-model-library"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:trading-model-library/references/position-risk-models.md",
+      "path": "trading-model-library/references/position-risk-models.md",
+      "name": "position-risk-models.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "intraday-t-monitoring",
+        "trading-model-library"
+      ],
+      "shared": true,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:trading-model-library/references/premarket-prediction-model.md",
+      "path": "trading-model-library/references/premarket-prediction-model.md",
+      "name": "premarket-prediction-model.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "daily-review-report",
+        "trading-model-library"
+      ],
+      "shared": true,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:trading-model-library/references/scoring-and-backtest.md",
+      "path": "trading-model-library/references/scoring-and-backtest.md",
+      "name": "scoring-and-backtest.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "daily-review-report",
+        "trading-model-library"
+      ],
+      "shared": true,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:trading-model-library/references/technical-indicator-playbook.md",
+      "path": "trading-model-library/references/technical-indicator-playbook.md",
+      "name": "technical-indicator-playbook.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "trading-model-library"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:tushare-market-data/references/tushare-data-source.md",
+      "path": "tushare-market-data/references/tushare-data-source.md",
+      "name": "tushare-data-source.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "market-crowding-monitor",
+        "market-data-source-router",
+        "tushare-market-data"
+      ],
+      "shared": true,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:vocechat-bot-maintenance/references/vocechat-bot-maintenance.md",
+      "path": "vocechat-bot-maintenance/references/vocechat-bot-maintenance.md",
+      "name": "vocechat-bot-maintenance.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "project-maintenance",
+        "vocechat-bot-maintenance"
+      ],
+      "shared": true,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:zhitu-market-data/references/capital-flow-industry-classification.md",
+      "path": "zhitu-market-data/references/capital-flow-industry-classification.md",
+      "name": "capital-flow-industry-classification.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "zhitu-market-data"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:zhitu-market-data/references/data-source-map.md",
+      "path": "zhitu-market-data/references/data-source-map.md",
+      "name": "data-source-map.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "news-intelligence",
+        "zhitu-market-data"
+      ],
+      "shared": true,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:zhitu-market-data/references/zhitu-api-map.md",
+      "path": "zhitu-market-data/references/zhitu-api-map.md",
+      "name": "zhitu-api-map.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "intraday-t-monitoring",
+        "market-data-source-router",
+        "zhitu-market-data"
+      ],
+      "shared": true,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    },
+    {
+      "id": "document:zhitu-market-data/references/zhitu-official-api-docs.md",
+      "path": "zhitu-market-data/references/zhitu-official-api-docs.md",
+      "name": "zhitu-official-api-docs.md",
+      "purpose": "Skill 参考文档",
+      "usedBySkills": [
+        "zhitu-market-data"
+      ],
+      "shared": false,
+      "status": "active",
+      "exists": true,
+      "notes": "由所属 Skill references 管理。"
+    }
+  ],
+  "shared": {
+    "scripts": [
+      {
+        "id": "script:_shared/scripts/api_client.py",
+        "path": "_shared/scripts/api_client.py",
+        "name": "api_client.py",
+        "purpose": "数据接口/客户端脚本",
+        "usedBySkills": [],
+        "shared": true,
+        "status": "active",
+        "exists": true,
+        "notes": "共享脚本，由 _shared 管理。"
+      },
+      {
+        "id": "script:_shared/scripts/govern_skill_assets.py",
+        "path": "_shared/scripts/govern_skill_assets.py",
+        "name": "govern_skill_assets.py",
+        "purpose": "Skill 运行脚本",
+        "usedBySkills": [
+          "skill-asset-registry",
+          "task:skill-registry"
+        ],
+        "shared": true,
+        "status": "active",
+        "exists": true,
+        "notes": "共享脚本，由 _shared 管理。"
+      },
+      {
+        "id": "script:_shared/scripts/task.py",
+        "path": "_shared/scripts/task.py",
+        "name": "task.py",
+        "purpose": "Skill 运行脚本",
+        "usedBySkills": [],
+        "shared": true,
+        "status": "active",
+        "exists": true,
+        "notes": "共享脚本，由 _shared 管理。"
+      },
+      {
+        "id": "script:_shared/scripts/verify.py",
+        "path": "_shared/scripts/verify.py",
+        "name": "verify.py",
+        "purpose": "校验/测试脚本",
+        "usedBySkills": [],
+        "shared": true,
+        "status": "active",
+        "exists": true,
+        "notes": "共享脚本，由 _shared 管理。"
+      }
+    ],
+    "documents": [
+      {
+        "id": "document:_shared/references/base-tags.md",
+        "path": "_shared/references/base-tags.md",
+        "name": "base-tags.md",
+        "purpose": "全局中文输出与基础标签规范",
+        "usedBySkills": [
+          "daily-review-report",
+          "intraday-note-archive",
+          "review-poster-generator"
+        ],
+        "shared": true,
+        "status": "active",
+        "exists": true,
+        "notes": "共享文档，由 _shared 管理。"
+      },
+      {
+        "id": "document:_shared/references/task_manifest.json",
+        "path": "_shared/references/task_manifest.json",
+        "name": "task_manifest.json",
+        "purpose": "3.0 任务入口和校验清单",
+        "usedBySkills": [
+          "market-pass-line",
+          "mom-index-observer",
+          "skill-asset-registry"
+        ],
+        "shared": true,
+        "status": "active",
+        "exists": true,
+        "notes": "共享文档，由 _shared 管理。"
+      },
+      {
+        "id": "document:_shared/references/technical-indicator-playbook.md",
+        "path": "_shared/references/technical-indicator-playbook.md",
+        "name": "technical-indicator-playbook.md",
+        "purpose": "Skill 参考文档",
+        "usedBySkills": [
+          "daily-review-report",
+          "intraday-t-monitoring",
+          "single-stock-analysis"
+        ],
+        "shared": true,
+        "status": "active",
+        "exists": true,
+        "notes": "共享文档，由 _shared 管理。"
+      },
+      {
+        "id": "document:daily-analysis-pipeline/references/daily-stock-analysis-pattern.md",
+        "path": "daily-analysis-pipeline/references/daily-stock-analysis-pattern.md",
+        "name": "daily-stock-analysis-pattern.md",
+        "purpose": "Skill 参考文档",
+        "usedBySkills": [
+          "daily-analysis-pipeline",
+          "daily-review-report"
+        ],
+        "shared": true,
+        "status": "active",
+        "exists": true,
+        "notes": "由所属 Skill references 管理。"
+      },
+      {
+        "id": "document:eastmoney-market-data/references/eastmoney-data-source.md",
+        "path": "eastmoney-market-data/references/eastmoney-data-source.md",
+        "name": "eastmoney-data-source.md",
+        "purpose": "Skill 参考文档",
+        "usedBySkills": [
+          "eastmoney-market-data",
+          "market-data-source-router"
+        ],
+        "shared": true,
+        "status": "active",
+        "exists": true,
+        "notes": "由所属 Skill references 管理。"
+      },
+      {
+        "id": "document:market-data-source-router/references/data-source-capability-map.md",
+        "path": "market-data-source-router/references/data-source-capability-map.md",
+        "name": "data-source-capability-map.md",
+        "purpose": "Skill 参考文档",
+        "usedBySkills": [
+          "eastmoney-market-data",
+          "market-crowding-monitor",
+          "market-data-source-router",
+          "tushare-market-data"
+        ],
+        "shared": true,
+        "status": "active",
+        "exists": true,
+        "notes": "由所属 Skill references 管理。"
+      },
+      {
+        "id": "document:news-intelligence/references/llm-reading.md",
+        "path": "news-intelligence/references/llm-reading.md",
+        "name": "llm-reading.md",
+        "purpose": "Skill 参考文档",
+        "usedBySkills": [
+          "llm-integration",
+          "news-intelligence"
+        ],
+        "shared": true,
+        "status": "active",
+        "exists": true,
+        "notes": "由所属 Skill references 管理。"
+      },
+      {
+        "id": "document:premarket-trading-plan/references/news-scope.md",
+        "path": "premarket-trading-plan/references/news-scope.md",
+        "name": "news-scope.md",
+        "purpose": "Skill 参考文档",
+        "usedBySkills": [
+          "news-intelligence",
+          "premarket-trading-plan"
+        ],
+        "shared": true,
+        "status": "active",
+        "exists": true,
+        "notes": "由所属 Skill references 管理。"
+      },
+      {
+        "id": "document:project-maintenance/references/maintenance-runbook.md",
+        "path": "project-maintenance/references/maintenance-runbook.md",
+        "name": "maintenance-runbook.md",
+        "purpose": "Skill 参考文档",
+        "usedBySkills": [
+          "project-maintenance",
+          "vocechat-bot-maintenance"
+        ],
+        "shared": true,
+        "status": "active",
+        "exists": true,
+        "notes": "由所属 Skill references 管理。"
+      },
+      {
+        "id": "document:trading-model-library/references/position-risk-models.md",
+        "path": "trading-model-library/references/position-risk-models.md",
+        "name": "position-risk-models.md",
+        "purpose": "Skill 参考文档",
+        "usedBySkills": [
+          "intraday-t-monitoring",
+          "trading-model-library"
+        ],
+        "shared": true,
+        "status": "active",
+        "exists": true,
+        "notes": "由所属 Skill references 管理。"
+      },
+      {
+        "id": "document:trading-model-library/references/premarket-prediction-model.md",
+        "path": "trading-model-library/references/premarket-prediction-model.md",
+        "name": "premarket-prediction-model.md",
+        "purpose": "Skill 参考文档",
+        "usedBySkills": [
+          "daily-review-report",
+          "trading-model-library"
+        ],
+        "shared": true,
+        "status": "active",
+        "exists": true,
+        "notes": "由所属 Skill references 管理。"
+      },
+      {
+        "id": "document:trading-model-library/references/scoring-and-backtest.md",
+        "path": "trading-model-library/references/scoring-and-backtest.md",
+        "name": "scoring-and-backtest.md",
+        "purpose": "Skill 参考文档",
+        "usedBySkills": [
+          "daily-review-report",
+          "trading-model-library"
+        ],
+        "shared": true,
+        "status": "active",
+        "exists": true,
+        "notes": "由所属 Skill references 管理。"
+      },
+      {
+        "id": "document:tushare-market-data/references/tushare-data-source.md",
+        "path": "tushare-market-data/references/tushare-data-source.md",
+        "name": "tushare-data-source.md",
+        "purpose": "Skill 参考文档",
+        "usedBySkills": [
+          "market-crowding-monitor",
+          "market-data-source-router",
+          "tushare-market-data"
+        ],
+        "shared": true,
+        "status": "active",
+        "exists": true,
+        "notes": "由所属 Skill references 管理。"
+      },
+      {
+        "id": "document:vocechat-bot-maintenance/references/vocechat-bot-maintenance.md",
+        "path": "vocechat-bot-maintenance/references/vocechat-bot-maintenance.md",
+        "name": "vocechat-bot-maintenance.md",
+        "purpose": "Skill 参考文档",
+        "usedBySkills": [
+          "project-maintenance",
+          "vocechat-bot-maintenance"
+        ],
+        "shared": true,
+        "status": "active",
+        "exists": true,
+        "notes": "由所属 Skill references 管理。"
+      },
+      {
+        "id": "document:zhitu-market-data/references/data-source-map.md",
+        "path": "zhitu-market-data/references/data-source-map.md",
+        "name": "data-source-map.md",
+        "purpose": "Skill 参考文档",
+        "usedBySkills": [
+          "news-intelligence",
+          "zhitu-market-data"
+        ],
+        "shared": true,
+        "status": "active",
+        "exists": true,
+        "notes": "由所属 Skill references 管理。"
+      },
+      {
+        "id": "document:zhitu-market-data/references/zhitu-api-map.md",
+        "path": "zhitu-market-data/references/zhitu-api-map.md",
+        "name": "zhitu-api-map.md",
+        "purpose": "Skill 参考文档",
+        "usedBySkills": [
+          "intraday-t-monitoring",
+          "market-data-source-router",
+          "zhitu-market-data"
+        ],
+        "shared": true,
+        "status": "active",
+        "exists": true,
+        "notes": "由所属 Skill references 管理。"
+      }
+    ],
+    "duplicateReferences": [
+      {
+        "skill": "daily-review-report",
+        "resource": "_shared/references/base-tags.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "eastmoney-market-data",
+        "resource": "eastmoney-market-data/references/eastmoney-data-source.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "eastmoney-market-data",
+        "resource": "market-data-source-router/references/data-source-capability-map.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "intraday-note-archive",
+        "resource": "_shared/references/base-tags.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "market-crowding-monitor",
+        "resource": "market-crowding-monitor/references/crowding-model.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "market-crowding-monitor",
+        "resource": "market-data-source-router/references/data-source-capability-map.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "market-crowding-monitor",
+        "resource": "market-crowding-monitor/references/data-contract.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "market-crowding-monitor",
+        "resource": "market-crowding-monitor/references/watchlist-on-demand.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "market-crowding-monitor",
+        "resource": "market-crowding-monitor/references/theme-leadership-calendar.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "market-crowding-monitor",
+        "resource": "tushare-market-data/references/tushare-data-source.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "market-crowding-monitor",
+        "resource": "market-crowding-monitor/references/operations.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "market-data-source-router",
+        "resource": "market-data-source-router/references/data-source-capability-map.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "market-data-source-router",
+        "resource": "zhitu-market-data/references/zhitu-api-map.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "market-data-source-router",
+        "resource": "tushare-market-data/references/tushare-data-source.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "market-data-source-router",
+        "resource": "eastmoney-market-data/references/eastmoney-data-source.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "market-emotion-indicator",
+        "resource": "market-emotion-indicator/references/emotion-architecture.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "market-emotion-indicator",
+        "resource": "market-emotion-indicator/references/risk-opportunity-position-model.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "market-event-calendar",
+        "resource": "market-event-calendar/references/event-policy.md",
+        "count": 3,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "market-event-calendar",
+        "resource": "market-event-calendar/references/calendar-contract.md",
+        "count": 3,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "market-pass-line",
+        "resource": "market-pass-line/references/methodology.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "market-pass-line",
+        "resource": "market-pass-line/references/data-contract.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "news-intelligence",
+        "resource": "premarket-trading-plan/references/news-scope.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "news-intelligence",
+        "resource": "zhitu-market-data/references/data-source-map.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "premarket-trading-plan",
+        "resource": "premarket-trading-plan/references/report-structure.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "premarket-trading-plan",
+        "resource": "premarket-trading-plan/references/forecast-workflow.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "project-maintenance",
+        "resource": "project-maintenance/references/maintenance-runbook.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "review-poster-generator",
+        "resource": "_shared/references/base-tags.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "skill-asset-registry",
+        "resource": "_shared/references/task_manifest.json",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "tushare-market-data",
+        "resource": "tushare-market-data/references/tushare-data-source.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "tushare-market-data",
+        "resource": "market-data-source-router/references/data-source-capability-map.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      }
+    ]
+  },
+  "exceptions": {
+    "orphanSkills": [
+      {
+        "id": "daily-analysis-pipeline",
+        "name": "daily-analysis-pipeline",
+        "title": "小蟹日线分析全链路",
+        "summary": "沉淀小蟹日线分析全链路的工程模式，指导数据回退、上下文打包、结构化模型输出、报告渲染和诊断流。",
+        "category": "复盘生成",
+        "status": "active",
+        "owner/module": "复盘生成",
+        "inputs": [
+          "小蟹现有复盘/个股分析链路、外部 daily_stock_analysis 参考、数据源和任务队列设计需求。"
+        ],
+        "outputs": [
+          "链路设计建议、接入边界、数据质量要求、诊断流程和工程改造方案。"
+        ],
+        "dependsOn": [
+          "skill-asset-registry"
+        ],
+        "usedBy": [],
+        "scripts": [],
+        "documents": [
+          "daily-analysis-pipeline/references/daily-stock-analysis-pattern.md",
+          "daily-analysis-pipeline/references/data-source-map.md"
+        ],
+        "tags": [
+          "复盘生成",
+          "standalone-utility"
+        ],
+        "notes": "工具/基础设施类 Skill，可独立调用。",
+        "orphanClass": "standalone-utility",
+        "missingTemplateFieldsBefore": []
+      },
+      {
+        "id": "deployment-recovery",
+        "name": "deployment-recovery",
+        "title": "小蟹部署恢复",
+        "summary": "指导小蟹在新机器或新克隆中的部署恢复，确保 skill、workspace、token、本地配置和验证链路正确。",
+        "category": "部署与工作流",
+        "status": "active",
+        "owner/module": "部署与工作流",
+        "inputs": [
+          "仓库根目录、部署路径、Git 跟踪文件、本地 token/config、workspace 和恢复清单。"
+        ],
+        "outputs": [
+          "恢复步骤、路径校验、计划书备份状态、缺失项清单、验证命令和部署风险提示。"
+        ],
+        "dependsOn": [
+          "skill-asset-registry"
+        ],
+        "usedBy": [],
+        "scripts": [],
+        "documents": [
+          "deployment-recovery/references/deployment-paths.md",
+          "deployment-recovery/references/recovery-checklist.md"
+        ],
+        "tags": [
+          "部署与工作流",
+          "standalone-utility"
+        ],
+        "notes": "工具/基础设施类 Skill，可独立调用。",
+        "orphanClass": "standalone-utility",
+        "missingTemplateFieldsBefore": []
+      },
+      {
+        "id": "eastmoney-market-data",
+        "name": "eastmoney-market-data",
+        "title": "Eastmoney Market Data",
+        "summary": "维护东方财富作为低优先级兜底与快速盘中快照数据源，覆盖全A快照、板块、资金流、龙虎榜、公告、快讯、全球指数和少量历史K线补缺。",
+        "category": "数据与行情",
+        "status": "active",
+        "owner/module": "数据与行情",
+        "inputs": [
+          "Tushare/知兔失败或不适用后的字段缺口。",
+          "东方财富公开接口、已有缓存、源更新时间、字段覆盖率和错误信息。",
+          "下游模块的盘中快照、资金流、公告快讯或兜底需求。"
+        ],
+        "outputs": [
+          "东方财富可用字段、接口、缓存状态、兜底原因和低置信度标记。",
+          "过期缓存、跨日数据、口径不一致和禁止替代说明。"
+        ],
+        "dependsOn": [
+          "skill-asset-registry"
+        ],
+        "usedBy": [],
+        "scripts": [],
+        "documents": [
+          "eastmoney-market-data/references/eastmoney-data-source.md"
+        ],
+        "tags": [
+          "数据与行情",
+          "standalone-utility"
+        ],
+        "notes": "工具/基础设施类 Skill，可独立调用。",
+        "orphanClass": "standalone-utility",
+        "missingTemplateFieldsBefore": []
+      },
+      {
+        "id": "intraday-note-archive",
+        "name": "intraday-note-archive",
+        "title": "盘中笔记沉淀",
+        "summary": "将用户输入的盘前、盘中、心理、政策或个股案例笔记沉淀为可复盘材料。",
+        "category": "盘中监控",
+        "status": "needs-review",
+        "owner/module": "盘中监控",
+        "inputs": [
+          "用户文本、目标日期、股票池状态和笔记目录。"
+        ],
+        "outputs": [
+          "结构化笔记、股票关联、标签、验证点和复盘可读取的案例材料。",
+          "盘中笔记作为 `strategy-report-workflow` 的补充证据，不独立改写盘前命题；正式盘中报告只更新命题状态和证据。"
+        ],
+        "dependsOn": [
+          "skill-asset-registry",
+          "strategy-report-workflow"
+        ],
+        "usedBy": [],
+        "scripts": [],
+        "documents": [
+          "intraday-note-archive/references/case-schema.md",
+          "intraday-note-archive/references/input-contract.md"
+        ],
+        "tags": [
+          "盘中监控",
+          "needs-review"
+        ],
+        "notes": "未发现稳定上游入口，需要人工确认是否接入主流程。",
+        "orphanClass": "needs-review",
+        "missingTemplateFieldsBefore": []
+      },
+      {
+        "id": "joinquant-strategy-export",
+        "name": "joinquant-strategy-export",
+        "title": "JoinQuant 策略移植",
+        "summary": "把小蟹模型信号和规则转换为 JoinQuant 可运行策略，说明 API 映射、限制和回测/模拟边界。",
+        "category": "策略移植",
+        "status": "active",
+        "owner/module": "策略移植",
+        "inputs": [
+          "小蟹模型输出、尾盘候选文件、市场评分 JSON、转换规格和 JoinQuant API 参考。"
+        ],
+        "outputs": [
+          "JoinQuant Python 策略、信号规格、转换说明和风险/限制备注。"
+        ],
+        "dependsOn": [
+          "skill-asset-registry"
+        ],
+        "usedBy": [],
+        "scripts": [
+          "joinquant-strategy-export/scripts/generate_joinquant_strategy.py"
+        ],
+        "documents": [
+          "joinquant-strategy-export/references/codex-to-joinquant.md",
+          "joinquant-strategy-export/references/joinquant-api-summary.md"
+        ],
+        "tags": [
+          "策略移植",
+          "standalone"
+        ],
+        "notes": "场景型 Skill，可能不在固定任务链路中。",
+        "orphanClass": "standalone",
+        "missingTemplateFieldsBefore": []
+      },
+      {
+        "id": "llm-integration",
+        "name": "llm-integration",
+        "title": "LLM 接入治理",
+        "summary": "统一管理小蟹 3.0 的 LLM 接入方式、配置优先级、OpenAI-compatible 网关模式、业务输出契约、安全边界、失败兜底、状态审计和跨业务复用规范。",
+        "category": "基础能力",
+        "status": "active",
+        "owner/module": "基础能力",
+        "inputs": [
+          "`config/config.local.json` 中的 `llm` 配置。",
+          "`XIAOXIE3_LLM_BASE_URL`、`XIAOXIE3_LLM_API_KEY`、`XIAOXIE3_LLM_MODEL`、`XIAOXIE3_LLM_API_MODE`、`XIAOXIE3_LLM_TIMEOUT` 等临时环境变量覆盖。",
+          "业务模块提供的结构化输入、规则 baseline、输出 schema 和安全边界。",
+          "已有后端配置模型：`apps/backend/xiaoxie3/config.py`。",
+          "已有新闻 LLM 调用实现：`apps/backend/xiaoxie3/news_llm.py`。"
+        ],
+        "outputs": [
+          "可复用的 LLM 配置和接入规范。",
+          "业务侧 JSON schema、提示词约束、兜底策略和状态字段建议。",
+          "LLM 调用排障步骤、成本控制建议和安全注意事项。",
+          "供新闻、盘前、复盘、个股分析和报告业务引用的共享 Skill 文档。"
+        ],
+        "dependsOn": [
+          "skill-asset-registry"
+        ],
+        "usedBy": [],
+        "scripts": [],
+        "documents": [
+          "llm-integration/references/configuration.md",
+          "llm-integration/references/consumer-contract.md",
+          "llm-integration/references/safety-and-operations.md"
+        ],
+        "tags": [
+          "基础能力",
+          "standalone-utility"
+        ],
+        "notes": "工具/基础设施类 Skill，可独立调用。",
+        "orphanClass": "standalone-utility",
+        "missingTemplateFieldsBefore": []
+      },
+      {
+        "id": "market-data-source-router",
+        "name": "market-data-source-router",
+        "title": "Market Data Source Router",
+        "summary": "统一维护 Tushare、知兔、东方财富三套数据源的可获取数据、字段口径、优先级和补缺规则，是小蟹行情数据接入前必须先查的总入口。",
+        "category": "数据与行情",
+        "status": "active",
+        "owner/module": "数据与行情",
+        "inputs": [
+          "用户或业务模块提出的数据字段、行情模块、历史回补、实时刷新、资金流、公告、事件或模型因子需求。",
+          "Tushare、知兔、东方财富已有 Provider、官方文档、缓存快照、字段覆盖率和错误信息。",
+          "下游 Skill 的数据缺口或来源冲突。"
+        ],
+        "outputs": [
+          "字段级数据源选择结论。",
+          "`Tushare > 知兔 > 东方财富` 的补缺链路。",
+          "来源审计字段、缺失原因、置信度和禁止混用的口径说明。"
+        ],
+        "dependsOn": [
+          "skill-asset-registry"
+        ],
+        "usedBy": [],
+        "scripts": [],
+        "documents": [
+          "market-data-source-router/references/data-source-capability-map.md"
+        ],
+        "tags": [
+          "数据与行情",
+          "standalone-utility"
+        ],
+        "notes": "工具/基础设施类 Skill，可独立调用。",
+        "orphanClass": "standalone-utility",
+        "missingTemplateFieldsBefore": []
+      },
+      {
+        "id": "open-source-integration",
+        "name": "open-source-integration",
+        "title": "小蟹开源项目吸收",
+        "summary": "评估并吸收外部 A 股量化开源项目的可用能力，明确优先级、接入边界和禁止照搬内容。",
+        "category": "部署与工作流",
+        "status": "active",
+        "owner/module": "部署与工作流",
+        "inputs": [
+          ".github 下开源项目、项目清单、需求类型、3.0 架构目标和安全边界。"
+        ],
+        "outputs": [
+          "项目比较、吸收建议、适配边界、禁止项和对应小蟹模块。"
+        ],
+        "dependsOn": [
+          "skill-asset-registry"
+        ],
+        "usedBy": [],
+        "scripts": [],
+        "documents": [
+          "open-source-integration/references/data-source-index.md",
+          "open-source-integration/references/project-inventory.md",
+          "open-source-integration/references/projects/a-share-heatmap.md",
+          "open-source-integration/references/projects/adata.md",
+          "open-source-integration/references/projects/akshare.md",
+          "open-source-integration/references/projects/Ashare.md",
+          "open-source-integration/references/projects/daily_stock_analysis.md",
+          "open-source-integration/references/projects/easyquotation.md",
+          "open-source-integration/references/projects/hikyuu.md",
+          "open-source-integration/references/projects/mootdx.md",
+          "open-source-integration/references/projects/pytdx.md",
+          "open-source-integration/references/projects/Qbot.md",
+          "open-source-integration/references/projects/qlib.md",
+          "open-source-integration/references/projects/QUANTAXIS.md",
+          "open-source-integration/references/projects/rqalpha.md",
+          "open-source-integration/references/projects/vnpy.md",
+          "open-source-integration/references/projects/zvt.md"
+        ],
+        "tags": [
+          "部署与工作流",
+          "standalone-utility"
+        ],
+        "notes": "工具/基础设施类 Skill，可独立调用。",
+        "orphanClass": "standalone-utility",
+        "missingTemplateFieldsBefore": []
+      },
+      {
+        "id": "project-maintenance",
+        "name": "project-maintenance",
+        "title": "小蟹项目维护",
+        "summary": "承接由 skill-asset-registry 路由过来的项目维护任务，集中管理编码巡检、健康检查、启动修复和依赖恢复。",
+        "category": "项目维护",
+        "status": "needs-review",
+        "owner/module": "项目维护",
+        "inputs": [
+          "3.0 项目目录、ops/scripts 运维脚本、前后端代码、Skill 目录、任务清单、健康检查结果、编码巡检结果、用户截图或报错。"
+        ],
+        "outputs": [
+          "维护诊断结论、修复后的脚本/配置/Skill 文档、计划书备份快照、巡检结果、健康检查结果、必要的后续验证命令。"
+        ],
+        "dependsOn": [
+          "deployment-recovery",
+          "skill-asset-registry"
+        ],
+        "usedBy": [],
+        "scripts": [],
+        "documents": [
+          "project-maintenance/references/maintenance-runbook.md"
+        ],
+        "tags": [
+          "项目维护",
+          "needs-review"
+        ],
+        "notes": "未发现稳定上游入口，需要人工确认是否接入主流程。",
+        "orphanClass": "needs-review",
+        "missingTemplateFieldsBefore": []
+      },
+      {
+        "id": "repository-git-workflow",
+        "name": "repository-git-workflow",
+        "title": "ReviewStock Git 工作流",
+        "summary": "规范 ReviewStock 主仓 Git 提交和推送，保护 token、缓存、运行产物、历史归档和嵌套仓库。",
+        "category": "部署与工作流",
+        "status": "active",
+        "owner/module": "部署与工作流",
+        "inputs": [
+          "git status、待提交变更、版本号、更新说明、安全忽略规则和 git-contract。"
+        ],
+        "outputs": [
+          "安全暂存、提交、推送结果、提交信息和被忽略敏感路径说明。"
+        ],
+        "dependsOn": [
+          "skill-asset-registry"
+        ],
+        "usedBy": [],
+        "scripts": [],
+        "documents": [
+          "repository-git-workflow/references/git-contract.md"
+        ],
+        "tags": [
+          "部署与工作流",
+          "standalone-utility"
+        ],
+        "notes": "工具/基础设施类 Skill，可独立调用。",
+        "orphanClass": "standalone-utility",
+        "missingTemplateFieldsBefore": []
+      },
+      {
+        "id": "review-poster-generator",
+        "name": "review-poster-generator",
+        "title": "复盘海报生成",
+        "summary": "TODO: 根据现有 Skill 内容补充一句中文功能摘要。当前描述参考：用于把正式复盘生成可读的长图或海报，并复用小蟹既有品牌角色和版式契约。",
+        "category": "复盘生成",
+        "status": "needs-review",
+        "owner/module": "复盘生成",
+        "inputs": [
+          "TODO: 补充该 Skill 需要读取的数据、文件、用户输入或前置任务。"
+        ],
+        "outputs": [
+          "TODO: 补充该 Skill 会生成的结论、文件、页面、数据或动作建议。"
+        ],
+        "dependsOn": [
+          "skill-asset-registry"
+        ],
+        "usedBy": [],
+        "scripts": [],
+        "documents": [
+          "review-poster-generator/references/mascot-contract.md",
+          "review-poster-generator/references/poster-contract.md"
+        ],
+        "tags": [
+          "复盘生成",
+          "needs-review"
+        ],
+        "notes": "未发现稳定上游入口，需要人工确认是否接入主流程。",
+        "orphanClass": "needs-review",
+        "missingTemplateFieldsBefore": []
+      },
+      {
+        "id": "stock-pool-management",
+        "name": "stock-pool-management",
+        "title": "股票池管理",
+        "summary": "维护根目录股票池，处理股票跨池移动、代码映射、板块筛选和候选晋级前的硬过滤。",
+        "category": "数据与行情",
+        "status": "active",
+        "owner/module": "数据与行情",
+        "inputs": [
+          "review_stock_pool.xlsx、股票名称/代码、板块范围、财务数据、代码映射和筛选规则。"
+        ],
+        "outputs": [
+          "更新后的股票池、代码映射、候选清单和需要人工复核的数据缺口。"
+        ],
+        "dependsOn": [
+          "skill-asset-registry"
+        ],
+        "usedBy": [],
+        "scripts": [
+          "stock-pool-management/scripts/select_tau_law_stocks.py"
+        ],
+        "documents": [
+          "stock-pool-management/references/code-map-contract.md",
+          "stock-pool-management/references/excel-contract.md",
+          "stock-pool-management/references/selection-contract.md"
+        ],
+        "tags": [
+          "数据与行情",
+          "standalone"
+        ],
+        "notes": "场景型 Skill，可能不在固定任务链路中。",
+        "orphanClass": "standalone",
+        "missingTemplateFieldsBefore": []
+      },
+      {
+        "id": "strategy-report-workflow",
+        "name": "strategy-report-workflow",
+        "title": "三段式策略报告",
+        "summary": "以“盘前提出假设、盘中验证修正、盘后结算学习”为统一业务链生成结构化策略报告。",
+        "category": "未分类",
+        "status": "needs-review",
+        "owner/module": "未分类",
+        "inputs": [
+          "交易日、报告阶段、快照时间、市场监控、新闻雷达、情绪、热力图和股票池。"
+        ],
+        "outputs": [
+          "`data/workspace/outputs/strategy_reports/YYYY-MM-DD/` 下的规范 JSON 和 Markdown。"
+        ],
+        "dependsOn": [
+          "skill-asset-registry"
+        ],
+        "usedBy": [],
+        "scripts": [
+          "strategy-report-workflow/scripts/generate_strategy_report.py"
+        ],
+        "documents": [
+          "strategy-report-workflow/references/report-contract.md"
+        ],
+        "tags": [
+          "未分类",
+          "needs-review"
+        ],
+        "notes": "未发现稳定上游入口，需要人工确认是否接入主流程。",
+        "orphanClass": "needs-review",
+        "missingTemplateFieldsBefore": []
+      },
+      {
+        "id": "trading-model-library",
+        "name": "trading-model-library",
+        "title": "小蟹交易模型库",
+        "summary": "统一管理小蟹交易模型、技术指标、盘前命题、复盘评分、个股形态、持仓纪律和失败原因沉淀。",
+        "category": "主升/交易模型",
+        "status": "needs-review",
+        "owner/module": "主升/交易模型",
+        "inputs": [
+          "市场环境、个股结构、盘前命题、复盘结果、技术指标、模型参考和失败案例。"
+        ],
+        "outputs": [
+          "条件化模型判断、评分/回测模板、模型修正规则和中文纪律建议。"
+        ],
+        "dependsOn": [
+          "skill-asset-registry"
+        ],
+        "usedBy": [],
+        "scripts": [
+          "trading-model-library/scripts/analyze_morning_limit_break_next_day.py",
+          "trading-model-library/scripts/premarket_prediction_backtest.py"
+        ],
+        "documents": [
+          "trading-model-library/references/individual-stock-models.md",
+          "trading-model-library/references/mainline-models.md",
+          "trading-model-library/references/model-index.md",
+          "trading-model-library/references/position-risk-models.md",
+          "trading-model-library/references/premarket-prediction-model.md",
+          "trading-model-library/references/scoring-and-backtest.md",
+          "trading-model-library/references/technical-indicator-playbook.md"
+        ],
+        "tags": [
+          "主升/交易模型",
+          "needs-review"
+        ],
+        "notes": "未发现稳定上游入口，需要人工确认是否接入主流程。",
+        "orphanClass": "needs-review",
+        "missingTemplateFieldsBefore": []
+      },
+      {
+        "id": "tushare-market-data",
+        "name": "tushare-market-data",
+        "title": "Tushare Market Data",
+        "summary": "维护 Tushare 作为最高优先级结构化数据源，覆盖 A股基础、行情、每日指标、估值、市值、财务、资金流、行业概念、指数、ETF基金、期货期权、宏观和 AI 适配规则。",
+        "category": "数据与行情",
+        "status": "active",
+        "owner/module": "数据与行情",
+        "inputs": [
+          "Tushare token、本地配置、官方接口文档、权限/积分说明。",
+          "下游模块需要的字段、交易日、股票代码、指数代码、行业/概念代码。",
+          "Tushare接口响应、错误、限流、空数据和字段覆盖率。"
+        ],
+        "outputs": [
+          "Tushare字段取数方案、API选择、批量策略和权限判断。",
+          "可写入后端审计的来源状态、覆盖率、失败原因和降级建议。"
+        ],
+        "dependsOn": [
+          "skill-asset-registry"
+        ],
+        "usedBy": [],
+        "scripts": [],
+        "documents": [
+          "tushare-market-data/references/tushare-data-source.md"
+        ],
+        "tags": [
+          "数据与行情",
+          "standalone-utility"
+        ],
+        "notes": "工具/基础设施类 Skill，可独立调用。",
+        "orphanClass": "standalone-utility",
+        "missingTemplateFieldsBefore": []
+      },
+      {
+        "id": "vocechat-bot-maintenance",
+        "name": "vocechat-bot-maintenance",
+        "title": "VoceChat Bot 维护",
+        "summary": "用于配置、开发、接入、排障和回滚小蟹 3.0 的 VoceChat bot 五段式市场摘要推送链路；当需要修改频道推送、机器人客户端、定时消息、market-daily 摘要、Markdown/文本发送、失败重试、本地配置、测试或维护文档时使用。必须避免推送个股买卖指令、策略结论和复盘正文。",
+        "category": "项目维护",
+        "status": "needs-review",
+        "owner/module": "项目维护",
+        "inputs": [
+          "VoceChat base URL、API Key、频道 `group_id`、推送时间段。",
+          "`market_monitor`、`market_crowding`、`theme_leadership` 返回的结构化市场数据。",
+          "现有 scheduler / task center / notification 结构。"
+        ],
+        "outputs": [
+          "可运行的 VoceChat 市场摘要推送任务。",
+          "可复用的 dry-run、配置检查、错误日志和单元测试。",
+          "接入说明、回滚说明、维护说明。"
+        ],
+        "dependsOn": [
+          "skill-asset-registry"
+        ],
+        "usedBy": [],
+        "scripts": [],
+        "documents": [
+          "vocechat-bot-maintenance/references/vocechat-bot-maintenance.md"
+        ],
+        "tags": [
+          "项目维护",
+          "needs-review"
+        ],
+        "notes": "未发现稳定上游入口，需要人工确认是否接入主流程。",
+        "orphanClass": "needs-review",
+        "missingTemplateFieldsBefore": []
+      },
+      {
+        "id": "zhitu-market-data",
+        "name": "zhitu-market-data",
+        "title": "小蟹知兔数据",
+        "summary": "统一小蟹行情数据入口，管理知兔 token、接口选择、缓存、限速、对子数测试和公开源兜底。",
+        "category": "数据与行情",
+        "status": "active",
+        "owner/module": "数据与行情",
+        "inputs": [
+          "token.json、知兔接口、行情查询参数、日期范围、缓存目录和数据需求。"
+        ],
+        "outputs": [
+          "标准 `DataResult`、市场监控聚合数据、行情缓存、调试输出、对子数统计、接口来源记录、数据质量说明、数据可得性审计状态和字段/限频/兜底缺口说明。"
+        ],
+        "dependsOn": [
+          "skill-asset-registry"
+        ],
+        "usedBy": [],
+        "scripts": [
+          "zhitu-market-data/scripts/query_pair_price_pattern.py"
+        ],
+        "documents": [
+          "zhitu-market-data/references/capital-flow-industry-classification.md",
+          "zhitu-market-data/references/data-source-map.md",
+          "zhitu-market-data/references/zhitu-api-map.md",
+          "zhitu-market-data/references/zhitu-official-api-docs.md"
+        ],
+        "tags": [
+          "数据与行情",
+          "standalone-utility"
+        ],
+        "notes": "工具/基础设施类 Skill，可独立调用。",
+        "orphanClass": "standalone-utility",
+        "missingTemplateFieldsBefore": []
+      }
+    ],
+    "duplicateReferences": [
+      {
+        "skill": "daily-review-report",
+        "resource": "_shared/references/base-tags.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "eastmoney-market-data",
+        "resource": "eastmoney-market-data/references/eastmoney-data-source.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "eastmoney-market-data",
+        "resource": "market-data-source-router/references/data-source-capability-map.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "intraday-note-archive",
+        "resource": "_shared/references/base-tags.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "market-crowding-monitor",
+        "resource": "market-crowding-monitor/references/crowding-model.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "market-crowding-monitor",
+        "resource": "market-data-source-router/references/data-source-capability-map.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "market-crowding-monitor",
+        "resource": "market-crowding-monitor/references/data-contract.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "market-crowding-monitor",
+        "resource": "market-crowding-monitor/references/watchlist-on-demand.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "market-crowding-monitor",
+        "resource": "market-crowding-monitor/references/theme-leadership-calendar.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "market-crowding-monitor",
+        "resource": "tushare-market-data/references/tushare-data-source.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "market-crowding-monitor",
+        "resource": "market-crowding-monitor/references/operations.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "market-data-source-router",
+        "resource": "market-data-source-router/references/data-source-capability-map.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "market-data-source-router",
+        "resource": "zhitu-market-data/references/zhitu-api-map.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "market-data-source-router",
+        "resource": "tushare-market-data/references/tushare-data-source.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "market-data-source-router",
+        "resource": "eastmoney-market-data/references/eastmoney-data-source.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "market-emotion-indicator",
+        "resource": "market-emotion-indicator/references/emotion-architecture.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "market-emotion-indicator",
+        "resource": "market-emotion-indicator/references/risk-opportunity-position-model.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "market-event-calendar",
+        "resource": "market-event-calendar/references/event-policy.md",
+        "count": 3,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "market-event-calendar",
+        "resource": "market-event-calendar/references/calendar-contract.md",
+        "count": 3,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "market-pass-line",
+        "resource": "market-pass-line/references/methodology.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "market-pass-line",
+        "resource": "market-pass-line/references/data-contract.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "news-intelligence",
+        "resource": "premarket-trading-plan/references/news-scope.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "news-intelligence",
+        "resource": "zhitu-market-data/references/data-source-map.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "premarket-trading-plan",
+        "resource": "premarket-trading-plan/references/report-structure.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "premarket-trading-plan",
+        "resource": "premarket-trading-plan/references/forecast-workflow.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "project-maintenance",
+        "resource": "project-maintenance/references/maintenance-runbook.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "review-poster-generator",
+        "resource": "_shared/references/base-tags.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "skill-asset-registry",
+        "resource": "_shared/references/task_manifest.json",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "tushare-market-data",
+        "resource": "tushare-market-data/references/tushare-data-source.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      },
+      {
+        "skill": "tushare-market-data",
+        "resource": "market-data-source-router/references/data-source-capability-map.md",
+        "count": 2,
+        "class": "重复引用",
+        "action": "同一 Skill 内重复声明时由蓝图扫描去重；跨 Skill 共享登记为 shared。"
+      }
+    ],
+    "missingTemplateFieldsBefore": {
+      "single-stock-analysis": [
+        "中文功能摘要",
+        "依赖",
+        "适用场景"
+      ]
+    },
+    "missingTemplateFieldsAfter": {},
+    "deprecatedCandidates": [],
+    "reviewRequired": [
+      {
+        "id": "intraday-note-archive",
+        "name": "intraday-note-archive",
+        "title": "盘中笔记沉淀",
+        "summary": "将用户输入的盘前、盘中、心理、政策或个股案例笔记沉淀为可复盘材料。",
+        "category": "盘中监控",
+        "status": "needs-review",
+        "owner/module": "盘中监控",
+        "inputs": [
+          "用户文本、目标日期、股票池状态和笔记目录。"
+        ],
+        "outputs": [
+          "结构化笔记、股票关联、标签、验证点和复盘可读取的案例材料。",
+          "盘中笔记作为 `strategy-report-workflow` 的补充证据，不独立改写盘前命题；正式盘中报告只更新命题状态和证据。"
+        ],
+        "dependsOn": [
+          "skill-asset-registry",
+          "strategy-report-workflow"
+        ],
+        "usedBy": [],
+        "scripts": [],
+        "documents": [
+          "intraday-note-archive/references/case-schema.md",
+          "intraday-note-archive/references/input-contract.md"
+        ],
+        "tags": [
+          "盘中监控",
+          "needs-review"
+        ],
+        "notes": "未发现稳定上游入口，需要人工确认是否接入主流程。",
+        "orphanClass": "needs-review",
+        "missingTemplateFieldsBefore": []
+      },
+      {
+        "id": "project-maintenance",
+        "name": "project-maintenance",
+        "title": "小蟹项目维护",
+        "summary": "承接由 skill-asset-registry 路由过来的项目维护任务，集中管理编码巡检、健康检查、启动修复和依赖恢复。",
+        "category": "项目维护",
+        "status": "needs-review",
+        "owner/module": "项目维护",
+        "inputs": [
+          "3.0 项目目录、ops/scripts 运维脚本、前后端代码、Skill 目录、任务清单、健康检查结果、编码巡检结果、用户截图或报错。"
+        ],
+        "outputs": [
+          "维护诊断结论、修复后的脚本/配置/Skill 文档、计划书备份快照、巡检结果、健康检查结果、必要的后续验证命令。"
+        ],
+        "dependsOn": [
+          "deployment-recovery",
+          "skill-asset-registry"
+        ],
+        "usedBy": [],
+        "scripts": [],
+        "documents": [
+          "project-maintenance/references/maintenance-runbook.md"
+        ],
+        "tags": [
+          "项目维护",
+          "needs-review"
+        ],
+        "notes": "未发现稳定上游入口，需要人工确认是否接入主流程。",
+        "orphanClass": "needs-review",
+        "missingTemplateFieldsBefore": []
+      },
+      {
+        "id": "review-poster-generator",
+        "name": "review-poster-generator",
+        "title": "复盘海报生成",
+        "summary": "TODO: 根据现有 Skill 内容补充一句中文功能摘要。当前描述参考：用于把正式复盘生成可读的长图或海报，并复用小蟹既有品牌角色和版式契约。",
+        "category": "复盘生成",
+        "status": "needs-review",
+        "owner/module": "复盘生成",
+        "inputs": [
+          "TODO: 补充该 Skill 需要读取的数据、文件、用户输入或前置任务。"
+        ],
+        "outputs": [
+          "TODO: 补充该 Skill 会生成的结论、文件、页面、数据或动作建议。"
+        ],
+        "dependsOn": [
+          "skill-asset-registry"
+        ],
+        "usedBy": [],
+        "scripts": [],
+        "documents": [
+          "review-poster-generator/references/mascot-contract.md",
+          "review-poster-generator/references/poster-contract.md"
+        ],
+        "tags": [
+          "复盘生成",
+          "needs-review"
+        ],
+        "notes": "未发现稳定上游入口，需要人工确认是否接入主流程。",
+        "orphanClass": "needs-review",
+        "missingTemplateFieldsBefore": []
+      },
+      {
+        "id": "strategy-report-workflow",
+        "name": "strategy-report-workflow",
+        "title": "三段式策略报告",
+        "summary": "以“盘前提出假设、盘中验证修正、盘后结算学习”为统一业务链生成结构化策略报告。",
+        "category": "未分类",
+        "status": "needs-review",
+        "owner/module": "未分类",
+        "inputs": [
+          "交易日、报告阶段、快照时间、市场监控、新闻雷达、情绪、热力图和股票池。"
+        ],
+        "outputs": [
+          "`data/workspace/outputs/strategy_reports/YYYY-MM-DD/` 下的规范 JSON 和 Markdown。"
+        ],
+        "dependsOn": [
+          "skill-asset-registry"
+        ],
+        "usedBy": [],
+        "scripts": [
+          "strategy-report-workflow/scripts/generate_strategy_report.py"
+        ],
+        "documents": [
+          "strategy-report-workflow/references/report-contract.md"
+        ],
+        "tags": [
+          "未分类",
+          "needs-review"
+        ],
+        "notes": "未发现稳定上游入口，需要人工确认是否接入主流程。",
+        "orphanClass": "needs-review",
+        "missingTemplateFieldsBefore": []
+      },
+      {
+        "id": "trading-model-library",
+        "name": "trading-model-library",
+        "title": "小蟹交易模型库",
+        "summary": "统一管理小蟹交易模型、技术指标、盘前命题、复盘评分、个股形态、持仓纪律和失败原因沉淀。",
+        "category": "主升/交易模型",
+        "status": "needs-review",
+        "owner/module": "主升/交易模型",
+        "inputs": [
+          "市场环境、个股结构、盘前命题、复盘结果、技术指标、模型参考和失败案例。"
+        ],
+        "outputs": [
+          "条件化模型判断、评分/回测模板、模型修正规则和中文纪律建议。"
+        ],
+        "dependsOn": [
+          "skill-asset-registry"
+        ],
+        "usedBy": [],
+        "scripts": [
+          "trading-model-library/scripts/analyze_morning_limit_break_next_day.py",
+          "trading-model-library/scripts/premarket_prediction_backtest.py"
+        ],
+        "documents": [
+          "trading-model-library/references/individual-stock-models.md",
+          "trading-model-library/references/mainline-models.md",
+          "trading-model-library/references/model-index.md",
+          "trading-model-library/references/position-risk-models.md",
+          "trading-model-library/references/premarket-prediction-model.md",
+          "trading-model-library/references/scoring-and-backtest.md",
+          "trading-model-library/references/technical-indicator-playbook.md"
+        ],
+        "tags": [
+          "主升/交易模型",
+          "needs-review"
+        ],
+        "notes": "未发现稳定上游入口，需要人工确认是否接入主流程。",
+        "orphanClass": "needs-review",
+        "missingTemplateFieldsBefore": []
+      },
+      {
+        "id": "vocechat-bot-maintenance",
+        "name": "vocechat-bot-maintenance",
+        "title": "VoceChat Bot 维护",
+        "summary": "用于配置、开发、接入、排障和回滚小蟹 3.0 的 VoceChat bot 五段式市场摘要推送链路；当需要修改频道推送、机器人客户端、定时消息、market-daily 摘要、Markdown/文本发送、失败重试、本地配置、测试或维护文档时使用。必须避免推送个股买卖指令、策略结论和复盘正文。",
+        "category": "项目维护",
+        "status": "needs-review",
+        "owner/module": "项目维护",
+        "inputs": [
+          "VoceChat base URL、API Key、频道 `group_id`、推送时间段。",
+          "`market_monitor`、`market_crowding`、`theme_leadership` 返回的结构化市场数据。",
+          "现有 scheduler / task center / notification 结构。"
+        ],
+        "outputs": [
+          "可运行的 VoceChat 市场摘要推送任务。",
+          "可复用的 dry-run、配置检查、错误日志和单元测试。",
+          "接入说明、回滚说明、维护说明。"
+        ],
+        "dependsOn": [
+          "skill-asset-registry"
+        ],
+        "usedBy": [],
+        "scripts": [],
+        "documents": [
+          "vocechat-bot-maintenance/references/vocechat-bot-maintenance.md"
+        ],
+        "tags": [
+          "项目维护",
+          "needs-review"
+        ],
+        "notes": "未发现稳定上游入口，需要人工确认是否接入主流程。",
+        "orphanClass": "needs-review",
+        "missingTemplateFieldsBefore": []
+      }
+    ]
+  },
+  "changes": {
+    "registryTaskAdded": false,
+    "templateFieldsAppended": [
+      "single-stock-analysis"
+    ],
+    "assetGovernanceBlocksUpdated": [
+      "market-emotion-indicator",
+      "single-stock-analysis"
+    ],
+    "movedFiles": [],
+    "deletedFiles": []
+  }
+}

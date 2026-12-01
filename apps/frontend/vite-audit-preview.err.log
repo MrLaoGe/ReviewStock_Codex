@@ -1,0 +1,3 @@
+23:58:35 [vite] http proxy error: /api/realtime/market-monitor?mode=full
+Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:216:20)

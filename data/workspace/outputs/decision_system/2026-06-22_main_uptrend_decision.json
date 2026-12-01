@@ -1,0 +1,1002 @@
+{
+  "date": "2026-06-22",
+  "source": {
+    "review": "workspace\\inputs\\premarket_plans\\2026-06-22_premarket_plan.md",
+    "premarket": "workspace\\inputs\\premarket_plans\\2026-06-22_premarket_plan.md",
+    "intraday_notes": [
+      "workspace\\inputs\\intraday_notes\\2026-06-22_laoxie_market_cycle_note.md"
+    ],
+    "market_data": "workspace:data/main_uptrend_decision/active_pools",
+    "market_data_coverage": {
+      "available_days": 2,
+      "requested_days": 5,
+      "missing_dates": [
+        "2026-06-12",
+        "2026-06-15",
+        "2026-06-17"
+      ]
+    }
+  },
+  "market": {
+    "market_stage": "main_uptrend",
+    "market_score": 100,
+    "trend_channel": "right_side_squeeze",
+    "right_side": true,
+    "risk_appetite": "high",
+    "action_bias": "mainline_attack",
+    "indexes": [],
+    "evidence": [
+      "活跃池 463，强势池 383，涨停池 134，炸板池 26",
+      "最佳主线强度 96，活跃池较近期均值变化 45.0"
+    ],
+    "risk_points": [],
+    "invalidation": [
+      "活跃池连续收缩",
+      "炸板率继续抬升",
+      "最强主线跌破强势池连续性"
+    ],
+    "breadth": {
+      "active_count": 463,
+      "strong_pool_count": 383,
+      "limit_up_count": 134,
+      "bomb_count": 26,
+      "bomb_ratio": 0.0503,
+      "active_delta_vs_recent_avg": 45.0,
+      "best_mainline_strength": 96
+    },
+    "data_status": {
+      "available_days": 2,
+      "requested_days": 5,
+      "missing_dates": [
+        "2026-06-12",
+        "2026-06-15",
+        "2026-06-17"
+      ]
+    }
+  },
+  "mainlines": [
+    {
+      "name": "有色金属",
+      "strength": 96,
+      "phase": "confirm",
+      "lifecycle_day": 2,
+      "role": "main_attack",
+      "current_active_count": 45,
+      "strong_count": 38,
+      "limit_up_count": 19,
+      "bomb_count": 0,
+      "amount_yi": 1529.65,
+      "avg_pct": 7.37,
+      "persistence_days": 2,
+      "capital_proxy": "active_pool_amount",
+      "core_evidence": [
+        "当前活跃 45 只，强势池 38 只，涨停池 19 只，炸板池 0 只",
+        "活跃成交额代理 1529.65 亿，平均涨幅 7.37%，近 5 个样本日出现 2 日"
+      ],
+      "risk_evidence": [],
+      "failure_signal": [
+        "强势池连续收缩",
+        "炸板占比继续上升",
+        "核心高开低走且次日不修复"
+      ]
+    },
+    {
+      "name": "证券Ⅱ",
+      "strength": 96,
+      "phase": "confirm",
+      "lifecycle_day": 2,
+      "role": "main_attack",
+      "current_active_count": 11,
+      "strong_count": 9,
+      "limit_up_count": 4,
+      "bomb_count": 0,
+      "amount_yi": 414.27,
+      "avg_pct": 8.18,
+      "persistence_days": 2,
+      "capital_proxy": "active_pool_amount",
+      "core_evidence": [
+        "当前活跃 11 只，强势池 9 只，涨停池 4 只，炸板池 0 只",
+        "活跃成交额代理 414.27 亿，平均涨幅 8.18%，近 5 个样本日出现 2 日"
+      ],
+      "risk_evidence": [],
+      "failure_signal": [
+        "强势池连续收缩",
+        "炸板占比继续上升",
+        "核心高开低走且次日不修复"
+      ]
+    },
+    {
+      "name": "化学制品",
+      "strength": 96,
+      "phase": "confirm",
+      "lifecycle_day": 2,
+      "role": "main_attack",
+      "current_active_count": 20,
+      "strong_count": 17,
+      "limit_up_count": 8,
+      "bomb_count": 0,
+      "amount_yi": 347.86,
+      "avg_pct": 8.38,
+      "persistence_days": 2,
+      "capital_proxy": "active_pool_amount",
+      "core_evidence": [
+        "当前活跃 20 只，强势池 17 只，涨停池 8 只，炸板池 0 只",
+        "活跃成交额代理 347.86 亿，平均涨幅 8.38%，近 5 个样本日出现 2 日"
+      ],
+      "risk_evidence": [],
+      "failure_signal": [
+        "强势池连续收缩",
+        "炸板占比继续上升",
+        "核心高开低走且次日不修复"
+      ]
+    },
+    {
+      "name": "AI硬件",
+      "strength": 95,
+      "phase": "confirm",
+      "lifecycle_day": 2,
+      "role": "main_attack",
+      "current_active_count": 45,
+      "strong_count": 45,
+      "limit_up_count": 7,
+      "bomb_count": 2,
+      "amount_yi": 3041.9,
+      "avg_pct": 4.7,
+      "persistence_days": 2,
+      "capital_proxy": "active_pool_amount",
+      "core_evidence": [
+        "当前活跃 45 只，强势池 45 只，涨停池 7 只，炸板池 2 只",
+        "活跃成交额代理 3041.90 亿，平均涨幅 4.70%，近 5 个样本日出现 2 日"
+      ],
+      "risk_evidence": [],
+      "failure_signal": [
+        "强势池连续收缩",
+        "炸板占比继续上升",
+        "核心高开低走且次日不修复"
+      ]
+    },
+    {
+      "name": "光通信",
+      "strength": 94,
+      "phase": "confirm",
+      "lifecycle_day": 2,
+      "role": "main_attack",
+      "current_active_count": 23,
+      "strong_count": 23,
+      "limit_up_count": 5,
+      "bomb_count": 2,
+      "amount_yi": 2000.19,
+      "avg_pct": 5.75,
+      "persistence_days": 2,
+      "capital_proxy": "active_pool_amount",
+      "core_evidence": [
+        "当前活跃 23 只，强势池 23 只，涨停池 5 只，炸板池 2 只",
+        "活跃成交额代理 2000.19 亿，平均涨幅 5.75%，近 5 个样本日出现 2 日"
+      ],
+      "risk_evidence": [],
+      "failure_signal": [
+        "强势池连续收缩",
+        "炸板占比继续上升",
+        "核心高开低走且次日不修复"
+      ]
+    },
+    {
+      "name": "机器人",
+      "strength": 94,
+      "phase": "confirm",
+      "lifecycle_day": 2,
+      "role": "main_attack",
+      "current_active_count": 36,
+      "strong_count": 33,
+      "limit_up_count": 5,
+      "bomb_count": 2,
+      "amount_yi": 478.58,
+      "avg_pct": 5.51,
+      "persistence_days": 2,
+      "capital_proxy": "active_pool_amount",
+      "core_evidence": [
+        "当前活跃 36 只，强势池 33 只，涨停池 5 只，炸板池 2 只",
+        "活跃成交额代理 478.58 亿，平均涨幅 5.51%，近 5 个样本日出现 2 日"
+      ],
+      "risk_evidence": [],
+      "failure_signal": [
+        "强势池连续收缩",
+        "炸板占比继续上升",
+        "核心高开低走且次日不修复"
+      ]
+    },
+    {
+      "name": "电力",
+      "strength": 94,
+      "phase": "confirm",
+      "lifecycle_day": 2,
+      "role": "main_attack",
+      "current_active_count": 11,
+      "strong_count": 7,
+      "limit_up_count": 7,
+      "bomb_count": 1,
+      "amount_yi": 230.74,
+      "avg_pct": 10.06,
+      "persistence_days": 2,
+      "capital_proxy": "active_pool_amount",
+      "core_evidence": [
+        "当前活跃 11 只，强势池 7 只，涨停池 7 只，炸板池 1 只",
+        "活跃成交额代理 230.74 亿，平均涨幅 10.06%，近 5 个样本日出现 2 日"
+      ],
+      "risk_evidence": [],
+      "failure_signal": [
+        "强势池连续收缩",
+        "炸板占比继续上升",
+        "核心高开低走且次日不修复"
+      ]
+    },
+    {
+      "name": "其他电子",
+      "strength": 93,
+      "phase": "confirm",
+      "lifecycle_day": 2,
+      "role": "main_attack",
+      "current_active_count": 6,
+      "strong_count": 6,
+      "limit_up_count": 3,
+      "bomb_count": 0,
+      "amount_yi": 223.62,
+      "avg_pct": 9.28,
+      "persistence_days": 2,
+      "capital_proxy": "active_pool_amount",
+      "core_evidence": [
+        "当前活跃 6 只，强势池 6 只，涨停池 3 只，炸板池 0 只",
+        "活跃成交额代理 223.62 亿，平均涨幅 9.28%，近 5 个样本日出现 2 日"
+      ],
+      "risk_evidence": [],
+      "failure_signal": [
+        "强势池连续收缩",
+        "炸板占比继续上升",
+        "核心高开低走且次日不修复"
+      ]
+    }
+  ],
+  "stocks": [
+    {
+      "stock": "亨通光电",
+      "code": "600487",
+      "mainline": "AI硬件",
+      "labels": [
+        "AI硬件",
+        "光通信"
+      ],
+      "role": "trend_anchor",
+      "setup": "right_side_trend_push",
+      "selection_score": 93,
+      "grade": "A",
+      "entry_trigger": [
+        "主线强势池继续扩容",
+        "个股不追涨停，等分时承接或次日回踩不破"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "avoid_reason": [],
+      "market_data": {
+        "pools": [
+          "qsgc"
+        ],
+        "pct": 8.215476036071777,
+        "amount_yi": 216.132,
+        "turnover": 7.412764549255371,
+        "market_cap_yi": 2962.88,
+        "limit_count": 0
+      }
+    },
+    {
+      "stock": "中信证券",
+      "code": "600030",
+      "mainline": "证券Ⅱ",
+      "labels": [
+        "证券Ⅱ"
+      ],
+      "role": "trend_anchor",
+      "setup": "right_side_trend_push",
+      "selection_score": 93,
+      "grade": "A",
+      "entry_trigger": [
+        "主线强势池继续扩容",
+        "个股不追涨停，等分时承接或次日回踩不破"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "avoid_reason": [],
+      "market_data": {
+        "pools": [
+          "qsgc"
+        ],
+        "pct": 7.831325531005859,
+        "amount_yi": 146.934,
+        "turnover": 4.328690052032471,
+        "market_cap_yi": 4244.6,
+        "limit_count": 0
+      }
+    },
+    {
+      "stock": "中天科技",
+      "code": "600522",
+      "mainline": "AI硬件",
+      "labels": [
+        "AI硬件",
+        "光通信"
+      ],
+      "role": "trend_anchor",
+      "setup": "right_side_trend_push",
+      "selection_score": 93,
+      "grade": "A",
+      "entry_trigger": [
+        "主线强势池继续扩容",
+        "个股不追涨停，等分时承接或次日回踩不破"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "avoid_reason": [],
+      "market_data": {
+        "pools": [
+          "qsgc"
+        ],
+        "pct": 5.446507453918457,
+        "amount_yi": 177.632,
+        "turnover": 8.771888732910156,
+        "market_cap_yi": 2035.14,
+        "limit_count": 0
+      }
+    },
+    {
+      "stock": "光迅科技",
+      "code": "002281",
+      "mainline": "AI硬件",
+      "labels": [
+        "AI硬件",
+        "光通信"
+      ],
+      "role": "trend_anchor",
+      "setup": "trend_holding",
+      "selection_score": 93,
+      "grade": "A",
+      "entry_trigger": [
+        "主线强势池继续扩容",
+        "个股不追涨停，等分时承接或次日回踩不破"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "avoid_reason": [],
+      "market_data": {
+        "pools": [
+          "qsgc"
+        ],
+        "pct": 3.7114951610565186,
+        "amount_yi": 184.985,
+        "turnover": 8.77397346496582,
+        "market_cap_yi": 2284.74,
+        "limit_count": 2
+      }
+    },
+    {
+      "stock": "昊华科技",
+      "code": "600378",
+      "mainline": "化学制品",
+      "labels": [
+        "化学制品"
+      ],
+      "role": "trend_anchor",
+      "setup": "right_side_trend_push",
+      "selection_score": 91,
+      "grade": "A",
+      "entry_trigger": [
+        "主线强势池继续扩容",
+        "个股不追涨停，等分时承接或次日回踩不破"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "avoid_reason": [],
+      "market_data": {
+        "pools": [
+          "qsgc"
+        ],
+        "pct": 7.765500068664551,
+        "amount_yi": 66.837,
+        "turnover": 9.098633766174316,
+        "market_cap_yi": 905.84,
+        "limit_count": 0
+      }
+    },
+    {
+      "stock": "中国稀土",
+      "code": "000831",
+      "mainline": "有色金属",
+      "labels": [
+        "有色金属"
+      ],
+      "role": "trend_anchor",
+      "setup": "right_side_trend_push",
+      "selection_score": 91,
+      "grade": "A",
+      "entry_trigger": [
+        "主线强势池继续扩容",
+        "个股不追涨停，等分时承接或次日回踩不破"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "avoid_reason": [],
+      "market_data": {
+        "pools": [
+          "qsgc"
+        ],
+        "pct": 7.10823917388916,
+        "amount_yi": 63.687,
+        "turnover": 9.433256149291992,
+        "market_cap_yi": 703.59,
+        "limit_count": 0
+      }
+    },
+    {
+      "stock": "石英股份",
+      "code": "603688",
+      "mainline": "有色金属",
+      "labels": [
+        "有色金属"
+      ],
+      "role": "trend_anchor",
+      "setup": "right_side_trend_push",
+      "selection_score": 91,
+      "grade": "A",
+      "entry_trigger": [
+        "主线强势池继续扩容",
+        "个股不追涨停，等分时承接或次日回踩不破"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "avoid_reason": [],
+      "market_data": {
+        "pools": [
+          "qsgc"
+        ],
+        "pct": 6.890130043029785,
+        "amount_yi": 34.554,
+        "turnover": 7.577264785766602,
+        "market_cap_yi": 466.39,
+        "limit_count": 0
+      }
+    },
+    {
+      "stock": "楚江新材",
+      "code": "002171",
+      "mainline": "有色金属",
+      "labels": [
+        "有色金属"
+      ],
+      "role": "trend_anchor",
+      "setup": "right_side_trend_push",
+      "selection_score": 91,
+      "grade": "A",
+      "entry_trigger": [
+        "主线强势池继续扩容",
+        "个股不追涨停，等分时承接或次日回踩不破"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "avoid_reason": [],
+      "market_data": {
+        "pools": [
+          "qsgc"
+        ],
+        "pct": 6.827048301696777,
+        "amount_yi": 36.982,
+        "turnover": 14.357316970825195,
+        "market_cap_yi": 266.65,
+        "limit_count": 0
+      }
+    },
+    {
+      "stock": "杭电股份",
+      "code": "603618",
+      "mainline": "电力",
+      "labels": [
+        "电力"
+      ],
+      "role": "trend_anchor",
+      "setup": "right_side_trend_push",
+      "selection_score": 91,
+      "grade": "A",
+      "entry_trigger": [
+        "主线强势池继续扩容",
+        "个股不追涨停，等分时承接或次日回踩不破"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "avoid_reason": [],
+      "market_data": {
+        "pools": [
+          "qsgc"
+        ],
+        "pct": 6.45161247253418,
+        "amount_yi": 46.489,
+        "turnover": 12.517168045043945,
+        "market_cap_yi": 381.02,
+        "limit_count": 5
+      }
+    },
+    {
+      "stock": "博迁新材",
+      "code": "605376",
+      "mainline": "有色金属",
+      "labels": [
+        "有色金属"
+      ],
+      "role": "trend_anchor",
+      "setup": "right_side_trend_push",
+      "selection_score": 91,
+      "grade": "A",
+      "entry_trigger": [
+        "主线强势池继续扩容",
+        "个股不追涨停，等分时承接或次日回踩不破"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "avoid_reason": [],
+      "market_data": {
+        "pools": [
+          "qsgc"
+        ],
+        "pct": 6.303229331970215,
+        "amount_yi": 42.429,
+        "turnover": 6.74498176574707,
+        "market_cap_yi": 643.25,
+        "limit_count": 2
+      }
+    },
+    {
+      "stock": "华安证券",
+      "code": "600909",
+      "mainline": "证券Ⅱ",
+      "labels": [
+        "证券Ⅱ"
+      ],
+      "role": "trend_anchor",
+      "setup": "right_side_trend_push",
+      "selection_score": 91,
+      "grade": "A",
+      "entry_trigger": [
+        "主线强势池继续扩容",
+        "个股不追涨停，等分时承接或次日回踩不破"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "avoid_reason": [],
+      "market_data": {
+        "pools": [
+          "qsgc"
+        ],
+        "pct": 6.13154935836792,
+        "amount_yi": 30.106,
+        "turnover": 6.389228343963623,
+        "market_cap_yi": 478.3,
+        "limit_count": 0
+      }
+    },
+    {
+      "stock": "华正新材",
+      "code": "603186",
+      "mainline": "AI硬件",
+      "labels": [
+        "AI硬件"
+      ],
+      "role": "trend_anchor",
+      "setup": "right_side_trend_push",
+      "selection_score": 91,
+      "grade": "A",
+      "entry_trigger": [
+        "主线强势池继续扩容",
+        "个股不追涨停，等分时承接或次日回踩不破"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "avoid_reason": [],
+      "market_data": {
+        "pools": [
+          "qsgc"
+        ],
+        "pct": 4.653311729431152,
+        "amount_yi": 47.408,
+        "turnover": 12.443676948547363,
+        "market_cap_yi": 390.71,
+        "limit_count": 10
+      }
+    },
+    {
+      "stock": "顺络电子",
+      "code": "002138",
+      "mainline": "AI硬件",
+      "labels": [
+        "AI硬件"
+      ],
+      "role": "trend_anchor",
+      "setup": "trend_holding",
+      "selection_score": 91,
+      "grade": "A",
+      "entry_trigger": [
+        "主线强势池继续扩容",
+        "个股不追涨停，等分时承接或次日回踩不破"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "avoid_reason": [],
+      "market_data": {
+        "pools": [
+          "qsgc"
+        ],
+        "pct": 3.204047203063965,
+        "amount_yi": 42.434,
+        "turnover": 7.662849426269531,
+        "market_cap_yi": 592.16,
+        "limit_count": 0
+      }
+    },
+    {
+      "stock": "海亮股份",
+      "code": "002203",
+      "mainline": "有色金属",
+      "labels": [
+        "有色金属"
+      ],
+      "role": "trend_anchor",
+      "setup": "trend_holding",
+      "selection_score": 91,
+      "grade": "A",
+      "entry_trigger": [
+        "主线强势池继续扩容",
+        "个股不追涨停，等分时承接或次日回踩不破"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "avoid_reason": [],
+      "market_data": {
+        "pools": [
+          "qsgc"
+        ],
+        "pct": 3.0564262866973877,
+        "amount_yi": 35.705,
+        "turnover": 6.179285526275635,
+        "market_cap_yi": 602.73,
+        "limit_count": 2
+      }
+    },
+    {
+      "stock": "财达证券",
+      "code": "600906",
+      "mainline": "证券Ⅱ",
+      "labels": [
+        "证券Ⅱ"
+      ],
+      "role": "trend_anchor",
+      "setup": "right_side_trend_push",
+      "selection_score": 89,
+      "grade": "A",
+      "entry_trigger": [
+        "主线强势池继续扩容",
+        "个股不追涨停，等分时承接或次日回踩不破"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "avoid_reason": [],
+      "market_data": {
+        "pools": [
+          "qsgc"
+        ],
+        "pct": 8.115543365478516,
+        "amount_yi": 17.653,
+        "turnover": 10.944698333740234,
+        "market_cap_yi": 255.06,
+        "limit_count": 0
+      }
+    }
+  ],
+  "plans": [
+    {
+      "stock": "亨通光电",
+      "code": "600487",
+      "setup": "right_side_trend_push",
+      "observation_zone": "主线强势股池延续、个股分时承接位、前高/箱体上沿压力区",
+      "entry_trigger": [
+        "主线强势池继续扩容",
+        "个股不追涨停，等分时承接或次日回踩不破"
+      ],
+      "confirmation": [
+        "所属主线强势池不收缩",
+        "放量不滞涨",
+        "收盘站稳关键位"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "target_zone_1": "前高、涨停价附近或箱体上沿压力区",
+      "target_zone_2": "主线继续扩散后的趋势延伸区，需用次日市场池复核",
+      "position_mode": "standard",
+      "holding_assumption": "swing",
+      "failure_action": "跌破风险线或主线退潮时降级/退出/重置模型"
+    },
+    {
+      "stock": "中信证券",
+      "code": "600030",
+      "setup": "right_side_trend_push",
+      "observation_zone": "主线强势股池延续、个股分时承接位、前高/箱体上沿压力区",
+      "entry_trigger": [
+        "主线强势池继续扩容",
+        "个股不追涨停，等分时承接或次日回踩不破"
+      ],
+      "confirmation": [
+        "所属主线强势池不收缩",
+        "放量不滞涨",
+        "收盘站稳关键位"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "target_zone_1": "前高、涨停价附近或箱体上沿压力区",
+      "target_zone_2": "主线继续扩散后的趋势延伸区，需用次日市场池复核",
+      "position_mode": "standard",
+      "holding_assumption": "swing",
+      "failure_action": "跌破风险线或主线退潮时降级/退出/重置模型"
+    },
+    {
+      "stock": "中天科技",
+      "code": "600522",
+      "setup": "right_side_trend_push",
+      "observation_zone": "主线强势股池延续、个股分时承接位、前高/箱体上沿压力区",
+      "entry_trigger": [
+        "主线强势池继续扩容",
+        "个股不追涨停，等分时承接或次日回踩不破"
+      ],
+      "confirmation": [
+        "所属主线强势池不收缩",
+        "放量不滞涨",
+        "收盘站稳关键位"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "target_zone_1": "前高、涨停价附近或箱体上沿压力区",
+      "target_zone_2": "主线继续扩散后的趋势延伸区，需用次日市场池复核",
+      "position_mode": "standard",
+      "holding_assumption": "swing",
+      "failure_action": "跌破风险线或主线退潮时降级/退出/重置模型"
+    },
+    {
+      "stock": "光迅科技",
+      "code": "002281",
+      "setup": "trend_holding",
+      "observation_zone": "主线强势股池延续、个股分时承接位、前高/箱体上沿压力区",
+      "entry_trigger": [
+        "主线强势池继续扩容",
+        "个股不追涨停，等分时承接或次日回踩不破"
+      ],
+      "confirmation": [
+        "所属主线强势池不收缩",
+        "放量不滞涨",
+        "收盘站稳关键位"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "target_zone_1": "前高、涨停价附近或箱体上沿压力区",
+      "target_zone_2": "主线继续扩散后的趋势延伸区，需用次日市场池复核",
+      "position_mode": "standard",
+      "holding_assumption": "swing",
+      "failure_action": "跌破风险线或主线退潮时降级/退出/重置模型"
+    },
+    {
+      "stock": "昊华科技",
+      "code": "600378",
+      "setup": "right_side_trend_push",
+      "observation_zone": "主线强势股池延续、个股分时承接位、前高/箱体上沿压力区",
+      "entry_trigger": [
+        "主线强势池继续扩容",
+        "个股不追涨停，等分时承接或次日回踩不破"
+      ],
+      "confirmation": [
+        "所属主线强势池不收缩",
+        "放量不滞涨",
+        "收盘站稳关键位"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "target_zone_1": "前高、涨停价附近或箱体上沿压力区",
+      "target_zone_2": "主线继续扩散后的趋势延伸区，需用次日市场池复核",
+      "position_mode": "standard",
+      "holding_assumption": "swing",
+      "failure_action": "跌破风险线或主线退潮时降级/退出/重置模型"
+    },
+    {
+      "stock": "中国稀土",
+      "code": "000831",
+      "setup": "right_side_trend_push",
+      "observation_zone": "主线强势股池延续、个股分时承接位、前高/箱体上沿压力区",
+      "entry_trigger": [
+        "主线强势池继续扩容",
+        "个股不追涨停，等分时承接或次日回踩不破"
+      ],
+      "confirmation": [
+        "所属主线强势池不收缩",
+        "放量不滞涨",
+        "收盘站稳关键位"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "target_zone_1": "前高、涨停价附近或箱体上沿压力区",
+      "target_zone_2": "主线继续扩散后的趋势延伸区，需用次日市场池复核",
+      "position_mode": "standard",
+      "holding_assumption": "swing",
+      "failure_action": "跌破风险线或主线退潮时降级/退出/重置模型"
+    },
+    {
+      "stock": "石英股份",
+      "code": "603688",
+      "setup": "right_side_trend_push",
+      "observation_zone": "主线强势股池延续、个股分时承接位、前高/箱体上沿压力区",
+      "entry_trigger": [
+        "主线强势池继续扩容",
+        "个股不追涨停，等分时承接或次日回踩不破"
+      ],
+      "confirmation": [
+        "所属主线强势池不收缩",
+        "放量不滞涨",
+        "收盘站稳关键位"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "target_zone_1": "前高、涨停价附近或箱体上沿压力区",
+      "target_zone_2": "主线继续扩散后的趋势延伸区，需用次日市场池复核",
+      "position_mode": "standard",
+      "holding_assumption": "swing",
+      "failure_action": "跌破风险线或主线退潮时降级/退出/重置模型"
+    },
+    {
+      "stock": "楚江新材",
+      "code": "002171",
+      "setup": "right_side_trend_push",
+      "observation_zone": "主线强势股池延续、个股分时承接位、前高/箱体上沿压力区",
+      "entry_trigger": [
+        "主线强势池继续扩容",
+        "个股不追涨停，等分时承接或次日回踩不破"
+      ],
+      "confirmation": [
+        "所属主线强势池不收缩",
+        "放量不滞涨",
+        "收盘站稳关键位"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "target_zone_1": "前高、涨停价附近或箱体上沿压力区",
+      "target_zone_2": "主线继续扩散后的趋势延伸区，需用次日市场池复核",
+      "position_mode": "standard",
+      "holding_assumption": "swing",
+      "failure_action": "跌破风险线或主线退潮时降级/退出/重置模型"
+    },
+    {
+      "stock": "杭电股份",
+      "code": "603618",
+      "setup": "right_side_trend_push",
+      "observation_zone": "主线强势股池延续、个股分时承接位、前高/箱体上沿压力区",
+      "entry_trigger": [
+        "主线强势池继续扩容",
+        "个股不追涨停，等分时承接或次日回踩不破"
+      ],
+      "confirmation": [
+        "所属主线强势池不收缩",
+        "放量不滞涨",
+        "收盘站稳关键位"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "target_zone_1": "前高、涨停价附近或箱体上沿压力区",
+      "target_zone_2": "主线继续扩散后的趋势延伸区，需用次日市场池复核",
+      "position_mode": "standard",
+      "holding_assumption": "swing",
+      "failure_action": "跌破风险线或主线退潮时降级/退出/重置模型"
+    },
+    {
+      "stock": "博迁新材",
+      "code": "605376",
+      "setup": "right_side_trend_push",
+      "observation_zone": "主线强势股池延续、个股分时承接位、前高/箱体上沿压力区",
+      "entry_trigger": [
+        "主线强势池继续扩容",
+        "个股不追涨停，等分时承接或次日回踩不破"
+      ],
+      "confirmation": [
+        "所属主线强势池不收缩",
+        "放量不滞涨",
+        "收盘站稳关键位"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "target_zone_1": "前高、涨停价附近或箱体上沿压力区",
+      "target_zone_2": "主线继续扩散后的趋势延伸区，需用次日市场池复核",
+      "position_mode": "standard",
+      "holding_assumption": "swing",
+      "failure_action": "跌破风险线或主线退潮时降级/退出/重置模型"
+    }
+  ],
+  "top_risk": {
+    "top_risk_level": "normal",
+    "reason": [],
+    "affected_mainlines": [],
+    "affected_stocks": [],
+    "required_action": "hold",
+    "avoid_sectors": []
+  },
+  "cycle_discipline": {
+    "current_assumption": "2026-06-22 老蟹盘后观点：本轮逼空行情开始，主攻大科技及上下游。",
+    "base_node": "2026-06-12 为第 55 个交易日",
+    "emotion_watch": "7 月中旬若情绪接近 80，开始大幅降风险，只保留小仓位试错。",
+    "variation_window": "7 月底附近关注第 88/89 个交易日变盘窗口，变盘线之前执行清仓规避风险纪律。",
+    "validation": [
+      "大科技主线持续扩散",
+      "核心中军承接不破",
+      "情绪仍低于买盘枯竭区",
+      "炸板压力不快速恶化"
+    ],
+    "failure": [
+      "情绪提前接近 80",
+      "核心高开低走且次日不修复",
+      "炸板率快速抬升",
+      "主线从科技扩散到后排弱补涨"
+    ]
+  },
+  "data_quality": {
+    "market_pool_available": true,
+    "fetch_errors": [],
+    "rule": "候选股只来自知兔市场池/本地市场池缓存；不从 review_stock_pool.xlsx、持仓复盘表或每日复盘表格生成候选。"
+  }
+}

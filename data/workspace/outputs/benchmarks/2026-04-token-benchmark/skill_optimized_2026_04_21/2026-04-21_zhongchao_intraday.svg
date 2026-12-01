@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680">
+<rect width="1200" height="680" fill="#f7f2eb"/>
+<rect x="44" y="44" width="1112" height="592" rx="24" fill="#ffffff" stroke="#d6c4a8"/>
+<text x="80" y="100" font-size="34" font-family="Microsoft YaHei" font-weight="700">中超控股 002471：日内决策图（Skill优化版测试）</text>
+<text x="80" y="145" font-size="22" font-family="Microsoft YaHei" fill="#5b6575">日期 2026-04-21 · close 9.77 · high 10.30 · low 9.38 · MA21 8.86</text>
+<line x1="120" y1="255" x2="760" y2="255" stroke="#e5252a" stroke-width="4"/>
+<line x1="120" y1="360" x2="760" y2="360" stroke="#2d70ff" stroke-width="4"/>
+<line x1="120" y1="465" x2="760" y2="465" stroke="#16a34a" stroke-width="4" stroke-dasharray="18 14"/>
+<polyline points="130,430 240,360 350,390 470,330 590,370 740,340" fill="none" stroke="#0c4064" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="110" y="245" font-size="24" font-family="Microsoft YaHei" fill="#e5252a">强修复区</text>
+<text x="110" y="350" font-size="24" font-family="Microsoft YaHei" fill="#2d70ff">普通修复区</text>
+<text x="110" y="455" font-size="24" font-family="Microsoft YaHei" fill="#16a34a">防守观察区</text>
+<rect x="820" y="210" width="270" height="110" rx="18" fill="#ffe1e1" stroke="#f53036"/>
+<text x="845" y="255" font-size="25" font-family="Microsoft YaHei" font-weight="700">强修复</text>
+<text x="845" y="292" font-size="20" font-family="Microsoft YaHei">等收回MA21/箱体后再升级</text>
+<rect x="820" y="350" width="270" height="110" rx="18" fill="#dcecff" stroke="#2d70ff"/>
+<text x="845" y="395" font-size="25" font-family="Microsoft YaHei" font-weight="700">普通修复</text>
+<text x="845" y="432" font-size="20" font-family="Microsoft YaHei">只观察承接质量</text>
+<rect x="820" y="490" width="270" height="110" rx="18" fill="#dcfce7" stroke="#16a34a"/>
+<text x="845" y="535" font-size="25" font-family="Microsoft YaHei" font-weight="700">失败</text>
+<text x="845" y="572" font-size="20" font-family="Microsoft YaHei">跌破防守先控风险</text>
+</svg>

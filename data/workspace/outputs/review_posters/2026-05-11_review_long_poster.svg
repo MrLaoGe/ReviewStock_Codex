@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#121824"/>
+      <stop offset="0.55" stop-color="#0a0c12"/>
+      <stop offset="1" stop-color="#05070b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="0%" r="70%">
+      <stop offset="0" stop-color="#e4b363" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#e4b363" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .title { font: 800 86px "Microsoft YaHei", "Noto Sans SC", sans-serif; fill: #fff; }
+      .sub { font: 400 30px "Microsoft YaHei", "Noto Sans SC", sans-serif; fill: #d8e2f0; }
+      .gold { fill: #e4b363; }
+      .white { fill: #eef3fc; }
+      .muted { fill: #aebbd0; }
+      .red { fill: #ff5b5b; }
+      .cyan { fill: #24d6d6; }
+      .card-title { font: 700 34px "Microsoft YaHei", "Noto Sans SC", sans-serif; fill: #e4b363; }
+      .body { font: 400 27px "Microsoft YaHei", "Noto Sans SC", sans-serif; fill: #e7edf8; }
+      .small { font: 400 23px "Microsoft YaHei", "Noto Sans SC", sans-serif; fill: #aebbd0; }
+      .num { font: 800 42px "Montserrat", "Microsoft YaHei", sans-serif; fill: #fff; }
+    </style>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#bg)"/>
+  <rect width="1080" height="620" fill="url(#glow)"/>
+  <g opacity="0.28">
+    <path d="M80 470 C210 360, 310 530, 440 430 S690 280, 1010 230" fill="none" stroke="#24d6d6" stroke-width="6"/>
+    <path d="M70 600 C250 520, 360 650, 520 560 S780 420, 1010 390" fill="none" stroke="#e4b363" stroke-width="5"/>
+    <path d="M80 710 C250 650, 380 720, 540 680 S760 560, 1010 590" fill="none" stroke="#ff5b5b" stroke-width="5"/>
+  </g>
+  <g transform="translate(90 80)">
+    <text class="title" x="0" y="80">0511 A股复盘</text>
+    <text class="sub" x="4" y="132">放量冲关 · 科技硬件主攻 · 趋势优先</text>
+    <rect x="0" y="168" width="900" height="2" fill="#e4b363" opacity="0.75"/>
+  </g>
+  <g transform="translate(80 285)">
+    <rect x="0" y="0" width="920" height="195" rx="30" fill="#0c0f16" opacity="0.92" stroke="#e4b363" stroke-opacity="0.28"/>
+    <text class="card-title" x="40" y="58">市场总览</text>
+    <text class="num" x="42" y="124">4225.02</text>
+    <text class="red" x="240" y="124" style="font:800 36px sans-serif;">+1.08%</text>
+    <text class="body" x="42" y="165">上证站上 4200，两市成交约 3.54 万亿</text>
+    <text class="small" x="610" y="76">创业板 +3.50%</text>
+    <text class="small" x="610" y="116">科创50 +4.65%</text>
+    <text class="small" x="610" y="156">强势股池 697</text>
+  </g>
+  <g transform="translate(80 520)">
+    <rect x="0" y="0" width="920" height="250" rx="30" fill="#0c0f16" opacity="0.92" stroke="#e4b363" stroke-opacity="0.22"/>
+    <text class="card-title" x="40" y="58">主线判断</text>
+    <text class="body" x="40" y="115">1. 算力/数据中心仍是核心主线，但内部开始分层。</text>
+    <text class="body" x="40" y="165">2. 商业航天有活跃，航天动力断板后短线分歧加大。</text>
+    <text class="body" x="40" y="215">3. 锂矿偏分歧，稀土资源更强，适合观察轮动持续性。</text>
+  </g>
+  <g transform="translate(80 810)">
+    <rect x="0" y="0" width="920" height="330" rx="30" fill="#0c0f16" opacity="0.92" stroke="#e4b363" stroke-opacity="0.22"/>
+    <text class="card-title" x="40" y="58">涨停板复盘</text>
+    <text class="body" x="40" y="112">今日涨停池 95，有效过滤后 94；昨日有效涨停 98。</text>
+    <text class="body" x="40" y="162">涨停成交额约 1430.70 亿，跌停池 3。</text>
+    <text class="body" x="40" y="212">最强方向：自动化设备、元件、通信设备、半导体。</text>
+    <text class="body" x="40" y="262">连板核心：福达合金 5板，大唐发电 4板。</text>
+  </g>
+  <g transform="translate(80 1180)">
+    <rect x="0" y="0" width="920" height="365" rx="30" fill="#0c0f16" opacity="0.92" stroke="#e4b363" stroke-opacity="0.22"/>
+    <text class="card-title" x="40" y="58">股票池优先级</text>
+    <text class="body" x="40" y="112">当前持有：中超控股暂不加仓，等待趋势从弱修复转强。</text>
+    <text class="body" x="40" y="162">重点关注：科华数据、大为股份、超声电子趋势更顺。</text>
+    <text class="body" x="40" y="212">持续关注：中天科技、北方稀土、中国稀土、世运电路、</text>
+    <text class="body" x="40" y="254">航天电子靠前观察。</text>
+    <text class="body" x="40" y="314">弱修复：东方电气、永太科技、拓维信息暂不升级。</text>
+  </g>
+  <g transform="translate(80 1585)">
+    <rect x="0" y="0" width="920" height="210" rx="30" fill="#151b28" opacity="0.95" stroke="#e4b363" stroke-opacity="0.36"/>
+    <text class="card-title" x="40" y="58">明日策略</text>
+    <text class="body" x="40" y="112">不怕正常分歧，怕放量长阴回落。4200 上方承接仍在，</text>
+    <text class="body" x="40" y="154">主线继续做趋势；跌破 MA21 的个股阶段看空。</text>
+  </g>
+  <g transform="translate(722 86)">
+    <circle cx="115" cy="118" r="86" fill="#d58a2f"/>
+    <circle cx="85" cy="118" r="24" fill="#fff1d6"/>
+    <circle cx="145" cy="118" r="24" fill="#fff1d6"/>
+    <path d="M58 52 L88 6 L110 70 Z" fill="#d58a2f"/>
+    <path d="M172 52 L142 6 L120 70 Z" fill="#d58a2f"/>
+    <rect x="43" y="92" width="144" height="34" rx="17" fill="#9cff2e"/>
+    <rect x="55" y="96" width="55" height="26" rx="13" fill="#09333a"/>
+    <rect x="120" y="96" width="55" height="26" rx="13" fill="#09333a"/>
+    <path d="M94 144 Q115 166 136 144" stroke="#5a2b13" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <rect x="45" y="204" width="140" height="92" rx="34" fill="#ff7a18"/>
+    <rect x="75" y="194" width="80" height="108" rx="28" fill="#fff3e2"/>
+  </g>
+  <text class="small" x="80" y="1855">数据来源：zhituapi + 公开收评 · 仅作复盘训练，不构成投资建议</text>
+</svg>

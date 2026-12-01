@@ -1,0 +1,3 @@
+display_name: "JoinQuant 策略移植"
+short_description: "把小蟹模型信号和规则转换为 JoinQuant 可运行策略，说明 API 映射、限制和回测/模拟边界。"
+default_prompt: "使用 JoinQuant 策略移植，按小蟹 3.0 的中文规则完成任务。"

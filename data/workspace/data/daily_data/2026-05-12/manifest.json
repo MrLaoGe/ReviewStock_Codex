@@ -1,0 +1,152 @@
+﻿{
+    "date":  "2026-05-12",
+    "created_at":  "2026-05-12 16:43:12 +08:00",
+    "source_priority":  "zhituapi -\u003e mairuiapi -\u003e public",
+    "indexes":  [
+                    "000001.SH",
+                    "399001.SZ",
+                    "399006.SZ",
+                    "000688.SH"
+                ],
+    "stocks":  [
+                   "002471.SZ",
+                   "001203.SZ",
+                   "600602.SH",
+                   "002240.SZ",
+                   "000823.SZ",
+                   "600343.SH",
+                   "000815.SZ",
+                   "002335.SZ",
+                   "002213.SZ",
+                   "600875.SH",
+                   "000066.SZ",
+                   "605060.SH",
+                   "600111.SH",
+                   "000831.SZ",
+                   "600522.SH",
+                   "600166.SH",
+                   "002326.SZ",
+                   "002261.SZ",
+                   "002080.SZ",
+                   "603920.SH",
+                   "601208.SH",
+                   "600152.SH",
+                   "600879.SH",
+                   "603985.SH",
+                   "002487.SZ",
+                   "002361.SZ"
+               ],
+    "pools":  [
+                  "ztgc",
+                  "dtgc",
+                  "qsgc",
+                  "ztgc_prev"
+              ],
+    "missing":  [
+
+                ],
+    "notes":  [
+                  "2026-05-12 复盘缓存；股票池来自review_stock_pool.xlsx；profile 使用 mairuiapi 公司简介/概念。",
+                  "2026-05-12 复盘执行中 zhituapi 后半段请求连续 429；mairuiapi 最新日线接口 403；已停止硬刷 token，报告中明确标注待补项。",
+                  "后续只补拉 missing 中的股票与股池，不重拉全量。",
+                  "2026-05-12 重新执行优化流程：只补拉 stock_002261.SZ 与 ztgc 股池验证，zhituapi 仍返回 429，已停止硬刷并沿用缓存生成复盘。",
+                  "2026-05-12 使用 zhituapi token 池第 2 个 token 补拉缺失数据：成功 13 / 13，失败 0；请求均值 195 次/分钟。",
+                  "2026-05-12 国晟科技专项分析追加请求统计：共 11 次，成功 8 次，失败 3 次，平均 3.67 次/分钟。"
+              ],
+    "errors":  [
+
+               ],
+    "request_stats":  {
+                          "run_label":  "single_stock_analysis_603778_guosheng_technology",
+                          "started_at":  "2026-05-12 17:50:00 +08:00",
+                          "ended_at":  "2026-05-12 17:53:00 +08:00",
+                          "duration_seconds":  180,
+                          "total_requests":  11,
+                          "successful_requests":  8,
+                          "failed_requests":  3,
+                          "average_requests_per_minute":  3.67,
+                          "max_allowed_requests_per_minute":  300,
+                          "sources":  {
+                                          "zhituapi":  3,
+                                          "eastmoney_public":  8,
+                                          "mairuiapi":  0,
+                                          "public":  0
+                                      },
+                          "notes":  "国晟科技专项分析：zhituapi 日线/latest 成功、real 失败；东方财富分时/资金/龙虎榜汇总/席位成功，quote 和一次错误报表探测失败。未记录真实 token。"
+                      },
+    "request_runs":  [
+                         {
+                             "run_label":  "daily_review_full_fetch_estimated_from_cache_and_errors",
+                             "started_at":  "2026-05-12 16:40:45 +08:00",
+                             "ended_at":  "2026-05-12 16:41:35 +08:00",
+                             "duration_seconds":  50,
+                             "total_requests":  116,
+                             "successful_requests":  60,
+                             "failed_requests":  56,
+                             "average_requests_per_minute":  139.2,
+                             "max_allowed_requests_per_minute":  300,
+                             "sources":  {
+                                             "zhituapi":  90,
+                                             "mairuiapi":  26,
+                                             "public":  0
+                                         },
+                             "notes":  "估算值：成功数按 raw API 缓存文件统计，失败数按 manifest.errors 统计；本地缓存读取不计入。"
+                         },
+                         {
+                             "run_label":  "optimized_missing_probe",
+                             "started_at":  "2026-05-12 重新执行时段，精确时间未记录",
+                             "ended_at":  "2026-05-12 重新执行时段，精确时间未记录",
+                             "duration_seconds":  60,
+                             "total_requests":  3,
+                             "successful_requests":  0,
+                             "failed_requests":  3,
+                             "average_requests_per_minute":  3,
+                             "max_allowed_requests_per_minute":  300,
+                             "sources":  {
+                                             "zhituapi":  3,
+                                             "mairuiapi":  0,
+                                             "public":  0
+                                         },
+                             "notes":  "重新执行时只探测 stock_002261.SZ history、ztgc 今日、ztgc 昨日，均返回 429；按 1 分钟保守估算。"
+                         },
+                         {
+                             "run_label":  "missing_backfill_zhituapi_token_pool_index_1",
+                             "started_at":  "2026-05-12 17:48:05 +08:00",
+                             "ended_at":  "2026-05-12 17:48:09 +08:00",
+                             "duration_seconds":  4,
+                             "total_requests":  13,
+                             "successful_requests":  13,
+                             "failed_requests":  0,
+                             "average_requests_per_minute":  195,
+                             "max_allowed_requests_per_minute":  300,
+                             "sources":  {
+                                             "zhituapi":  13,
+                                             "mairuiapi":  0,
+                                             "public":  0
+                                         },
+                             "token_pool":  {
+                                                "zhituapi_token_index":  1,
+                                                "token_value_recorded":  false
+                                            },
+                             "notes":  "使用 zhituapi token 池第 2 个 token 补拉 manifest.missing；不记录真实 token。"
+                         },
+                         {
+                             "run_label":  "single_stock_analysis_603778_guosheng_technology",
+                             "started_at":  "2026-05-12 17:50:00 +08:00",
+                             "ended_at":  "2026-05-12 17:53:00 +08:00",
+                             "duration_seconds":  180,
+                             "total_requests":  11,
+                             "successful_requests":  8,
+                             "failed_requests":  3,
+                             "average_requests_per_minute":  3.67,
+                             "max_allowed_requests_per_minute":  300,
+                             "sources":  {
+                                             "zhituapi":  3,
+                                             "eastmoney_public":  8,
+                                             "mairuiapi":  0,
+                                             "public":  0
+                                         },
+                             "notes":  "国晟科技专项分析：zhituapi 日线/latest 成功、real 失败；东方财富分时/资金/龙虎榜汇总/席位成功，quote 和一次错误报表探测失败。未记录真实 token。"
+                         }
+                     ]
+}

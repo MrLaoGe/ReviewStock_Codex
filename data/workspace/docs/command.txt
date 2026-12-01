@@ -1,0 +1,21 @@
+【生成复盘（生成小蟹决策今日 A 股 Markdown 复盘）】
+说明：按小蟹 Skill 规则生成复盘。
+命令：python .codex\skill\current\_shared\scripts\task.py daily-review
+输出：workspace/outputs/daily_reviews/YYYY-MM-DD_a_share_review.md。
+前置条件/拒绝条件：必须能读取仓库根目录股票池和本地数据源配置。
+
+【选股（按主线或点名板块独立选股）】
+说明：独立输出板块选股，不默认进入 daily_reviews。
+输出：workspace/outputs/debug_outputs/ 或后续 selection 专用目录。
+前置条件/拒绝条件：点名板块必须先扫描可识别范围，再过滤排序。
+
+【生成网站（用小蟹复盘生成网站）】
+说明：从 workspace/outputs/daily_reviews 读取复盘并生成站点。
+命令：python .codex\skill\current\_shared\scripts\task.py site
+输出：workspace/site/ 与仓库根目录 index.html。
+前置条件/拒绝条件：必须存在对应日期复盘。
+
+【版本化（小蟹决策提交/推送）】
+说明：同时区分公开主仓库和私有 .codex Skill 仓库。
+输出：变更摘要、提交或推送结果。
+前置条件/拒绝条件：不得输出 token，不得把 .codex 推入公开主仓库。

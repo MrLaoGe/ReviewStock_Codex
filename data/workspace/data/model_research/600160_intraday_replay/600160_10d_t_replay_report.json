@@ -1,0 +1,83 @@
+{
+  "code": "600160",
+  "name": "????",
+  "source": "sina CN_MarketDataService.getKLineData, scale=5, datalen=1970; learned from Ashare/akshare open-source references",
+  "trade_dates": [
+    "2026-06-16",
+    "2026-06-17",
+    "2026-06-18",
+    "2026-06-22",
+    "2026-06-23",
+    "2026-06-24",
+    "2026-06-25",
+    "2026-06-26",
+    "2026-06-29",
+    "2026-06-30"
+  ],
+  "rows_total": 1970,
+  "first_bar": "2026-04-28 14:55:00",
+  "last_bar": "2026-06-30 15:00:00",
+  "initial_cash": 1000000.0,
+  "final_cash": 334715.46472000005,
+  "final_shares": 15200,
+  "final_last_price": 53.01,
+  "final_value": 1140467.46472,
+  "absolute_profit": 140467.46472000005,
+  "baseline_value_after_initial_build": 1146188.37232,
+  "t_excess_vs_baseline": -5720.907600000035,
+  "realized_t_spread_before_fees": -119.99999999999744,
+  "trades": [
+    {
+      "datetime": "2026-06-17 10:50",
+      "side": "B",
+      "qty": 21600,
+      "price": 46.23,
+      "amount": 998567.9999999999,
+      "fee": 259.62767999999994,
+      "kind": "build",
+      "reason": "?????/??VWAP?gap=1.02%?RSI=48.4?J??",
+      "cash_after": 1172.3723200000823,
+      "shares_after": 21600,
+      "sellable_after": 0
+    },
+    {
+      "datetime": "2026-06-29 14:05",
+      "side": "S",
+      "qty": 6400,
+      "price": 52.2,
+      "amount": 334080.0,
+      "fee": 253.9008,
+      "kind": "profit_take",
+      "reason": "????30%?????????12%?gap=1.80%?J=105.3",
+      "cash_after": 334998.4715200001,
+      "shares_after": 15200,
+      "sellable_after": 15200
+    },
+    {
+      "datetime": "2026-06-30 11:00",
+      "side": "S",
+      "qty": 3000,
+      "price": 53.26,
+      "amount": 159780.0,
+      "fee": 121.43280000000001,
+      "kind": "reverse_t_sell",
+      "reason": "?T???gap=2.14%?J=87.7?RSI??=True",
+      "cash_after": 494657.03872000007,
+      "shares_after": 12200,
+      "sellable_after": 12200
+    },
+    {
+      "datetime": "2026-06-30 14:50",
+      "side": "B",
+      "qty": 3000,
+      "price": 53.3,
+      "amount": 159900.0,
+      "fee": 41.574,
+      "kind": "reverse_t_cover",
+      "reason": "?T?????? 53.26?gap=0.85%?RSI=43.4",
+      "cash_after": 334715.46472000005,
+      "shares_after": 15200,
+      "sellable_after": 12200
+    }
+  ]
+}

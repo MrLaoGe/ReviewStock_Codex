@@ -1,0 +1,10 @@
+# Local spreadsheet lock files
+~$*.xlsx
+
+# Local-only API token config
+token.json
+.env
+*.local.*
+
+# Codex memory is maintained as a separate Git repository.
+.codex/

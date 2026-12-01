@@ -1,0 +1,30 @@
+{
+  "date": "20260527",
+  "name": "中超控股",
+  "code": "002471",
+  "current": 7.54,
+  "prev_close": 7.39,
+  "open": 7.35,
+  "high": 7.77,
+  "low": 7.15,
+  "pct": 2.03,
+  "change": 0.15,
+  "volume_hands": 675016,
+  "amount_yuan": 500200000.0,
+  "minutes": 121,
+  "minute_low": {
+    "time": "0948",
+    "price": 7.16
+  },
+  "minute_high": {
+    "time": "1054",
+    "price": 7.75
+  },
+  "best_5min_jump": {
+    "from": "1048",
+    "to": "1053",
+    "from_price": 7.27,
+    "to_price": 7.63,
+    "diff": 0.3600000000000003
+  }
+}

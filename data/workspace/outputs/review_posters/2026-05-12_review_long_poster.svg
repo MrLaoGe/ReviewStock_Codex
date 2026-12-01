@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#121824"/>
+      <stop offset="0.55" stop-color="#0a0c12"/>
+      <stop offset="1" stop-color="#05070b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="0%" r="70%">
+      <stop offset="0" stop-color="#e4b363" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#e4b363" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .title { font: 800 78px "Microsoft YaHei", "Noto Sans SC", sans-serif; fill: #fff; }
+      .sub { font: 400 28px "Microsoft YaHei", "Noto Sans SC", sans-serif; fill: #d8e2f0; }
+      .card-title { font: 700 34px "Microsoft YaHei", "Noto Sans SC", sans-serif; fill: #e4b363; }
+      .body { font: 400 27px "Microsoft YaHei", "Noto Sans SC", sans-serif; fill: #e7edf8; }
+      .small { font: 400 23px "Microsoft YaHei", "Noto Sans SC", sans-serif; fill: #aebbd0; }
+      .num { font: 800 42px "Montserrat", "Microsoft YaHei", sans-serif; fill: #fff; }
+      .red { fill: #ff5b5b; }
+      .cyan { fill: #24d6d6; }
+      .gold { fill: #e4b363; }
+    </style>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#bg)"/>
+  <rect width="1080" height="620" fill="url(#glow)"/>
+  <g opacity="0.25">
+    <path d="M80 460 C210 360, 310 530, 440 430 S690 280, 1010 230" fill="none" stroke="#24d6d6" stroke-width="6"/>
+    <path d="M70 610 C250 520, 360 650, 520 560 S780 420, 1010 390" fill="none" stroke="#e4b363" stroke-width="5"/>
+    <path d="M80 720 C250 650, 380 720, 540 680 S760 560, 1010 590" fill="none" stroke="#ff5b5b" stroke-width="5"/>
+  </g>
+  <g transform="translate(80 72)">
+    <text class="title" x="0" y="80">0512 A股复盘</text>
+    <text class="sub" x="4" y="132">0512 复盘与当日策略 · 趋势优先 · 主线轮动</text>
+    <rect x="0" y="166" width="620" height="2" fill="#e4b363" opacity="0.75"/>
+  </g>
+
+  <g transform="translate(732 92)">
+    <circle cx="115" cy="118" r="86" fill="#d58a2f"/>
+    <circle cx="85" cy="118" r="24" fill="#fff1d6"/>
+    <circle cx="145" cy="118" r="24" fill="#fff1d6"/>
+    <path d="M58 52 L88 6 L110 70 Z" fill="#d58a2f"/>
+    <path d="M172 52 L142 6 L120 70 Z" fill="#d58a2f"/>
+    <rect x="43" y="92" width="144" height="34" rx="17" fill="#9cff2e"/>
+    <rect x="55" y="96" width="55" height="26" rx="13" fill="#08323b"/>
+    <rect x="120" y="96" width="55" height="26" rx="13" fill="#08323b"/>
+    <ellipse cx="115" cy="134" rx="12" ry="9" fill="#4a2411"/>
+    <path d="M94 148 Q115 171 136 148" stroke="#5a2b13" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <rect x="45" y="204" width="140" height="92" rx="34" fill="#ff7a18"/>
+    <rect x="75" y="194" width="80" height="108" rx="28" fill="#fff3e2"/>
+    <circle cx="42" cy="292" r="18" fill="#f6d6a8"/>
+    <circle cx="188" cy="292" r="18" fill="#f6d6a8"/>
+  </g>
+
+  <g transform="translate(80 285)">
+    <rect x="0" y="0" width="920" height="220" rx="30" fill="#0c0f16" opacity="0.92" stroke="#e4b363" stroke-opacity="0.28"/>
+    <text class="card-title" x="40" y="58">市场总览</text>
+    <text class="num" x="42" y="124">4214.49，-0.25%，成交额 14653亿。</text>
+    <text class="small" x="42" y="168">上证成交 14653亿，较昨日缩量，说明冲关后资金开始分歧。</text>
+    <text class="small" x="610" y="76">涨停 58。</text>
+    <text class="small" x="610" y="116">跌停 7。</text>
+    <text class="small" x="610" y="156">强势池 489。</text>
+  </g>
+  <g transform="translate(80 545)">
+    <rect x="0" y="0" width="920" height="250" rx="30" fill="#0c0f16" opacity="0.92" stroke="#e4b363" stroke-opacity="0.22"/>
+    <text class="card-title" x="40" y="58">市场判断</text>
+    <text class="body" x="40" y="112">指数冲关后进入预期内震荡，上证收 4214.49，跌幅</text>
+<text class="body" x="40" y="152">-0.25%；两市成交约</text>
+<text class="body" x="40" y="192">32427亿，较上一交易日-2962亿，属于放量冲高后的缩量整理。</text>
+  </g>
+  <g transform="translate(80 835)">
+    <rect x="0" y="0" width="920" height="330" rx="30" fill="#0c0f16" opacity="0.92" stroke="#e4b363" stroke-opacity="0.22"/>
+    <text class="card-title" x="40" y="58">涨停板复盘</text>
+    <text class="body" x="40" y="112">今日涨停 58，昨日涨停 95，涨停成交额 约 781.93 亿</text>
+    <text class="body" x="40" y="165">涨停数较昨日明显回落，但跌停数不高，属于冲关后题材分歧和轮动降温，不是系统性退潮。电网设备、电力涨停数上升，说明资金从前期高位算力链局部切到电力能源与设备方向；通用设备、元件等方向回落，接力难度加大。</text>
+  </g>
+  <g transform="translate(80 1205)">
+    <rect x="0" y="0" width="920" height="390" rx="30" fill="#0c0f16" opacity="0.92" stroke="#e4b363" stroke-opacity="0.22"/>
+    <text class="card-title" x="40" y="58">股票池跟踪</text>
+    <text class="body" x="40" y="112">持有：中超控股今日已经低于 MA21，不能盲目加仓；若明日快速收回</text>
+<text class="body" x="40" y="150">MA21，可继续按波段观察，若继续在 MA21</text>
+<text class="body" x="40" y="188">下方运行，则先按阶段走弱处理，降低仓位或等待重新站回趋势线。</text>
+    <text class="body" x="40" y="220">重点：今天更适合等待回踩确认。商业航天中航天动力仍有辨识度，但短线情绪波动较大；数据中心/算力方向云赛智联、美利云、科华数据继续看趋势，不追连续冲高。锂矿方向盛新锂能、大中矿业属于轮动修复预期，等量价确认。</text>
+    <text class="body" x="40" y="314">持续：持续关注已补齐。中材科技、东材科技、世运电路仍是趋势强势票，但世运电路单日涨幅偏大，适合等回踩确认；航天电子仍在商业航天趋势线上方，可继续观察。拓维信息和大金重工跌破</text>
+<text class="body" x="40" y="352">MA21，暂不升级；神剑股份虽然守在 MA21</text>
+<text class="body" x="40" y="390">附近，但大跌后先看修复力度，不急于追。</text>
+  </g>
+  <g transform="translate(80 1635)">
+    <rect x="0" y="0" width="920" height="190" rx="30" fill="#151b28" opacity="0.95" stroke="#e4b363" stroke-opacity="0.36"/>
+    <text class="card-title" x="40" y="58">今日沉淀</text>
+    <text class="body" x="40" y="108">有效信号：盘前“指数冲关后震荡”兑现，说明指数新高附近要降低对单边上攻的期待。</text>
+    <text class="body" x="40" y="150">有效策略：个股仍应看趋势和主力行为，尤其关注 MA5/MA7 支撑与 MA21 是否失守。</text>
+  </g>
+  <text class="small" x="80" y="1875">数据来源：zhituapi + 公开资料 · 仅作复盘训练，不构成投资建议</text>
+</svg>

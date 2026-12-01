@@ -1,0 +1,9 @@
+{
+  "status": "insufficient_data",
+  "consecutive_loss": false,
+  "years": [],
+  "reason": "最近两年年度净利润数据不足",
+  "source": "zhituapi:hs/fin/income",
+  "code": "600487",
+  "generated_at": "2026-08-06T02:36:42.299001+00:00"
+}

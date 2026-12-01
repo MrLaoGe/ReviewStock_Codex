@@ -1,0 +1,165 @@
+﻿{
+  "date": "2026-05-19",
+  "created_at": "2026-05-19T20:41:22.529410+08:00",
+  "source_priority": "local cache -> zhituapi -> public",
+  "indexes": [
+    "000001.SH",
+    "399001.SZ",
+    "399006.SZ",
+    "000688.SH"
+  ],
+  "stocks": [
+    {
+      "name": "中超控股",
+      "code": "002471"
+    },
+    {
+      "name": "科华数据",
+      "code": "002335"
+    },
+    {
+      "name": "中国卫星",
+      "code": "600118"
+    },
+    {
+      "name": "盛新锂能",
+      "code": "002240"
+    },
+    {
+      "name": "大中矿业",
+      "code": "001203"
+    },
+    {
+      "name": "云赛智联",
+      "code": "600602"
+    },
+    {
+      "name": "超声电子",
+      "code": "000823"
+    },
+    {
+      "name": "航天动力",
+      "code": "600343"
+    },
+    {
+      "name": "美利云",
+      "code": "000815"
+    },
+    {
+      "name": "大为股份",
+      "code": "002213"
+    },
+    {
+      "name": "东方电气",
+      "code": "600875"
+    },
+    {
+      "name": "中国长城",
+      "code": "000066"
+    },
+    {
+      "name": "联德股份",
+      "code": "605060"
+    },
+    {
+      "name": "北方稀土",
+      "code": "600111"
+    },
+    {
+      "name": "中国稀土",
+      "code": "000831"
+    },
+    {
+      "name": "中天科技",
+      "code": "600522"
+    },
+    {
+      "name": "福田汽车",
+      "code": "600166"
+    },
+    {
+      "name": "永太科技",
+      "code": "002326"
+    },
+    {
+      "name": "拓维信息",
+      "code": "002261"
+    },
+    {
+      "name": "中材科技",
+      "code": "002080"
+    },
+    {
+      "name": "世运电路",
+      "code": "603920"
+    },
+    {
+      "name": "东材科技",
+      "code": "601208"
+    },
+    {
+      "name": "维科技术",
+      "code": "600152"
+    },
+    {
+      "name": "航天电子",
+      "code": "600879"
+    },
+    {
+      "name": "恒润股份",
+      "code": "603985"
+    },
+    {
+      "name": "大金重工",
+      "code": "002487"
+    },
+    {
+      "name": "神剑股份",
+      "code": "002361"
+    },
+    {
+      "name": "多伦科技",
+      "code": "603528"
+    },
+    {
+      "name": "润建股份",
+      "code": "002929"
+    }
+  ],
+  "request_stats": {
+    "total_requests": 68,
+    "successful_requests": 65,
+    "failed_requests": 3,
+    "sources": {
+      "zhituapi": 37,
+      "public": 31
+    },
+    "errors": [
+      {
+        "source": "public",
+        "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=6000&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=m:0+t:6,m:0+t:80,m:1+t:2,m:1+t:23&fields=f12,f14,f2,f3,f6",
+        "error": "RemoteDisconnected('Remote end closed connection without response')"
+      },
+      {
+        "source": "public",
+        "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=6000&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=m:0+t:6,m:0+t:80,m:1+t:2,m:1+t:23&fields=f12,f14,f2,f3,f6",
+        "error": "RemoteDisconnected('Remote end closed connection without response')"
+      },
+      {
+        "source": "public",
+        "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=6000&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=m:0+t:6,m:0+t:80,m:1+t:2,m:1+t:23&fields=f12,f14,f2,f3,f6",
+        "error": "RemoteDisconnected('Remote end closed connection without response')"
+      }
+    ],
+    "started_at": "2026-05-19T20:41:05.301578+08:00",
+    "ended_at": "2026-05-19T20:41:22.527407+08:00",
+    "duration_seconds": 17.225829,
+    "average_requests_per_minute": 236.85362254553903
+  },
+  "files": {
+    "raw": "daily_data\\2026-05-19\\raw",
+    "derived": "daily_data\\2026-05-19\\derived\\business_summary.json",
+    "report": "daily_reviews\\2026-05-19_a_share_review.md"
+  },
+  "notes": "已按最新 Excel 持仓更新 pools；已补全涨停池行业分布；全市场涨跌家数与成交额改用澎湃新闻/每日经济新闻公开收评补足。"
+}

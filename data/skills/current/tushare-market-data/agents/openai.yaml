@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tushare 数据"
+  short_description: "维护 Tushare HTTP Provider、MCP诊断、权限、字段和最高优先级取数规则。"
+  default_prompt: "Use $tushare-market-data to select and validate Tushare APIs, using the HTTP Provider for batch jobs and MCP only for diagnostics."

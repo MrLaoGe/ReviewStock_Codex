@@ -1,0 +1,3032 @@
+{
+  "pages": [
+    {
+      "url": "https://np-anotice-stock.eastmoney.com/api/security/ann?page_size=100&page_index=1&ann_type=SHA%2CCYB%2CSZA%2CBJA%2CINV&client_source=web&f_node=0",
+      "items": [
+        {
+          "art_code": "AN202605291823027829",
+          "codes": [
+            {
+              "ann_type": "A,KCB,SHA",
+              "inner_code": "49948495664469",
+              "market_code": "1",
+              "short_name": "和林微纳",
+              "stock_code": "688661"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002011001002",
+              "column_name": "回复问询函公告"
+            }
+          ],
+          "display_time": "2026-05-29 19:23:17:318",
+          "eiTime": "2026-05-29 19:23:41:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "313",
+          "title": "和林微纳:关于2025年年度报告问询函的回复公告",
+          "title_ch": "和林微纳:关于2025年年度报告问询函的回复公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027827",
+          "codes": [
+            {
+              "ann_type": "A,KCB,SHA",
+              "inner_code": "49948495664469",
+              "market_code": "1",
+              "short_name": "和林微纳",
+              "stock_code": "688661"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002011001004001",
+              "column_name": "会计师事务所问询函回复公告"
+            }
+          ],
+          "display_time": "2026-05-29 19:23:17:297",
+          "eiTime": "2026-05-29 19:23:41:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "313",
+          "title": "和林微纳:天衡会计师事务所(特殊普通合伙)关于苏州和林微纳科技股份有限公司2025年年度报告的信息披露监管问询函的回复",
+          "title_ch": "和林微纳:天衡会计师事务所(特殊普通合伙)关于苏州和林微纳科技股份有限公司2025年年度报告的信息披露监管问询函的回复",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027828",
+          "codes": [
+            {
+              "ann_type": "A,KCB,SHA",
+              "inner_code": "49948495664469",
+              "market_code": "1",
+              "short_name": "和林微纳",
+              "stock_code": "688661"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003002001",
+              "column_name": "保荐/核查意见"
+            }
+          ],
+          "display_time": "2026-05-29 19:23:17:188",
+          "eiTime": "2026-05-29 19:23:41:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "313",
+          "title": "和林微纳:国泰海通证券股份有限公司关于苏州和林微纳科技股份有限公司2025年年报问询函回复的核查意见",
+          "title_ch": "和林微纳:国泰海通证券股份有限公司关于苏州和林微纳科技股份有限公司2025年年报问询函回复的核查意见",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027714",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "24246938994490",
+              "market_code": "0",
+              "short_name": "国统股份",
+              "stock_code": "002205"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002008",
+              "column_name": "其他"
+            }
+          ],
+          "display_time": "2026-05-29 19:21:25:463",
+          "eiTime": "2026-05-29 19:22:28:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "国统股份:新疆国统管道股份有限公司第七届董事会董事及高级管理人员薪酬方案",
+          "title_ch": "国统股份:新疆国统管道股份有限公司第七届董事会董事及高级管理人员薪酬方案",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027720",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "34046360256598",
+              "market_code": "0",
+              "short_name": "中材科技",
+              "stock_code": "002080"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002011001002",
+              "column_name": "回复问询函公告"
+            }
+          ],
+          "display_time": "2026-05-29 19:21:25:460",
+          "eiTime": "2026-05-29 19:22:28:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "中材科技:中材科技股份有限公司与华泰联合证券有限责任公司关于中材科技股份有限公司申请向特定对象发行股票的第二轮审核问询函的回复报告(二次修订稿)",
+          "title_ch": "中材科技:中材科技股份有限公司与华泰联合证券有限责任公司关于中材科技股份有限公司申请向特定对象发行股票的第二轮审核问询函的回复报告(二次修订稿)",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027730",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "34046360256598",
+              "market_code": "0",
+              "short_name": "中材科技",
+              "stock_code": "002080"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002006018",
+              "column_name": "自查报告"
+            }
+          ],
+          "display_time": "2026-05-29 19:21:25:462",
+          "eiTime": "2026-05-29 19:22:28:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "中材科技:关于2025年股票期权激励计划内幕信息知情人及激励对象买卖公司股票情况的自查报告",
+          "title_ch": "中材科技:关于2025年股票期权激励计划内幕信息知情人及激励对象买卖公司股票情况的自查报告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027726",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "11097353545466",
+              "market_code": "0",
+              "short_name": "慕思股份",
+              "stock_code": "001323"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002006010",
+              "column_name": "股份质押、冻结"
+            }
+          ],
+          "display_time": "2026-05-29 19:21:25:460",
+          "eiTime": "2026-05-29 19:22:28:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "慕思股份:关于实际控制人部分股份质押及补充质押的公告",
+          "title_ch": "慕思股份:关于实际控制人部分股份质押及补充质押的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027716",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "34046360256598",
+              "market_code": "0",
+              "short_name": "中材科技",
+              "stock_code": "002080"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002003003",
+              "column_name": "股东大会决议公告"
+            }
+          ],
+          "display_time": "2026-05-29 19:21:25:421",
+          "eiTime": "2026-05-29 19:22:28:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "中材科技:2026年第一次临时股东会决议公告",
+          "title_ch": "中材科技:2026年第一次临时股东会决议公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027727",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "24246938994490",
+              "market_code": "0",
+              "short_name": "国统股份",
+              "stock_code": "002205"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002009",
+              "column_name": "董事会决议公告"
+            }
+          ],
+          "display_time": "2026-05-29 19:21:25:460",
+          "eiTime": "2026-05-29 19:22:28:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "国统股份:新疆国统管道股份有限公司第七届董事会第二次临时会议决议公告",
+          "title_ch": "国统股份:新疆国统管道股份有限公司第七届董事会第二次临时会议决议公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027724",
+          "codes": [
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "39686427291802",
+              "market_code": "0",
+              "short_name": "深城交",
+              "stock_code": "301091"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003002004",
+              "column_name": "上市保荐书"
+            }
+          ],
+          "display_time": "2026-05-29 19:21:25:411",
+          "eiTime": "2026-05-29 19:22:12:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "333",
+          "title": "深城交:国信证券股份有限公司关于深城交科技集团股份有限公司创业板向特定对象发行股票的上市保荐书",
+          "title_ch": "深城交:国信证券股份有限公司关于深城交科技集团股份有限公司创业板向特定对象发行股票的上市保荐书",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027729",
+          "codes": [
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "39686427291802",
+              "market_code": "0",
+              "short_name": "深城交",
+              "stock_code": "301091"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003002003",
+              "column_name": "发行保荐书"
+            }
+          ],
+          "display_time": "2026-05-29 19:21:25:403",
+          "eiTime": "2026-05-29 19:22:12:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "333",
+          "title": "深城交:国信证券股份有限公司关于深城交科技集团股份有限公司创业板向特定对象发行股票的发行保荐书",
+          "title_ch": "深城交:国信证券股份有限公司关于深城交科技集团股份有限公司创业板向特定对象发行股票的发行保荐书",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027721",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "24246938994490",
+              "market_code": "0",
+              "short_name": "国统股份",
+              "stock_code": "002205"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003003001",
+              "column_name": "管理办法/制度"
+            }
+          ],
+          "display_time": "2026-05-29 19:21:25:399",
+          "eiTime": "2026-05-29 19:22:28:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "国统股份:新疆国统管道股份有限公司董事、高级管理人员薪酬管理制度",
+          "title_ch": "国统股份:新疆国统管道股份有限公司董事、高级管理人员薪酬管理制度",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027734",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "34046360256598",
+              "market_code": "0",
+              "short_name": "中材科技",
+              "stock_code": "002080"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002001002001002",
+              "column_name": "增发方案修订"
+            }
+          ],
+          "display_time": "2026-05-29 19:21:25:405",
+          "eiTime": "2026-05-29 19:22:12:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "中材科技:中材科技股份有限公司2025年度向特定对象发行A股股票并在主板上市募集说明书(修订稿)",
+          "title_ch": "中材科技:中材科技股份有限公司2025年度向特定对象发行A股股票并在主板上市募集说明书(修订稿)",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027725",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "34046360256598",
+              "market_code": "0",
+              "short_name": "中材科技",
+              "stock_code": "002080"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003002002",
+              "column_name": "法律意见书"
+            }
+          ],
+          "display_time": "2026-05-29 19:21:25:392",
+          "eiTime": "2026-05-29 19:22:12:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "中材科技:北京植德律师事务所关于中材科技股份有限公司申请向特定对象发行股票的补充法律意见书之四",
+          "title_ch": "中材科技:北京植德律师事务所关于中材科技股份有限公司申请向特定对象发行股票的补充法律意见书之四",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027718",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "34046360256598",
+              "market_code": "0",
+              "short_name": "中材科技",
+              "stock_code": "002080"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003002004",
+              "column_name": "上市保荐书"
+            }
+          ],
+          "display_time": "2026-05-29 19:21:25:389",
+          "eiTime": "2026-05-29 19:22:12:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "中材科技:华泰联合证券有限责任公司关于中材科技股份有限公司2025年度向特定对象发行A股股票并在主板上市之上市保荐书",
+          "title_ch": "中材科技:华泰联合证券有限责任公司关于中材科技股份有限公司2025年度向特定对象发行A股股票并在主板上市之上市保荐书",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027735",
+          "codes": [
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "39686427291802",
+              "market_code": "0",
+              "short_name": "深城交",
+              "stock_code": "301091"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "010001008002002008",
+              "column_name": "创业板再融资募集说明书注册稿"
+            }
+          ],
+          "display_time": "2026-05-29 19:21:25:381",
+          "eiTime": "2026-05-29 19:22:12:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "333",
+          "title": "深城交:2025年度向特定对象发行股票募集说明书(注册稿)",
+          "title_ch": "深城交:2025年度向特定对象发行股票募集说明书(注册稿)",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027719",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "11097353545466",
+              "market_code": "0",
+              "short_name": "慕思股份",
+              "stock_code": "001323"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002002001005",
+              "column_name": "分配方案实施"
+            }
+          ],
+          "display_time": "2026-05-29 19:21:25:390",
+          "eiTime": "2026-05-29 19:22:12:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "慕思股份:2025年年度权益分派实施公告",
+          "title_ch": "慕思股份:2025年年度权益分派实施公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027717",
+          "codes": [
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "39686427291802",
+              "market_code": "0",
+              "short_name": "深城交",
+              "stock_code": "301091"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002001002007001",
+              "column_name": "增发提示性公告"
+            }
+          ],
+          "display_time": "2026-05-29 19:21:25:372",
+          "eiTime": "2026-05-29 19:22:28:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "333",
+          "title": "深城交:关于向特定对象发行股票提交募集说明书(注册稿)等申请文件的提示性公告",
+          "title_ch": "深城交:关于向特定对象发行股票提交募集说明书(注册稿)等申请文件的提示性公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027733",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "34046360256598",
+              "market_code": "0",
+              "short_name": "中材科技",
+              "stock_code": "002080"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002011001002",
+              "column_name": "回复问询函公告"
+            }
+          ],
+          "display_time": "2026-05-29 19:21:25:366",
+          "eiTime": "2026-05-29 19:22:28:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "中材科技:关于2025年度向特定对象发行股票的审核问询函回复及募集说明书等申请文件更新的提示性公告",
+          "title_ch": "中材科技:关于2025年度向特定对象发行股票的审核问询函回复及募集说明书等申请文件更新的提示性公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027715",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "34046360256598",
+              "market_code": "0",
+              "short_name": "中材科技",
+              "stock_code": "002080"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003002003",
+              "column_name": "发行保荐书"
+            }
+          ],
+          "display_time": "2026-05-29 19:21:25:361",
+          "eiTime": "2026-05-29 19:22:12:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "中材科技:华泰联合证券有限责任公司关于中材科技股份有限公司2025年度向特定对象发行A股股票并在主板上市之发行保荐书",
+          "title_ch": "中材科技:华泰联合证券有限责任公司关于中材科技股份有限公司2025年度向特定对象发行A股股票并在主板上市之发行保荐书",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027722",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "34046360256598",
+              "market_code": "0",
+              "short_name": "中材科技",
+              "stock_code": "002080"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003002002",
+              "column_name": "法律意见书"
+            }
+          ],
+          "display_time": "2026-05-29 19:21:25:368",
+          "eiTime": "2026-05-29 19:22:28:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "中材科技:北京市嘉源律师事务所关于中材科技股份有限公司2026年第一次临时股东会的法律意见书",
+          "title_ch": "中材科技:北京市嘉源律师事务所关于中材科技股份有限公司2026年第一次临时股东会的法律意见书",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027728",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "24246938994490",
+              "market_code": "0",
+              "short_name": "国统股份",
+              "stock_code": "002205"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002005004",
+              "column_name": "公司关联方基本资料变更"
+            }
+          ],
+          "display_time": "2026-05-29 19:21:25:358",
+          "eiTime": "2026-05-29 19:22:28:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "国统股份:新疆国统管道股份有限公司关于注销全资子公司新疆博峰检验测试中心有限公司的公告",
+          "title_ch": "国统股份:新疆国统管道股份有限公司关于注销全资子公司新疆博峰检验测试中心有限公司的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027732",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "34046360256598",
+              "market_code": "0",
+              "short_name": "中材科技",
+              "stock_code": "002080"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002011001002",
+              "column_name": "回复问询函公告"
+            }
+          ],
+          "display_time": "2026-05-29 19:21:25:341",
+          "eiTime": "2026-05-29 19:22:12:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "中材科技:中材科技股份有限公司与华泰联合证券有限责任公司关于中材科技股份有限公司向特定对象发行股票申请文件的审核问询函的回复报告(三次修订稿)",
+          "title_ch": "中材科技:中材科技股份有限公司与华泰联合证券有限责任公司关于中材科技股份有限公司向特定对象发行股票申请文件的审核问询函的回复报告(三次修订稿)",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027731",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "24246938994490",
+              "market_code": "0",
+              "short_name": "国统股份",
+              "stock_code": "002205"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002003001002",
+              "column_name": "召开股东大会通知"
+            }
+          ],
+          "display_time": "2026-05-29 19:21:25:364",
+          "eiTime": "2026-05-29 19:22:12:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "国统股份:新疆国统管道股份有限公司关于召开2026年第二次临时股东会的公告",
+          "title_ch": "国统股份:新疆国统管道股份有限公司关于召开2026年第二次临时股东会的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027703",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "13089970035734",
+              "market_code": "0",
+              "short_name": "保龄宝",
+              "stock_code": "002286"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003002002",
+              "column_name": "法律意见书"
+            }
+          ],
+          "display_time": "2026-05-29 19:21:13:278",
+          "eiTime": "2026-05-29 19:21:39:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "保龄宝:北京植德律师事务所关于保龄宝生物股份有限公司2026年第一次临时股东会的法律意见书",
+          "title_ch": "保龄宝:北京植德律师事务所关于保龄宝生物股份有限公司2026年第一次临时股东会的法律意见书",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027705",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "13089970035734",
+              "market_code": "0",
+              "short_name": "保龄宝",
+              "stock_code": "002286"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002003003",
+              "column_name": "股东大会决议公告"
+            },
+            {
+              "column_code": "001002005002",
+              "column_name": "高管人员任职变动"
+            }
+          ],
+          "display_time": "2026-05-29 19:21:13:273",
+          "eiTime": "2026-05-29 19:22:12:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "保龄宝:2026年第一次临时股东会决议公告",
+          "title_ch": "保龄宝:2026年第一次临时股东会决议公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027706",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "13089970035734",
+              "market_code": "0",
+              "short_name": "保龄宝",
+              "stock_code": "002286"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002009",
+              "column_name": "董事会决议公告"
+            }
+          ],
+          "display_time": "2026-05-29 19:21:13:257",
+          "eiTime": "2026-05-29 19:22:12:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "保龄宝:第六届董事会第十八次会议决议公告",
+          "title_ch": "保龄宝:第六届董事会第十八次会议决议公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027708",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "13089970035734",
+              "market_code": "0",
+              "short_name": "保龄宝",
+              "stock_code": "002286"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002002003",
+              "column_name": "限售股份上市流通"
+            },
+            {
+              "column_code": "001002007001007001",
+              "column_name": "股权激励进展公告"
+            }
+          ],
+          "display_time": "2026-05-29 19:21:13:252",
+          "eiTime": "2026-05-29 19:21:39:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "保龄宝:关于2025年限制性股票激励计划首次授予限制性股票第一个解除限售期解除限售条件成就的公告",
+          "title_ch": "保龄宝:关于2025年限制性股票激励计划首次授予限制性股票第一个解除限售期解除限售条件成就的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027702",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "13089970035734",
+              "market_code": "0",
+              "short_name": "保龄宝",
+              "stock_code": "002286"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002008",
+              "column_name": "其他"
+            }
+          ],
+          "display_time": "2026-05-29 19:21:13:266",
+          "eiTime": "2026-05-29 19:22:12:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "保龄宝:实际控制人控制的企业自愿承诺不减持公司股份的公告",
+          "title_ch": "保龄宝:实际控制人控制的企业自愿承诺不减持公司股份的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027704",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "13089970035734",
+              "market_code": "0",
+              "short_name": "保龄宝",
+              "stock_code": "002286"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003001001003",
+              "column_name": "专项说明/独立意见"
+            },
+            {
+              "column_code": "001003002001",
+              "column_name": "保荐/核查意见"
+            }
+          ],
+          "display_time": "2026-05-29 19:21:13:238",
+          "eiTime": "2026-05-29 19:22:12:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "保龄宝:董事会薪酬与考核委员会关于2025年限制性股票激励计划首次授予限制性股票第一个解除限售期解除限售条件成就的核查意见",
+          "title_ch": "保龄宝:董事会薪酬与考核委员会关于2025年限制性股票激励计划首次授予限制性股票第一个解除限售期解除限售条件成就的核查意见",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027707",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "13089970035734",
+              "market_code": "0",
+              "short_name": "保龄宝",
+              "stock_code": "002286"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002005002",
+              "column_name": "高管人员任职变动"
+            }
+          ],
+          "display_time": "2026-05-29 19:21:13:225",
+          "eiTime": "2026-05-29 19:22:12:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "保龄宝:关于补选董事长及战略委员会主任委员的公告",
+          "title_ch": "保龄宝:关于补选董事长及战略委员会主任委员的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027709",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "13089970035734",
+              "market_code": "0",
+              "short_name": "保龄宝",
+              "stock_code": "002286"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003002002",
+              "column_name": "法律意见书"
+            }
+          ],
+          "display_time": "2026-05-29 19:21:13:219",
+          "eiTime": "2026-05-29 19:24:29:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "保龄宝:北京植德律师事务所关于保龄宝生物股份有限公司2025年限制性股票激励计划首次授予部分第一个解除限售期解除限售条件成就的法律意见书",
+          "title_ch": "保龄宝:北京植德律师事务所关于保龄宝生物股份有限公司2025年限制性股票激励计划首次授予部分第一个解除限售期解除限售条件成就的法律意见书",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027546",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "35314312400810",
+              "market_code": "0",
+              "short_name": "兰州银行",
+              "stock_code": "001227"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003002002",
+              "column_name": "法律意见书"
+            }
+          ],
+          "display_time": "2026-05-29 19:19:11:277",
+          "eiTime": "2026-05-29 19:19:36:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "兰州银行:北京大成律师事务所关于兰州银行股份有限公司2025年年度股东会之见证法律意见书",
+          "title_ch": "兰州银行:北京大成律师事务所关于兰州银行股份有限公司2025年年度股东会之见证法律意见书",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027542",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "35314312400810",
+              "market_code": "0",
+              "short_name": "兰州银行",
+              "stock_code": "001227"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002002001004",
+              "column_name": "分配方案决议公告"
+            },
+            {
+              "column_code": "001002003003",
+              "column_name": "股东大会决议公告"
+            }
+          ],
+          "display_time": "2026-05-29 19:19:11:260",
+          "eiTime": "2026-05-29 19:20:20:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "兰州银行:兰州银行股份有限公司2025年年度股东会决议公告",
+          "title_ch": "兰州银行:兰州银行股份有限公司2025年年度股东会决议公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027547",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "17715080433814",
+              "market_code": "0",
+              "short_name": "*ST数源",
+              "stock_code": "000909"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003002002",
+              "column_name": "法律意见书"
+            }
+          ],
+          "display_time": "2026-05-29 19:19:11:261",
+          "eiTime": "2026-05-29 19:20:20:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "*ST数源:浙江天册律师事务所关于数源科技股份有限公司2025年年度股东会的法律意见书",
+          "title_ch": "*ST数源:浙江天册律师事务所关于数源科技股份有限公司2025年年度股东会的法律意见书",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027548",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "15807349851706",
+              "market_code": "0",
+              "short_name": "科远智慧",
+              "stock_code": "002380"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002007004001",
+              "column_name": "高管人员持股变动"
+            },
+            {
+              "column_code": "001002007004003",
+              "column_name": "股东/实际控制人股份减持"
+            }
+          ],
+          "display_time": "2026-05-29 19:19:11:259",
+          "eiTime": "2026-05-29 19:20:20:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "科远智慧:关于公司董事、高级管理人员减持股份的预披露公告",
+          "title_ch": "科远智慧:关于公司董事、高级管理人员减持股份的预披露公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027553",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "17715080433814",
+              "market_code": "0",
+              "short_name": "*ST数源",
+              "stock_code": "000909"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002002001004",
+              "column_name": "分配方案决议公告"
+            },
+            {
+              "column_code": "001002003003",
+              "column_name": "股东大会决议公告"
+            }
+          ],
+          "display_time": "2026-05-29 19:19:11:169",
+          "eiTime": "2026-05-29 19:19:41:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "*ST数源:2025年年度股东会决议公告",
+          "title_ch": "*ST数源:2025年年度股东会决议公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027503",
+          "codes": [
+            {
+              "ann_type": "A,SHA",
+              "inner_code": "32255770396187",
+              "market_code": "1",
+              "short_name": "中科软",
+              "stock_code": "603927"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002002001005",
+              "column_name": "分配方案实施"
+            }
+          ],
+          "display_time": "2026-05-29 19:18:10:470",
+          "eiTime": "2026-05-29 19:19:12:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "31",
+          "title": "中科软:中科软2025年年度权益分派实施公告",
+          "title_ch": "中科软:中科软2025年年度权益分派实施公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027447",
+          "codes": [
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "12457417550266",
+              "market_code": "0",
+              "short_name": "精测电子",
+              "stock_code": "300567"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002006004",
+              "column_name": "重大合同"
+            }
+          ],
+          "display_time": "2026-05-29 19:17:16:296",
+          "eiTime": "2026-05-29 19:18:19:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "333",
+          "title": "精测电子:武汉精测电子集团股份有限公司关于签订日常经营性重大合同的公告",
+          "title_ch": "精测电子:武汉精测电子集团股份有限公司关于签订日常经营性重大合同的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027450",
+          "codes": [
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "12457417550266",
+              "market_code": "0",
+              "short_name": "精测电子",
+              "stock_code": "300567"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002006012001002",
+              "column_name": "增资扩股"
+            }
+          ],
+          "display_time": "2026-05-29 19:17:16:291",
+          "eiTime": "2026-05-29 19:17:39:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "333",
+          "title": "精测电子:武汉精测电子集团股份有限公司关于放弃参股公司增资优先认缴出资权的公告",
+          "title_ch": "精测电子:武汉精测电子集团股份有限公司关于放弃参股公司增资优先认缴出资权的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027448",
+          "codes": [
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "12457417550266",
+              "market_code": "0",
+              "short_name": "精测电子",
+              "stock_code": "300567"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002009",
+              "column_name": "董事会决议公告"
+            }
+          ],
+          "display_time": "2026-05-29 19:17:16:292",
+          "eiTime": "2026-05-29 19:18:19:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "333",
+          "title": "精测电子:武汉精测电子集团股份有限公司第五届董事会第十四次会议决议公告",
+          "title_ch": "精测电子:武汉精测电子集团股份有限公司第五届董事会第十四次会议决议公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027449",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "13170341553846",
+              "market_code": "0",
+              "short_name": "华英农业",
+              "stock_code": "002321"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002002005",
+              "column_name": "权益变动报告书"
+            },
+            {
+              "column_code": "001002006014",
+              "column_name": "诉讼仲裁"
+            },
+            {
+              "column_code": "001002007003004",
+              "column_name": "收购出售资产/股权"
+            }
+          ],
+          "display_time": "2026-05-29 19:17:16:240",
+          "eiTime": "2026-05-29 19:18:19:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "华英农业:关于持股5%以上股东部分股份司法拍卖过户完成暨权益变动触及1%整数倍的公告",
+          "title_ch": "华英农业:关于持股5%以上股东部分股份司法拍卖过户完成暨权益变动触及1%整数倍的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027362",
+          "codes": [
+            {
+              "ann_type": "KZZ,Bond",
+              "inner_code": "21710835733157",
+              "market_code": "1",
+              "short_name": "思瑞定转",
+              "stock_code": "118500"
+            },
+            {
+              "ann_type": "A,KCB,SHA",
+              "inner_code": "15857330149573",
+              "market_code": "1",
+              "short_name": "思瑞浦",
+              "stock_code": "688536"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002008",
+              "column_name": "其他"
+            },
+            {
+              "column_code": "003010001001",
+              "column_name": "转股价格调整和修正提示性公告"
+            }
+          ],
+          "display_time": "2026-05-29 19:16:04:250",
+          "eiTime": "2026-05-29 19:17:35:000",
+          "language": "0",
+          "listing_state": "9",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "313",
+          "title": "思瑞浦:关于实施2025年年度权益分派时“思瑞定转”停止转股和转股价格调整的提示性公告",
+          "title_ch": "思瑞浦:关于实施2025年年度权益分派时“思瑞定转”停止转股和转股价格调整的提示性公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027184",
+          "codes": [
+            {
+              "ann_type": "A,SHA",
+              "inner_code": "17616911651243",
+              "market_code": "1",
+              "short_name": "火炬电子",
+              "stock_code": "603678"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003002002",
+              "column_name": "法律意见书"
+            }
+          ],
+          "display_time": "2026-05-29 19:13:16:274",
+          "eiTime": "2026-05-29 19:16:24:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "31",
+          "title": "火炬电子:北京国枫律师事务所关于火炬电子差异化权益分派事项的法律意见书",
+          "title_ch": "火炬电子:北京国枫律师事务所关于火炬电子差异化权益分派事项的法律意见书",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027185",
+          "codes": [
+            {
+              "ann_type": "A,SHA",
+              "inner_code": "17616911651243",
+              "market_code": "1",
+              "short_name": "火炬电子",
+              "stock_code": "603678"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002002001005",
+              "column_name": "分配方案实施"
+            }
+          ],
+          "display_time": "2026-05-29 19:13:16:212",
+          "eiTime": "2026-05-29 19:14:15:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "31",
+          "title": "火炬电子:火炬电子2025年年度权益分派实施公告",
+          "title_ch": "火炬电子:火炬电子2025年年度权益分派实施公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027172",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "22900770035478",
+              "market_code": "0",
+              "short_name": "中国广核",
+              "stock_code": "003816"
+            },
+            {
+              "ann_type": "KZZ,Bond",
+              "inner_code": "19370864404106",
+              "market_code": "0",
+              "short_name": "广核转债",
+              "stock_code": "127110"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002007003005",
+              "column_name": "股权转让"
+            },
+            {
+              "column_code": "003011001",
+              "column_name": "债转股"
+            }
+          ],
+          "display_time": "2026-05-29 19:13:07:315",
+          "eiTime": "2026-05-29 19:14:11:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "中国广核:关于可转债转让及转股导致控股股东持股比例变动触及1%整数倍的公告docx",
+          "title_ch": "中国广核:关于可转债转让及转股导致控股股东持股比例变动触及1%整数倍的公告docx",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027176",
+          "codes": [
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "11590658984550",
+              "market_code": "0",
+              "short_name": "浩云科技",
+              "stock_code": "300448"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002003001002",
+              "column_name": "召开股东大会通知"
+            }
+          ],
+          "display_time": "2026-05-29 19:13:07:312",
+          "eiTime": "2026-05-29 19:13:35:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "333",
+          "title": "浩云科技:关于召开公司2026年第二次临时股东会的通知",
+          "title_ch": "浩云科技:关于召开公司2026年第二次临时股东会的通知",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027174",
+          "codes": [
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "11590658984550",
+              "market_code": "0",
+              "short_name": "浩云科技",
+              "stock_code": "300448"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002005002",
+              "column_name": "高管人员任职变动"
+            }
+          ],
+          "display_time": "2026-05-29 19:13:07:325",
+          "eiTime": "2026-05-29 19:14:11:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "333",
+          "title": "浩云科技:关于补选公司第六届董事会非独立董事、选举董事长及董事会专门委员会委员的公告",
+          "title_ch": "浩云科技:关于补选公司第六届董事会非独立董事、选举董事长及董事会专门委员会委员的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027173",
+          "codes": [
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "11590658984550",
+              "market_code": "0",
+              "short_name": "浩云科技",
+              "stock_code": "300448"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002005001008003",
+              "column_name": "法定代表人变更"
+            },
+            {
+              "column_code": "001002005002",
+              "column_name": "高管人员任职变动"
+            }
+          ],
+          "display_time": "2026-05-29 19:13:07:288",
+          "eiTime": "2026-05-29 19:14:11:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "333",
+          "title": "浩云科技:关于聘任总经理暨法定代表人变更的公告",
+          "title_ch": "浩云科技:关于聘任总经理暨法定代表人变更的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027175",
+          "codes": [
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "11590658984550",
+              "market_code": "0",
+              "short_name": "浩云科技",
+              "stock_code": "300448"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002005002",
+              "column_name": "高管人员任职变动"
+            },
+            {
+              "column_code": "001002009",
+              "column_name": "董事会决议公告"
+            }
+          ],
+          "display_time": "2026-05-29 19:13:07:295",
+          "eiTime": "2026-05-29 19:14:11:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "333",
+          "title": "浩云科技:第六届董事会第十次会议决议的公告",
+          "title_ch": "浩云科技:第六届董事会第十次会议决议的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027177",
+          "codes": [
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "11590658984550",
+              "market_code": "0",
+              "short_name": "浩云科技",
+              "stock_code": "300448"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002005002",
+              "column_name": "高管人员任职变动"
+            }
+          ],
+          "display_time": "2026-05-29 19:13:07:268",
+          "eiTime": "2026-05-29 19:14:11:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "333",
+          "title": "浩云科技:关于2026年公司补选非独立董事、新聘高级管理人员薪酬方案的公告",
+          "title_ch": "浩云科技:关于2026年公司补选非独立董事、新聘高级管理人员薪酬方案的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027036",
+          "codes": [
+            {
+              "ann_type": "A,SHA",
+              "inner_code": "19250860525867",
+              "market_code": "1",
+              "short_name": "波导股份",
+              "stock_code": "600130"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002005002",
+              "column_name": "高管人员任职变动"
+            }
+          ],
+          "display_time": "2026-05-29 19:11:29:249",
+          "eiTime": "2026-05-29 19:12:26:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "31",
+          "title": "波导股份:波导股份关于董事会完成换届选举及聘任高级管理人员、证券事务代表的公告",
+          "title_ch": "波导股份:波导股份关于董事会完成换届选举及聘任高级管理人员、证券事务代表的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027041",
+          "codes": [
+            {
+              "ann_type": "A,SHA",
+              "inner_code": "19250860525867",
+              "market_code": "1",
+              "short_name": "波导股份",
+              "stock_code": "600130"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002003003",
+              "column_name": "股东大会决议公告"
+            },
+            {
+              "column_code": "001002005002",
+              "column_name": "高管人员任职变动"
+            }
+          ],
+          "display_time": "2026-05-29 19:11:29:226",
+          "eiTime": "2026-05-29 19:11:46:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "31",
+          "title": "波导股份:波导股份2025年年度股东会决议公告",
+          "title_ch": "波导股份:波导股份2025年年度股东会决议公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027039",
+          "codes": [
+            {
+              "ann_type": "A,SHA",
+              "inner_code": "28603510122603",
+              "market_code": "1",
+              "short_name": "博瑞传播",
+              "stock_code": "600880"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002005004",
+              "column_name": "公司关联方基本资料变更"
+            }
+          ],
+          "display_time": "2026-05-29 19:11:29:218",
+          "eiTime": "2026-05-29 19:11:46:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "31",
+          "title": "博瑞传播:博瑞传播关于控股子公司定向减资的公告",
+          "title_ch": "博瑞传播:博瑞传播关于控股子公司定向减资的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027037",
+          "codes": [
+            {
+              "ann_type": "A,SHA",
+              "inner_code": "28603510122603",
+              "market_code": "1",
+              "short_name": "博瑞传播",
+              "stock_code": "600880"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002009",
+              "column_name": "董事会决议公告"
+            }
+          ],
+          "display_time": "2026-05-29 19:11:29:198",
+          "eiTime": "2026-05-29 19:12:26:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "31",
+          "title": "博瑞传播:博瑞传播十届董事会第五十八次会议决议公告",
+          "title_ch": "博瑞传播:博瑞传播十届董事会第五十八次会议决议公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027038",
+          "codes": [
+            {
+              "ann_type": "A,SHA",
+              "inner_code": "19250860525867",
+              "market_code": "1",
+              "short_name": "波导股份",
+              "stock_code": "600130"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002005002",
+              "column_name": "高管人员任职变动"
+            },
+            {
+              "column_code": "001002009",
+              "column_name": "董事会决议公告"
+            }
+          ],
+          "display_time": "2026-05-29 19:11:29:208",
+          "eiTime": "2026-05-29 19:12:26:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "31",
+          "title": "波导股份:波导股份第十届董事会第一次会议决议公告",
+          "title_ch": "波导股份:波导股份第十届董事会第一次会议决议公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027040",
+          "codes": [
+            {
+              "ann_type": "A,SHA",
+              "inner_code": "19250860525867",
+              "market_code": "1",
+              "short_name": "波导股份",
+              "stock_code": "600130"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003002002",
+              "column_name": "法律意见书"
+            }
+          ],
+          "display_time": "2026-05-29 19:11:29:190",
+          "eiTime": "2026-05-29 19:14:23:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "31",
+          "title": "波导股份:波导股份2025年年度股东会的法律意见书",
+          "title_ch": "波导股份:波导股份2025年年度股东会的法律意见书",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027032",
+          "codes": [
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "39484977559206",
+              "market_code": "0",
+              "short_name": "正海磁材",
+              "stock_code": "300224"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002005002",
+              "column_name": "高管人员任职变动"
+            },
+            {
+              "column_code": "001002009",
+              "column_name": "董事会决议公告"
+            }
+          ],
+          "display_time": "2026-05-29 19:11:11:233",
+          "eiTime": "2026-05-29 19:12:14:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "333",
+          "title": "正海磁材:六届董事会第十二次会议决议公告",
+          "title_ch": "正海磁材:六届董事会第十二次会议决议公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027023",
+          "codes": [
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "39484977559206",
+              "market_code": "0",
+              "short_name": "正海磁材",
+              "stock_code": "300224"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002005001008002",
+              "column_name": "审计机构变更"
+            }
+          ],
+          "display_time": "2026-05-29 19:11:11:223",
+          "eiTime": "2026-05-29 19:11:38:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "333",
+          "title": "正海磁材:关于续聘会计师事务所的公告",
+          "title_ch": "正海磁材:关于续聘会计师事务所的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027034",
+          "codes": [
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "39484977559206",
+              "market_code": "0",
+              "short_name": "正海磁材",
+              "stock_code": "300224"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002003001002",
+              "column_name": "召开股东大会通知"
+            }
+          ],
+          "display_time": "2026-05-29 19:11:11:235",
+          "eiTime": "2026-05-29 19:12:06:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "333",
+          "title": "正海磁材:关于召开2026年第二次临时股东会的通知",
+          "title_ch": "正海磁材:关于召开2026年第二次临时股东会的通知",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027031",
+          "codes": [
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "39484977559206",
+              "market_code": "0",
+              "short_name": "正海磁材",
+              "stock_code": "300224"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002005002",
+              "column_name": "高管人员任职变动"
+            }
+          ],
+          "display_time": "2026-05-29 19:11:11:235",
+          "eiTime": "2026-05-29 19:12:06:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "333",
+          "title": "正海磁材:关于变更董事、高级管理人员的公告",
+          "title_ch": "正海磁材:关于变更董事、高级管理人员的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027027",
+          "codes": [
+            {
+              "ann_type": "A,CYB",
+              "inner_code": "39484977559206",
+              "market_code": "0",
+              "short_name": "正海磁材",
+              "stock_code": "300224"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003001001003",
+              "column_name": "专项说明/独立意见"
+            }
+          ],
+          "display_time": "2026-05-29 19:11:11:210",
+          "eiTime": "2026-05-29 19:12:06:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "333",
+          "title": "正海磁材:六届董事会独立董事专门会议2026年第三次会议审查意见",
+          "title_ch": "正海磁材:六届董事会独立董事专门会议2026年第三次会议审查意见",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823027033",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "27085281546086",
+              "market_code": "0",
+              "short_name": "金螳螂",
+              "stock_code": "002081"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002002001005",
+              "column_name": "分配方案实施"
+            }
+          ],
+          "display_time": "2026-05-29 19:11:11:188",
+          "eiTime": "2026-05-29 19:12:06:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "金螳螂:2025年年度权益分派实施公告",
+          "title_ch": "金螳螂:2025年年度权益分派实施公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823026878",
+          "codes": [
+            {
+              "ann_type": "A,KCB,SHA",
+              "inner_code": "46533902933701",
+              "market_code": "1",
+              "short_name": "昊海生科",
+              "stock_code": "688366"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002003003",
+              "column_name": "股东大会决议公告"
+            },
+            {
+              "column_code": "001002005002",
+              "column_name": "高管人员任职变动"
+            }
+          ],
+          "display_time": "2026-05-29 19:09:11:183",
+          "eiTime": "2026-05-29 19:09:46:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "313",
+          "title": "昊海生科:上海昊海生物科技股份有限公司2025年年度股东会、2026年第一次A股类别股东会及2026年第一次H股类别股东会决议公告",
+          "title_ch": "昊海生科:上海昊海生物科技股份有限公司2025年年度股东会、2026年第一次A股类别股东会及2026年第一次H股类别股东会决议公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823026879",
+          "codes": [
+            {
+              "ann_type": "A,KCB,SHA",
+              "inner_code": "46533902933701",
+              "market_code": "1",
+              "short_name": "昊海生科",
+              "stock_code": "688366"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002007003008",
+              "column_name": "资产重组债权人会议"
+            }
+          ],
+          "display_time": "2026-05-29 19:09:11:177",
+          "eiTime": "2026-05-29 19:10:15:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "313",
+          "title": "昊海生科:上海昊海生物科技股份有限公司因H股股份回购需通知债权人公告",
+          "title_ch": "昊海生科:上海昊海生物科技股份有限公司因H股股份回购需通知债权人公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823026877",
+          "codes": [
+            {
+              "ann_type": "A,KCB,SHA",
+              "inner_code": "46533902933701",
+              "market_code": "1",
+              "short_name": "昊海生科",
+              "stock_code": "688366"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003002002",
+              "column_name": "法律意见书"
+            }
+          ],
+          "display_time": "2026-05-29 19:09:11:170",
+          "eiTime": "2026-05-29 19:10:15:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "313",
+          "title": "昊海生科:上海市锦天城律师事务所关于上海昊海生物科技股份有限公司2025年年度股东会、2026年第一次A股类别股东会及2026年第一次H股类别股东会的法律意见书",
+          "title_ch": "昊海生科:上海市锦天城律师事务所关于上海昊海生物科技股份有限公司2025年年度股东会、2026年第一次A股类别股东会及2026年第一次H股类别股东会的法律意见书",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823026880",
+          "codes": [
+            {
+              "ann_type": "A,KCB,SHA",
+              "inner_code": "46533902933701",
+              "market_code": "1",
+              "short_name": "昊海生科",
+              "stock_code": "688366"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002005001008003",
+              "column_name": "法定代表人变更"
+            },
+            {
+              "column_code": "001002005002",
+              "column_name": "高管人员任职变动"
+            }
+          ],
+          "display_time": "2026-05-29 19:09:11:143",
+          "eiTime": "2026-05-29 19:09:42:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "313",
+          "title": "昊海生科:上海昊海生物科技股份有限公司关于董事长兼核心技术人员离任暨选举董事长、变更法定代表人、增补专门委员会成员的公告",
+          "title_ch": "昊海生科:上海昊海生物科技股份有限公司关于董事长兼核心技术人员离任暨选举董事长、变更法定代表人、增补专门委员会成员的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823026876",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "49759331636746",
+              "market_code": "0",
+              "short_name": "赫美集团",
+              "stock_code": "002356"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002008",
+              "column_name": "其他"
+            }
+          ],
+          "display_time": "2026-05-29 19:09:09:284",
+          "eiTime": "2026-05-29 19:09:42:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "赫美集团:鹏飞聚能西王屯(孝义)新能源有限公司拟收购山西鹏飞集团有限公司部分固定资产及土地使用权项目资产评估报告",
+          "title_ch": "赫美集团:鹏飞聚能西王屯(孝义)新能源有限公司拟收购山西鹏飞集团有限公司部分固定资产及土地使用权项目资产评估报告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823026868",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "49759331636746",
+              "market_code": "0",
+              "short_name": "赫美集团",
+              "stock_code": "002356"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002007005",
+              "column_name": "关联交易"
+            }
+          ],
+          "display_time": "2026-05-29 19:09:09:283",
+          "eiTime": "2026-05-29 19:09:42:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "赫美集团:关于增加2026年度日常关联交易额度的公告",
+          "title_ch": "赫美集团:关于增加2026年度日常关联交易额度的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823026872",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "49759331636746",
+              "market_code": "0",
+              "short_name": "赫美集团",
+              "stock_code": "002356"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002007003004",
+              "column_name": "收购出售资产/股权"
+            },
+            {
+              "column_code": "001002007005",
+              "column_name": "关联交易"
+            }
+          ],
+          "display_time": "2026-05-29 19:09:09:271",
+          "eiTime": "2026-05-29 19:09:42:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "赫美集团:关于控股子公司购买资产暨关联交易的公告",
+          "title_ch": "赫美集团:关于控股子公司购买资产暨关联交易的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823026874",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "49759331636746",
+              "market_code": "0",
+              "short_name": "赫美集团",
+              "stock_code": "002356"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002003001002",
+              "column_name": "召开股东大会通知"
+            }
+          ],
+          "display_time": "2026-05-29 19:09:09:244",
+          "eiTime": "2026-05-29 19:09:42:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "赫美集团:关于召开2026年第二次临时股东会的通知",
+          "title_ch": "赫美集团:关于召开2026年第二次临时股东会的通知",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823026869",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "49759331636746",
+              "market_code": "0",
+              "short_name": "赫美集团",
+              "stock_code": "002356"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002005001001",
+              "column_name": "证券简称变更"
+            },
+            {
+              "column_code": "001002005001002",
+              "column_name": "公司名称变更"
+            },
+            {
+              "column_code": "001002005003",
+              "column_name": "公司章程修订"
+            }
+          ],
+          "display_time": "2026-05-29 19:09:09:239",
+          "eiTime": "2026-05-29 19:10:15:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "赫美集团:关于拟变更公司名称、证券简称暨修订公司章程的公告",
+          "title_ch": "赫美集团:关于拟变更公司名称、证券简称暨修订公司章程的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823026870",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "49759331636746",
+              "market_code": "0",
+              "short_name": "赫美集团",
+              "stock_code": "002356"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002005003",
+              "column_name": "公司章程修订"
+            }
+          ],
+          "display_time": "2026-05-29 19:09:09:214",
+          "eiTime": "2026-05-29 19:09:42:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "赫美集团:公司章程(2026年5月修订)",
+          "title_ch": "赫美集团:公司章程(2026年5月修订)",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823026871",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "49759331636746",
+              "market_code": "0",
+              "short_name": "赫美集团",
+              "stock_code": "002356"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002005003",
+              "column_name": "公司章程修订"
+            }
+          ],
+          "display_time": "2026-05-29 19:09:09:207",
+          "eiTime": "2026-05-29 19:10:15:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "赫美集团:《公司章程》修订对照表(2026年5月)",
+          "title_ch": "赫美集团:《公司章程》修订对照表(2026年5月)",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823026875",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "49759331636746",
+              "market_code": "0",
+              "short_name": "赫美集团",
+              "stock_code": "002356"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002009",
+              "column_name": "董事会决议公告"
+            }
+          ],
+          "display_time": "2026-05-29 19:09:09:176",
+          "eiTime": "2026-05-29 19:10:15:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "赫美集团:第七届董事会第二次独立董事专门会议决议",
+          "title_ch": "赫美集团:第七届董事会第二次独立董事专门会议决议",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823026770",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "11501728438902",
+              "market_code": "0",
+              "short_name": "海螺新材",
+              "stock_code": "000619"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002007003004",
+              "column_name": "收购出售资产/股权"
+            }
+          ],
+          "display_time": "2026-05-29 19:08:12:393",
+          "eiTime": "2026-05-29 19:09:22:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "海螺新材:关于全资子公司拟公开挂牌出售部分资产的公告",
+          "title_ch": "海螺新材:关于全资子公司拟公开挂牌出售部分资产的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823026767",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "44052442836154",
+              "market_code": "0",
+              "short_name": "美的集团",
+              "stock_code": "000333"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002005002",
+              "column_name": "高管人员任职变动"
+            }
+          ],
+          "display_time": "2026-05-29 19:08:12:357",
+          "eiTime": "2026-05-29 19:09:22:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "美的集团:关于公司高级管理人员离任的公告",
+          "title_ch": "美的集团:关于公司高级管理人员离任的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823026773",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "11501728438902",
+              "market_code": "0",
+              "short_name": "海螺新材",
+              "stock_code": "000619"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002009",
+              "column_name": "董事会决议公告"
+            }
+          ],
+          "display_time": "2026-05-29 19:08:12:288",
+          "eiTime": "2026-05-29 19:09:22:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "海螺新材:第十届董事会第二十九次会议决议公告",
+          "title_ch": "海螺新材:第十届董事会第二十九次会议决议公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823026735",
+          "codes": [
+            {
+              "ann_type": "A,SHA",
+              "inner_code": "16563769347861",
+              "market_code": "1",
+              "short_name": "华升股份",
+              "stock_code": "600156"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002007005",
+              "column_name": "关联交易"
+            }
+          ],
+          "display_time": "2026-05-29 19:07:49:199",
+          "eiTime": "2026-05-29 19:08:50:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "31",
+          "title": "华升股份:华升股份关于收到上海证券交易所恢复审核发行股份购买资产暨关联交易通知的公告",
+          "title_ch": "华升股份:华升股份关于收到上海证券交易所恢复审核发行股份购买资产暨关联交易通知的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823026734",
+          "codes": [
+            {
+              "ann_type": "A,KCB,SHA",
+              "inner_code": "39595837265285",
+              "market_code": "1",
+              "short_name": "中微公司",
+              "stock_code": "688012"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003002002",
+              "column_name": "法律意见书"
+            }
+          ],
+          "display_time": "2026-05-29 19:07:46:294",
+          "eiTime": "2026-05-29 19:08:11:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "313",
+          "title": "中微公司:上海市锦天城律师事务所关于中微半导体设备(上海)股份有限公司实施2025年年度权益分派后调整发行股份及支付现金购买资产并募集配套资金发行价格和发行数量之法律意见书",
+          "title_ch": "中微公司:上海市锦天城律师事务所关于中微半导体设备(上海)股份有限公司实施2025年年度权益分派后调整发行股份及支付现金购买资产并募集配套资金发行价格和发行数量之法律意见书",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823026730",
+          "codes": [
+            {
+              "ann_type": "A,KCB,SHA",
+              "inner_code": "39595837265285",
+              "market_code": "1",
+              "short_name": "中微公司",
+              "stock_code": "688012"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002001002007002",
+              "column_name": "其他增发事项公告"
+            },
+            {
+              "column_code": "001002007003004",
+              "column_name": "收购出售资产/股权"
+            }
+          ],
+          "display_time": "2026-05-29 19:07:46:309",
+          "eiTime": "2026-05-29 19:08:50:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "313",
+          "title": "中微公司:关于发行股份及支付现金购买资产并募集配套资金之标的资产过户完成的公告",
+          "title_ch": "中微公司:关于发行股份及支付现金购买资产并募集配套资金之标的资产过户完成的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823026732",
+          "codes": [
+            {
+              "ann_type": "A,KCB,SHA",
+              "inner_code": "39595837265285",
+              "market_code": "1",
+              "short_name": "中微公司",
+              "stock_code": "688012"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003001001003",
+              "column_name": "专项说明/独立意见"
+            },
+            {
+              "column_code": "001003002001",
+              "column_name": "保荐/核查意见"
+            }
+          ],
+          "display_time": "2026-05-29 19:07:46:284",
+          "eiTime": "2026-05-29 19:08:11:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "313",
+          "title": "中微公司:中信证券股份有限公司关于中微半导体设备(上海)股份有限公司发行股份及支付现金购买资产并募集配套资金之募集配套资金之标的资产过户情况之独立财务顾问核查意见",
+          "title_ch": "中微公司:中信证券股份有限公司关于中微半导体设备(上海)股份有限公司发行股份及支付现金购买资产并募集配套资金之募集配套资金之标的资产过户情况之独立财务顾问核查意见",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823026731",
+          "codes": [
+            {
+              "ann_type": "A,KCB,SHA",
+              "inner_code": "39595837265285",
+              "market_code": "1",
+              "short_name": "中微公司",
+              "stock_code": "688012"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003002002",
+              "column_name": "法律意见书"
+            }
+          ],
+          "display_time": "2026-05-29 19:07:46:292",
+          "eiTime": "2026-05-29 19:08:50:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "313",
+          "title": "中微公司:上海市锦天城律师事务所关于中微半导体设备(上海)股份有限公司发行股份及支付现金购买资产并募集配套资金标的资产过户情况之法律意见书",
+          "title_ch": "中微公司:上海市锦天城律师事务所关于中微半导体设备(上海)股份有限公司发行股份及支付现金购买资产并募集配套资金标的资产过户情况之法律意见书",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823026733",
+          "codes": [
+            {
+              "ann_type": "A,KCB,SHA",
+              "inner_code": "39595837265285",
+              "market_code": "1",
+              "short_name": "中微公司",
+              "stock_code": "688012"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002001002001002",
+              "column_name": "增发方案修订"
+            }
+          ],
+          "display_time": "2026-05-29 19:07:46:254",
+          "eiTime": "2026-05-29 19:08:50:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "313",
+          "title": "中微公司:关于实施2025年年度权益分派后调整发行股份及支付现金购买资产的股份发行价格和发行数量的公告",
+          "title_ch": "中微公司:关于实施2025年年度权益分派后调整发行股份及支付现金购买资产的股份发行价格和发行数量的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823026714",
+          "codes": [
+            {
+              "ann_type": "A,ZXB,SZA",
+              "inner_code": "30769162033974",
+              "market_code": "0",
+              "short_name": "ST兴化",
+              "stock_code": "002109"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002003003",
+              "column_name": "股东大会决议公告"
+            }
+          ],
+          "display_time": "2026-05-29 19:07:12:338",
+          "eiTime": "2026-05-29 19:08:27:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "ST兴化:2025年年度股东会决议公告",
+          "title_ch": "ST兴化:2025年年度股东会决议公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823026717",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "13584545219014",
+              "market_code": "0",
+              "short_name": "广宇集团",
+              "stock_code": "002133"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002007003009005",
+              "column_name": "回购实施公告"
+            }
+          ],
+          "display_time": "2026-05-29 19:07:12:323",
+          "eiTime": "2026-05-29 19:08:27:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "广宇集团:广宇集团股份有限公司关于首次回购公司股份的公告",
+          "title_ch": "广宇集团:广宇集团股份有限公司关于首次回购公司股份的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823026705",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "30737554983578",
+              "market_code": "0",
+              "short_name": "上峰水泥",
+              "stock_code": "000672"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002007004003",
+              "column_name": "股东/实际控制人股份减持"
+            }
+          ],
+          "display_time": "2026-05-29 19:07:12:311",
+          "eiTime": "2026-05-29 19:08:27:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "上峰水泥:关于公司控股股东的一致行动人减持股份的预披露公告",
+          "title_ch": "上峰水泥:关于公司控股股东的一致行动人减持股份的预披露公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823026707",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "19060740111434",
+              "market_code": "0",
+              "short_name": "南极电商",
+              "stock_code": "002127"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002002001005",
+              "column_name": "分配方案实施"
+            }
+          ],
+          "display_time": "2026-05-29 19:07:12:299",
+          "eiTime": "2026-05-29 19:08:27:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "南极电商:2025年年度权益分派实施公告",
+          "title_ch": "南极电商:2025年年度权益分派实施公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823026718",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "13584545219014",
+              "market_code": "0",
+              "short_name": "广宇集团",
+              "stock_code": "002133"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002007003009002001",
+              "column_name": "回购报告书"
+            }
+          ],
+          "display_time": "2026-05-29 19:07:12:297",
+          "eiTime": "2026-05-29 19:07:42:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "广宇集团:广宇集团股份有限公司回购报告书",
+          "title_ch": "广宇集团:广宇集团股份有限公司回购报告书",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823026713",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "47805959941210",
+              "market_code": "0",
+              "short_name": "楚江新材",
+              "stock_code": "002171"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002002001005",
+              "column_name": "分配方案实施"
+            }
+          ],
+          "display_time": "2026-05-29 19:07:12:289",
+          "eiTime": "2026-05-29 19:08:27:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "楚江新材:2025年度分红派息实施公告",
+          "title_ch": "楚江新材:2025年度分红派息实施公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823026709",
+          "codes": [
+            {
+              "ann_type": "A,ZXB,SZA",
+              "inner_code": "30769162033974",
+              "market_code": "0",
+              "short_name": "ST兴化",
+              "stock_code": "002109"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002004012",
+              "column_name": "其它风险提示公告"
+            }
+          ],
+          "display_time": "2026-05-29 19:07:12:283",
+          "eiTime": "2026-05-29 19:08:27:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "ST兴化:关于公司股票交易被实施其他风险警示暨可能被实施退市风险警示相关事项的进展公告",
+          "title_ch": "ST兴化:关于公司股票交易被实施其他风险警示暨可能被实施退市风险警示相关事项的进展公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823026716",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "13584545219014",
+              "market_code": "0",
+              "short_name": "广宇集团",
+              "stock_code": "002133"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002007003009004",
+              "column_name": "回购进展情况"
+            }
+          ],
+          "display_time": "2026-05-29 19:07:12:284",
+          "eiTime": "2026-05-29 19:08:27:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "广宇集团:广宇集团股份有限公司关于回购股份事项的前十名股东及前十名无限售条件股东的持股信息公告",
+          "title_ch": "广宇集团:广宇集团股份有限公司关于回购股份事项的前十名股东及前十名无限售条件股东的持股信息公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823026715",
+          "codes": [
+            {
+              "ann_type": "A,ZXB,SZA",
+              "inner_code": "39858666676890",
+              "market_code": "0",
+              "short_name": "ST同德",
+              "stock_code": "002360"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002006013001",
+              "column_name": "整改报告"
+            }
+          ],
+          "display_time": "2026-05-29 19:07:12:272",
+          "eiTime": "2026-05-29 19:07:42:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "ST同德:关于行政监管措施决定书的整改报告",
+          "title_ch": "ST同德:关于行政监管措施决定书的整改报告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823026712",
+          "codes": [
+            {
+              "ann_type": "A,ZXB,SZA",
+              "inner_code": "30769162033974",
+              "market_code": "0",
+              "short_name": "ST兴化",
+              "stock_code": "002109"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003002002",
+              "column_name": "法律意见书"
+            }
+          ],
+          "display_time": "2026-05-29 19:07:12:267",
+          "eiTime": "2026-05-29 19:08:27:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "ST兴化:上海市锦天城(西安)律师事务所关于陕西兴化化学股份有限公司2025年年度股东会的法律意见书",
+          "title_ch": "ST兴化:上海市锦天城(西安)律师事务所关于陕西兴化化学股份有限公司2025年年度股东会的法律意见书",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823026641",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "12221280573910",
+              "market_code": "0",
+              "short_name": "诺普信",
+              "stock_code": "002215"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002007001006",
+              "column_name": "股权激励行权价（数量）调整"
+            },
+            {
+              "column_code": "001002007001007001",
+              "column_name": "股权激励进展公告"
+            },
+            {
+              "column_code": "001002007003009001002",
+              "column_name": "回购方案修订"
+            }
+          ],
+          "display_time": "2026-05-29 19:06:21:387",
+          "eiTime": "2026-05-29 19:06:45:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "诺普信:关于调整2022年限制性股票激励计划授予股份回购价格的公告",
+          "title_ch": "诺普信:关于调整2022年限制性股票激励计划授予股份回购价格的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823026642",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "12221280573910",
+              "market_code": "0",
+              "short_name": "诺普信",
+              "stock_code": "002215"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002009",
+              "column_name": "董事会决议公告"
+            }
+          ],
+          "display_time": "2026-05-29 19:06:21:367",
+          "eiTime": "2026-05-29 19:07:34:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "诺普信:第七届董事会第十三次会议(临时)决议公告",
+          "title_ch": "诺普信:第七届董事会第十三次会议(临时)决议公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823026643",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "12221280573910",
+              "market_code": "0",
+              "short_name": "诺普信",
+              "stock_code": "002215"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003002002",
+              "column_name": "法律意见书"
+            }
+          ],
+          "display_time": "2026-05-29 19:06:21:359",
+          "eiTime": "2026-05-29 19:06:45:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "诺普信:国浩律师(深圳)事务所关于深圳诺普信作物科学股份有限公司2022年第一期、第二期限制性股票激励计划第三个解锁期解锁条件成就、回购价格调整及2023年限制性股票激励计划第二个解锁期解锁条件成就、回购价格调整相关事项的法律意见书",
+          "title_ch": "诺普信:国浩律师(深圳)事务所关于深圳诺普信作物科学股份有限公司2022年第一期、第二期限制性股票激励计划第三个解锁期解锁条件成就、回购价格调整及2023年限制性股票激励计划第二个解锁期解锁条件成就、回购价格调整相关事项的法律意见书",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823026638",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "12221280573910",
+              "market_code": "0",
+              "short_name": "诺普信",
+              "stock_code": "002215"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002007001006",
+              "column_name": "股权激励行权价（数量）调整"
+            },
+            {
+              "column_code": "001002007001007001",
+              "column_name": "股权激励进展公告"
+            },
+            {
+              "column_code": "001002007003009001002",
+              "column_name": "回购方案修订"
+            }
+          ],
+          "display_time": "2026-05-29 19:06:21:342",
+          "eiTime": "2026-05-29 19:06:45:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "诺普信:关于调整2023年限制性股票激励计划授予股份回购价格的公告",
+          "title_ch": "诺普信:关于调整2023年限制性股票激励计划授予股份回购价格的公告",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823026640",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "12221280573910",
+              "market_code": "0",
+              "short_name": "诺普信",
+              "stock_code": "002215"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001003001001003",
+              "column_name": "专项说明/独立意见"
+            },
+            {
+              "column_code": "001003002001",
+              "column_name": "保荐/核查意见"
+            }
+          ],
+          "display_time": "2026-05-29 19:06:21:348",
+          "eiTime": "2026-05-29 19:07:34:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "诺普信:董事会薪酬与考核委员会关于股权激励获得股份解除限售与调整回购价格的核查意见",
+          "title_ch": "诺普信:董事会薪酬与考核委员会关于股权激励获得股份解除限售与调整回购价格的核查意见",
+          "title_en": ""
+        },
+        {
+          "art_code": "AN202605291823026639",
+          "codes": [
+            {
+              "ann_type": "A,SZA",
+              "inner_code": "12221280573910",
+              "market_code": "0",
+              "short_name": "诺普信",
+              "stock_code": "002215"
+            }
+          ],
+          "columns": [
+            {
+              "column_code": "001002007001007001",
+              "column_name": "股权激励进展公告"
+            }
+          ],
+          "display_time": "2026-05-29 19:06:21:325",
+          "eiTime": "2026-05-29 19:06:45:000",
+          "language": "0",
+          "listing_state": "0",
+          "notice_date": "2026-05-30 00:00:00",
+          "product_code": "",
+          "sort_date": "2026-05-30 12:00:00",
+          "source_type": "331",
+          "title": "诺普信:关于公司2022年第一期、第二期限制性股票激励计划第三个解锁期解锁条件成就的公告",
+          "title_ch": "诺普信:关于公司2022年第一期、第二期限制性股票激励计划第三个解锁期解锁条件成就的公告",
+          "title_en": ""
+        }
+      ]
+    }
+  ],
+  "related": []
+}

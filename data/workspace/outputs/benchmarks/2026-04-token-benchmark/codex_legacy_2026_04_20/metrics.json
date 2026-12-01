@@ -1,0 +1,57 @@
+{
+  "label": "codex_legacy_2026_04_20",
+  "style": "codex",
+  "date": "2026-04-20",
+  "started_at": "2026-05-28T19:05:59.822429+08:00",
+  "wall_seconds": 1.065,
+  "context_files": [
+    ".codex\\README.md",
+    ".codex\\memory\\stock_review_profile.md",
+    ".codex\\memory\\command_registry.md",
+    ".codex\\memory\\report_template.md",
+    ".codex\\memory\\stock_pool_rules.md",
+    ".codex\\memory\\api_sources.md",
+    ".codex\\memory\\fast_review_playbook.md",
+    ".codex\\memory\\data_cache_workflow.md",
+    ".codex\\memory\\known_stock_codes.md",
+    ".codex\\memory\\technical_indicators.md",
+    ".codex\\memory\\individual_stock_strategy.md",
+    ".codex\\memory\\intraday_annotation_chart_blueprint.md",
+    ".codex\\memory\\limit_up_review.md",
+    ".codex\\memory\\daily_input_workflow.md",
+    ".codex\\memory\\excel_operations.md",
+    ".codex\\memory\\website_style_memory.md",
+    ".codex\\memory\\poster_character_memory.md"
+  ],
+  "context_chars": 74273,
+  "estimated_context_tokens": 49516,
+  "output_chars": 3004,
+  "estimated_output_tokens": 2003,
+  "estimated_total_tokens": 51519,
+  "request_stats": {
+    "total_requests": 14,
+    "successful_requests": 13,
+    "failed_requests": 0,
+    "sources": {
+      "zhituapi": 14
+    },
+    "errors": []
+  },
+  "data_completeness": {
+    "indexes": 3,
+    "stocks": 6,
+    "pools": {
+      "ztgc": 75,
+      "dtgc": 6,
+      "qsgc": 287,
+      "ztgc_prev": 71
+    },
+    "zhongchao_available": "2026-04-20"
+  },
+  "artifacts": {
+    "daily_review": "outputs\\benchmarks\\2026-04-token-benchmark\\codex_legacy_2026_04_20\\2026-04-20_daily_review.md",
+    "stock_analysis": "outputs\\benchmarks\\2026-04-token-benchmark\\codex_legacy_2026_04_20\\2026-04-20_zhongchao_analysis.md",
+    "intraday_chart": "outputs\\benchmarks\\2026-04-token-benchmark\\codex_legacy_2026_04_20\\2026-04-20_zhongchao_intraday.svg",
+    "robot_selection": "outputs\\benchmarks\\2026-04-token-benchmark\\codex_legacy_2026_04_20\\2026-04-20_robot_selection.md"
+  }
+}

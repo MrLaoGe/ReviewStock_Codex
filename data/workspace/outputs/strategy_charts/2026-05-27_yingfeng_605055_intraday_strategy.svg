@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <rect width="100%" height="100%" fill="#fffaf0"/>
+  <text x="80" y="45" font-size="30" font-weight="700" fill="#111">迎丰股份 605055 日内策略图（B/S区域示意）</text>
+  <text x="80" y="72" font-size="16" fill="#666">日期 2026-05-27｜收盘参考 14.82｜均价 14.50｜日线 MA5 13.73 / MA7 13.45 / MA21 12.67</text>
+
+  <rect x="80" y="80" width="840" height="420" fill="white" stroke="#222" stroke-width="1.5"/>
+
+  <line x1="80" y1="80" x2="80" y2="500" stroke="#ddd"/><text x="62" y="528" font-size="14" fill="#555">09:30</text>
+  <line x1="185" y1="80" x2="185" y2="500" stroke="#ddd"/><text x="167" y="528" font-size="14" fill="#555">10:00</text>
+  <line x1="290" y1="80" x2="290" y2="500" stroke="#ddd"/><text x="272" y="528" font-size="14" fill="#555">10:30</text>
+  <line x1="395" y1="80" x2="395" y2="500" stroke="#ddd"/><text x="377" y="528" font-size="14" fill="#555">11:00</text>
+  <line x1="500" y1="80" x2="500" y2="500" stroke="#ddd"/><text x="482" y="528" font-size="14" fill="#555">11:30</text>
+  <line x1="605" y1="80" x2="605" y2="500" stroke="#ddd"/><text x="587" y="528" font-size="14" fill="#555">13:30</text>
+  <line x1="710" y1="80" x2="710" y2="500" stroke="#ddd"/><text x="692" y="528" font-size="14" fill="#555">14:00</text>
+  <line x1="815" y1="80" x2="815" y2="500" stroke="#ddd"/><text x="797" y="528" font-size="14" fill="#555">14:30</text>
+  <line x1="920" y1="80" x2="920" y2="500" stroke="#ddd"/><text x="902" y="528" font-size="14" fill="#555">15:00</text>
+
+  <line x1="80" y1="420.3" x2="920" y2="420.3" stroke="#eee"/><text x="32" y="425.3" font-size="14" fill="#555">13.00</text>
+  <line x1="80" y1="344.7" x2="920" y2="344.7" stroke="#eee"/><text x="32" y="349.7" font-size="14" fill="#555">13.50</text>
+  <line x1="80" y1="269.0" x2="920" y2="269.0" stroke="#eee"/><text x="32" y="274.0" font-size="14" fill="#555">14.00</text>
+  <line x1="80" y1="193.4" x2="920" y2="193.4" stroke="#eee"/><text x="32" y="198.4" font-size="14" fill="#555">14.50</text>
+  <line x1="80" y1="117.8" x2="920" y2="117.8" stroke="#eee"/><text x="32" y="122.8" font-size="14" fill="#555">15.00</text>
+
+  <rect x="80" y="188.9" width="840" height="9.1" fill="#2ca02c" opacity="0.10"/>
+  <rect x="80" y="140.5" width="840" height="9.1" fill="#ff7f0e" opacity="0.10"/>
+
+  <line x1="80" y1="145.0" x2="920" y2="145.0" stroke="#ff7f0e" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="930" y="149.0" font-size="17" fill="#ff7f0e">P1 收盘压力/封单确认 14.82</text>
+  <line x1="80" y1="114.8" x2="920" y2="114.8" stroke="#8c564b" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="930" y="118.8" font-size="17" fill="#8c564b">P2 冲高S观察 15.02</text>
+  <line x1="80" y1="193.1" x2="920" y2="193.1" stroke="#2ca02c" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="930" y="197.1" font-size="17" fill="#2ca02c">S1 均价线B区 14.50</text>
+  <line x1="80" y1="310.2" x2="920" y2="310.2" stroke="#17becf" stroke-width="2" stroke-dasharray="3 4"/>
+  <text x="930" y="314.2" font-size="17" fill="#17becf">S2 MA5强支撑 13.73</text>
+  <line x1="80" y1="352.7" x2="920" y2="352.7" stroke="#9467bd" stroke-width="2" stroke-dasharray="3 4"/>
+  <text x="930" y="356.7" font-size="17" fill="#9467bd">风险线 MA7 13.45</text>
+  <line x1="80" y1="469.8" x2="920" y2="469.8" stroke="#666" stroke-width="2" stroke-dasharray="3 4"/>
+  <text x="930" y="473.8" font-size="17" fill="#666">中线防守 MA21 12.67</text>
+
+  <polyline points="80.0,373.4 150.0,325.0 237.5,261.5 342.5,226.7 465.0,190.4 587.5,211.6 710.0,176.8 832.5,154.1 920.0,145.0" fill="none" stroke="#d62728" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="920" cy="145" r="6" fill="#d62728"/>
+  <text x="835" y="133" font-size="16" fill="#d62728">收盘高位 14.82</text>
+
+  <rect x="70" y="550" width="1060" height="165" rx="18" fill="#fff3d0" stroke="#d8aa42" stroke-width="2"/>
+  <text x="90" y="590" font-size="20" fill="#222">核心：收在高位 14.82，均价约 14.50，日内偏强；越靠近 14.79-14.85 越不适合追。</text>
+  <text x="90" y="624" font-size="20" fill="#222">S点：快速上冲 14.79-14.85 后封不住/量能推不动，可做高抛；14.95-15.10 更偏兑现区。</text>
+  <text x="90" y="658" font-size="20" fill="#222">B点：回踩均价 14.47-14.53 不破并上拐，是第一B点；跌破后看 MA5 13.73 附近承接。</text>
+  <text x="90" y="692" font-size="20" fill="#222">失效：跌破 MA7 13.45 且收不回，日内强势策略降级；跌破 MA21 12.67 才是波段明显转弱。</text>
+  <text x="80" y="735" font-size="14" fill="#777">说明：分时接口短时断连，本图按已取得关键分时价位与日线均线绘制策略示意；用于盯盘纪律，不构成投资建议。</text>
+</svg>

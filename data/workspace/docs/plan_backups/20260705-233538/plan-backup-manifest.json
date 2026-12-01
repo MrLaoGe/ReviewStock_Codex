@@ -1,0 +1,49 @@
+{
+  "generated_at": "2026-07-05T23:35:38.008271",
+  "backup_root": "data/workspace/docs/plan_backups",
+  "snapshot": "20260705-233538",
+  "items": [
+    {
+      "source": "data/workspace/docs/data-source-adapter-layer-plan.md",
+      "backup": "data/workspace/docs/plan_backups/20260705-233538/data/workspace/docs/data-source-adapter-layer-plan.md",
+      "size": 5417,
+      "modified_at": "2026-07-05T23:26:20.461636"
+    },
+    {
+      "source": "data/workspace/docs/information-dashboard-product-plan.md",
+      "backup": "data/workspace/docs/plan_backups/20260705-233538/data/workspace/docs/information-dashboard-product-plan.md",
+      "size": 3525,
+      "modified_at": "2026-07-05T23:24:37.320367"
+    },
+    {
+      "source": "data/workspace/docs/xiaoxie-upgrade-development-flow.md",
+      "backup": "data/workspace/docs/plan_backups/20260705-233538/data/workspace/docs/xiaoxie-upgrade-development-flow.md",
+      "size": 19567,
+      "modified_at": "2026-07-04T14:41:11.071118"
+    },
+    {
+      "source": "docs/data-availability-audit-plan.md",
+      "backup": "data/workspace/docs/plan_backups/20260705-233538/docs/data-availability-audit-plan.md",
+      "size": 4355,
+      "modified_at": "2026-07-05T23:28:15.067433"
+    },
+    {
+      "source": "docs/market-heatmap-plan.md",
+      "backup": "data/workspace/docs/plan_backups/20260705-233538/docs/market-heatmap-plan.md",
+      "size": 3428,
+      "modified_at": "2026-07-04T14:41:11.073404"
+    },
+    {
+      "source": "docs/status-and-debug.md",
+      "backup": "data/workspace/docs/plan_backups/20260705-233538/docs/status-and-debug.md",
+      "size": 4009,
+      "modified_at": "2026-07-05T23:26:37.663269"
+    },
+    {
+      "source": "docs/xiaoxie-3-upgrade-plan.md",
+      "backup": "data/workspace/docs/plan_backups/20260705-233538/docs/xiaoxie-3-upgrade-plan.md",
+      "size": 12436,
+      "modified_at": "2026-07-05T23:26:01.520056"
+    }
+  ]
+}

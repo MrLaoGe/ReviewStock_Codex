@@ -1,0 +1,332 @@
+{
+  "code": "600160",
+  "name": "????",
+  "dates": [
+    "2026-06-16",
+    "2026-06-17",
+    "2026-06-18",
+    "2026-06-22",
+    "2026-06-23",
+    "2026-06-24",
+    "2026-06-25",
+    "2026-06-26",
+    "2026-06-29",
+    "2026-06-30"
+  ],
+  "source": "sina CN_MarketDataService 5m",
+  "strategy_version": "trend_support_indicator_v1",
+  "initial_cash": 1000000.0,
+  "base_allocation": 500000.0,
+  "constraints": [
+    "?? > ??/?? > ??",
+    "??T??????20%-40%",
+    "T+1????",
+    "??????1????T",
+    "?T????DOWN_CONTINUE",
+    "?T????UP_CONTINUE",
+    "????0.6%??",
+    "????????T"
+  ],
+  "trades": [
+    {
+      "datetime": "2026-06-16 09:35",
+      "side": "B",
+      "qty": 10900,
+      "price": 45.81,
+      "amount": 499329.0,
+      "fee": 129.82554,
+      "kind": "base_build",
+      "reason": "?????50w",
+      "cash_after": 500541.17446,
+      "shares_after": 10900,
+      "sellable_after": 0,
+      "pending_after": 10900,
+      "pair_id": "BASE",
+      "trend_state": "RANGE",
+      "support_valid": false,
+      "resistance_valid": false,
+      "vwap": 46.19561324492027,
+      "slope6": 0.0,
+      "slope12": 0.0,
+      "rsi6": null,
+      "j9": null
+    },
+    {
+      "datetime": "2026-06-18 13:05",
+      "side": "B",
+      "qty": 2100,
+      "price": 44.46,
+      "amount": 93366.0,
+      "fee": 24.27516,
+      "kind": "positive_t_buy",
+      "reason": "??=DOWN_EXHAUST???????????gap=-1.34%",
+      "cash_after": 407150.8993,
+      "shares_after": 13000,
+      "sellable_after": 10900,
+      "pending_after": 2100,
+      "pair_id": "TND01",
+      "trend_state": "DOWN_EXHAUST",
+      "support_valid": false,
+      "resistance_valid": false,
+      "vwap": 45.06231324882221,
+      "slope6": 0.20435704646231054,
+      "slope12": -0.13424497230165264,
+      "rsi6": 58.86524822695038,
+      "j9": 68.49593495934958
+    },
+    {
+      "datetime": "2026-06-22 10:30",
+      "side": "S",
+      "qty": 2100,
+      "price": 45.8,
+      "amount": 96180.0,
+      "fee": 73.0968,
+      "kind": "positive_t_sell_old",
+      "reason": "????????????/????????",
+      "cash_after": 503257.8025,
+      "shares_after": 10900,
+      "sellable_after": 10900,
+      "pending_after": 0,
+      "pair_id": "TND01",
+      "trend_state": "UP_EXHAUST",
+      "support_valid": false,
+      "resistance_valid": false,
+      "vwap": 45.081420863796176,
+      "slope6": 0.08858390517779041,
+      "slope12": 0.34781812074388496,
+      "rsi6": 65.040650406504,
+      "j9": 66.32739609838836
+    },
+    {
+      "datetime": "2026-06-29 11:00",
+      "side": "B",
+      "qty": 4100,
+      "price": 49.02,
+      "amount": 200982.0,
+      "fee": 52.25532,
+      "kind": "positive_t_buy",
+      "reason": "??=DOWN_EXHAUST???????????gap=-4.65%",
+      "cash_after": 302223.54718,
+      "shares_after": 15000,
+      "sellable_after": 10900,
+      "pending_after": 4100,
+      "pair_id": "TND02",
+      "trend_state": "DOWN_EXHAUST",
+      "support_valid": false,
+      "resistance_valid": false,
+      "vwap": 51.40880954624315,
+      "slope6": 0.2716092556973844,
+      "slope12": -0.194440402518737,
+      "rsi6": 41.50943396226418,
+      "j9": 45.679012345679126
+    },
+    {
+      "datetime": "2026-06-29 13:10",
+      "side": "S",
+      "qty": 4100,
+      "price": 50.03,
+      "amount": 205123.0,
+      "fee": 155.89348,
+      "kind": "positive_t_sell_old",
+      "reason": "????????????/????????",
+      "cash_after": 507190.6537,
+      "shares_after": 10900,
+      "sellable_after": 6800,
+      "pending_after": 4100,
+      "pair_id": "TND02",
+      "trend_state": "UP_EXHAUST",
+      "support_valid": false,
+      "resistance_valid": false,
+      "vwap": 51.279183828658354,
+      "slope6": -0.1724679478027463,
+      "slope12": 0.2995405553870471,
+      "rsi6": 59.21985815602842,
+      "j9": 45.736434108527135
+    }
+  ],
+  "pairs": [
+    {
+      "id": "TND01",
+      "buy_dt": "2026-06-18 13:05",
+      "qty": 2100,
+      "buy_price": 44.46,
+      "buy_fee": 24.27516,
+      "sell_dt": "2026-06-22 10:30",
+      "sell_price": 45.8,
+      "sell_fee": 73.0968,
+      "gross": 2813.9999999999923
+    },
+    {
+      "id": "TND02",
+      "buy_dt": "2026-06-29 11:00",
+      "qty": 4100,
+      "buy_price": 49.02,
+      "buy_fee": 52.25532,
+      "sell_dt": "2026-06-29 13:10",
+      "sell_price": 50.03,
+      "sell_fee": 155.89348,
+      "gross": 4140.999999999992
+    }
+  ],
+  "open_positive_t": [],
+  "blocked": [
+    {
+      "datetime": "2026-06-18 11:25",
+      "side": "B",
+      "price": 44.15,
+      "reason": "???????????????????",
+      "trend_state": "DOWN_CONTINUE"
+    },
+    {
+      "datetime": "2026-06-18 11:30",
+      "side": "B",
+      "price": 43.83,
+      "reason": "???????????????????",
+      "trend_state": "DOWN_CONTINUE"
+    },
+    {
+      "datetime": "2026-06-22 09:45",
+      "side": "S",
+      "price": 44.9,
+      "pair_id": "TND01",
+      "reason": "?????????????????",
+      "trend_state": "UP_CONTINUE"
+    },
+    {
+      "datetime": "2026-06-22 09:50",
+      "side": "S",
+      "price": 45.1,
+      "pair_id": "TND01",
+      "reason": "?????????????????",
+      "trend_state": "UP_CONTINUE"
+    },
+    {
+      "datetime": "2026-06-22 09:55",
+      "side": "S",
+      "price": 45.19,
+      "pair_id": "TND01",
+      "reason": "?????????????????",
+      "trend_state": "UP_CONTINUE"
+    },
+    {
+      "datetime": "2026-06-22 10:00",
+      "side": "S",
+      "price": 45.43,
+      "pair_id": "TND01",
+      "reason": "?????????????????",
+      "trend_state": "UP_CONTINUE"
+    },
+    {
+      "datetime": "2026-06-22 10:05",
+      "side": "S",
+      "price": 45.7,
+      "pair_id": "TND01",
+      "reason": "?????????????????",
+      "trend_state": "UP_CONTINUE"
+    },
+    {
+      "datetime": "2026-06-22 10:10",
+      "side": "S",
+      "price": 45.8,
+      "pair_id": "TND01",
+      "reason": "?????????????????",
+      "trend_state": "UP_CONTINUE"
+    },
+    {
+      "datetime": "2026-06-22 10:15",
+      "side": "S",
+      "price": 45.57,
+      "pair_id": "TND01",
+      "reason": "?????????????????",
+      "trend_state": "UP_CONTINUE"
+    },
+    {
+      "datetime": "2026-06-22 10:20",
+      "side": "S",
+      "price": 45.89,
+      "pair_id": "TND01",
+      "reason": "?????????????????",
+      "trend_state": "UP_CONTINUE"
+    },
+    {
+      "datetime": "2026-06-22 10:25",
+      "side": "S",
+      "price": 46.0,
+      "pair_id": "TND01",
+      "reason": "?????????????????",
+      "trend_state": "UP_CONTINUE"
+    },
+    {
+      "datetime": "2026-06-23 10:25",
+      "side": "B",
+      "price": 48.59,
+      "reason": "???????????????????",
+      "trend_state": "DOWN_CONTINUE"
+    },
+    {
+      "datetime": "2026-06-23 13:25",
+      "side": "B",
+      "price": 47.84,
+      "reason": "???????????????????",
+      "trend_state": "DOWN_CONTINUE"
+    },
+    {
+      "datetime": "2026-06-23 13:30",
+      "side": "B",
+      "price": 47.57,
+      "reason": "???????????????????",
+      "trend_state": "DOWN_CONTINUE"
+    },
+    {
+      "datetime": "2026-06-25 10:55",
+      "side": "B",
+      "price": 50.67,
+      "reason": "???????????????????",
+      "trend_state": "DOWN_CONTINUE"
+    },
+    {
+      "datetime": "2026-06-25 11:30",
+      "side": "B",
+      "price": 50.51,
+      "reason": "???????????????????",
+      "trend_state": "DOWN_CONTINUE"
+    },
+    {
+      "datetime": "2026-06-25 14:35",
+      "side": "B",
+      "price": 50.73,
+      "reason": "???????????????????",
+      "trend_state": "DOWN_CONTINUE"
+    },
+    {
+      "datetime": "2026-06-26 11:05",
+      "side": "B",
+      "price": 50.42,
+      "reason": "???????????????????",
+      "trend_state": "DOWN_CONTINUE"
+    },
+    {
+      "datetime": "2026-06-26 13:05",
+      "side": "B",
+      "price": 50.23,
+      "reason": "???????????????????",
+      "trend_state": "DOWN_CONTINUE"
+    },
+    {
+      "datetime": "2026-06-29 10:50",
+      "side": "B",
+      "price": 49.31,
+      "reason": "???????????????????",
+      "trend_state": "DOWN_CONTINUE"
+    }
+  ],
+  "final_cash": 507190.6537,
+  "final_shares": 10900,
+  "last_price": 53.01,
+  "final_value": 1084999.6537000001,
+  "absolute_profit": 84999.65370000014,
+  "baseline_value_50base_idle_cash": 1078350.17446,
+  "t_excess_vs_baseline": 6649.479240000248,
+  "positive_t_gross": 6954.999999999984,
+  "fees_total": 435.3463
+}

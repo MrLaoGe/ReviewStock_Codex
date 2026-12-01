@@ -1,0 +1,443 @@
+{
+  "version": "0.2.0",
+  "purpose": "小蟹决策任务入口和校验规则的单一事实源。",
+  "workspace": "workspace",
+  "root_files": [
+    "README.md",
+    "index.html",
+    "data/stock/review_stock_pool.xlsx",
+    "config/token.json"
+  ],
+  "tasks": {
+    "daily-review": {
+      "skill": "daily-review-report",
+      "script": "daily-review-report/scripts/generate_daily_review.py",
+      "args": [],
+      "outputs": [
+        "outputs/daily_reviews/2026-06-04_a_share_review.md",
+        "outputs/debug_outputs/2026-06-04_robotics_selection.md"
+      ],
+      "description": "使用通用每日复盘生成器生成复盘和独立选股调试产物。"
+    },
+    "site": {
+      "skill": "review-site-builder",
+      "script": "review-site-builder/scripts/refresh_market_emotion.py",
+      "args": [
+        "--site"
+      ],
+      "outputs": [
+        "../../index.html",
+        "site/backend/review-data.js",
+        "site/frontend/review-app.js",
+        "site/frontend/styles.css",
+        "site/review_site/2026-06-04.html",
+        "site/premarket_site/2026-06-05.html"
+      ],
+      "description": "从正式复盘和盘前计划生成小蟹网站。"
+    },
+    "emotion-server": {
+      "skill": "review-site-builder",
+      "script": "review-site-builder/scripts/serve_live_emotion.py",
+      "outputs": [
+        "site/backend/emotion_server.py"
+      ],
+      "description": "Start the local live emotion proxy. It reads local token.json, polls Zhitu only during A-share trading hours, and exposes /api/emotion for the homepage."
+    },
+    "market-emotion-refresh": {
+      "skill": "review-site-builder",
+      "script": "review-site-builder/scripts/refresh_market_emotion.py",
+      "args": [
+        "--site"
+      ],
+      "outputs": [
+        "outputs/debug_outputs/market_emotion_refresh.json",
+        "data/runtime/emotion_snapshots",
+        "../../index.html",
+        "site/backend/review-data.js"
+      ],
+      "description": "先刷新 ARBR 情绪快照，再用每日复盘输出重新生成网站。"
+    },
+    "tail-close-update-market": {
+      "skill": "tail-close-overnight-strategy",
+      "script": "tail-close-overnight-strategy/scripts/update_tail_close_market.py",
+      "args": [],
+      "outputs": [
+        "outputs/debug_outputs/2026-06-02_tail_close_market_grade.json"
+      ],
+      "description": "Update full-market grading for the tail-close overnight model using Zhitu active pools."
+    },
+    "tail-close-select": {
+      "skill": "tail-close-overnight-strategy",
+      "script": "tail-close-overnight-strategy/scripts/select_tail_close_candidates.py",
+      "args": [
+        "--auto-update"
+      ],
+      "outputs": [
+        "outputs/debug_outputs/2026-06-02_tail_close_overnight_selection.md"
+      ],
+      "description": "从最新市场评分中筛选 0-3 个条件化尾盘隔夜候选，不用弱候选凑数。"
+    },
+    "main-uptrend-decision": {
+      "skill": "main-uptrend-decision",
+      "script": "main-uptrend-decision/scripts/generate_decision_report.py",
+      "args": [],
+      "outputs": [
+        "outputs/decision_system/YYYY-MM-DD_main_uptrend_decision.md",
+        "outputs/decision_system/YYYY-MM-DD_main_uptrend_decision.json"
+      ],
+      "description": "生成小蟹一体化主升决策报告：市场阶段、主线识别、股票候选、条件计划和逃顶风险。"
+    },
+    "intraday-t-monitor": {
+      "skill": "intraday-t-monitoring",
+      "script": "intraday-t-monitoring/scripts/intraday_t_monitor.py",
+      "args": [
+        "--pool",
+        "当前持有"
+      ],
+      "outputs": [
+        "outputs/debug_outputs/intraday_t_monitor/latest_intraday_t_monitor.md"
+      ],
+      "description": "监控已有持仓的日内正 T/反 T 信号，只使用知兔数据、VWAP、成交量、RSI、KDJ 和风控规则。"
+    },
+    "news-sync": {
+      "skill": "news-intelligence",
+      "script": "news-intelligence/scripts/sync_news_events.py",
+      "args": [],
+      "outputs": [
+        "../../runtime/news/latest.json",
+        "../../runtime/news/history/YYYY-MM-DD/HH-MM-SS.json",
+        "../../runtime/xiaoxie3.sqlite3"
+      ],
+      "description": "同步财联社电报和东方财富公告，写入结构化 NewsEvent、SQLite 情报表、主题聚合和 LLM/规则解读。"
+    },
+    "news-reindex": {
+      "skill": "news-intelligence",
+      "script": "news-intelligence/scripts/reindex_news_events.py",
+      "args": [],
+      "outputs": [
+        "../../runtime/xiaoxie3.sqlite3"
+      ],
+      "description": "全量重建新闻代码、板块、关键词、规则评分和倒排索引；直接运行脚本并传入 --dry-run 可预览变更。"
+    },
+    "market-events-validate": {
+      "skill": "market-event-calendar",
+      "script": "market-event-calendar/scripts/manage_market_events.py",
+      "args": [],
+      "outputs": [
+        "../market_events/major_events.json"
+      ],
+        "description": "校验市场事件日历，确保进行中已确认、未确认市场流言与已结束事件遵循数据契约。"
+    },
+    "market-events-refresh": {
+      "skill": "market-event-calendar",
+      "script": "market-event-calendar/scripts/refresh_market_events.py",
+      "args": [],
+      "outputs": [
+        "../../runtime/market_events/latest_candidates.json"
+      ],
+      "description": "每日归集财联社电报与东方财富快讯中的长期市场事件候选，命中记录仅进入未确认线索队列。"
+    },
+    "strategy-report-premarket": {
+      "skill": "premarket-trading-plan",
+      "script": "premarket-trading-plan/scripts/generate_premarket_forecast.py",
+      "args": [],
+      "outputs": [
+        "outputs/strategy_reports/YYYY-MM-DD/premarket-0850-evidence.json",
+        "outputs/strategy_reports/YYYY-MM-DD/today-forecast-0850.json",
+        "outputs/strategy_reports/YYYY-MM-DD/premarket-0850.json",
+        "outputs/strategy_reports/YYYY-MM-DD/premarket-0850.md",
+        "outputs/strategy_reports/YYYY-MM-DD/premarket-0850.html"
+      ],
+      "description": "冻结08:50证据并生成可追溯盘前决策报告。"
+    },
+    "strategy-report-premarket-settle": {
+      "skill": "premarket-trading-plan",
+      "script": "premarket-trading-plan/scripts/generate_premarket_forecast.py",
+      "args": ["--settle"],
+      "outputs": ["outputs/strategy_reports/YYYY-MM-DD/today-forecast-0850-settlement.json"],
+      "description": "按11:30相对昨收涨跌结算08:50盘前预测。"
+    },
+    "strategy-report-intraday-1000": {
+      "skill": "intraday-strategy-report",
+      "script": "strategy-report-workflow/scripts/generate_strategy_report.py",
+      "args": ["--stage", "intraday", "--snapshot", "1000"],
+      "outputs": ["outputs/strategy_reports/YYYY-MM-DD/intraday-1000.json", "outputs/strategy_reports/YYYY-MM-DD/intraday-1000.md"],
+      "description": "生成 10:00 盘中命题验证快照。"
+    },
+    "strategy-report-intraday-1130": {
+      "skill": "intraday-strategy-report",
+      "script": "strategy-report-workflow/scripts/generate_strategy_report.py",
+      "args": ["--stage", "intraday", "--snapshot", "1130"],
+      "outputs": ["outputs/strategy_reports/YYYY-MM-DD/intraday-1130.json", "outputs/strategy_reports/YYYY-MM-DD/intraday-1130.md"],
+      "description": "生成 11:30 盘中命题验证快照。"
+    },
+    "strategy-report-intraday-1400": {
+      "skill": "intraday-strategy-report",
+      "script": "strategy-report-workflow/scripts/generate_strategy_report.py",
+      "args": ["--stage", "intraday", "--snapshot", "1400"],
+      "outputs": ["outputs/strategy_reports/YYYY-MM-DD/intraday-1400.json", "outputs/strategy_reports/YYYY-MM-DD/intraday-1400.md"],
+      "description": "生成 14:00 盘中命题验证快照。"
+    },
+    "strategy-report-postmarket-draft": {
+      "skill": "postmarket-strategy-report",
+      "script": "strategy-report-workflow/scripts/generate_strategy_report.py",
+      "args": ["--stage", "postmarket", "--snapshot", "draft"],
+      "outputs": ["outputs/strategy_reports/YYYY-MM-DD/postmarket-draft.json", "outputs/strategy_reports/YYYY-MM-DD/postmarket-draft.md"],
+      "description": "生成只使用收盘时已具备数据的盘后复盘初版。"
+    },
+    "strategy-report-postmarket-final": {
+      "skill": "postmarket-strategy-report",
+      "script": "strategy-report-workflow/scripts/generate_strategy_report.py",
+      "args": ["--stage", "postmarket", "--snapshot", "final"],
+      "outputs": ["outputs/strategy_reports/YYYY-MM-DD/postmarket-final.json", "outputs/strategy_reports/YYYY-MM-DD/postmarket-final.md"],
+      "description": "补齐晚间数据并生成盘后复盘终版。"
+    },
+    "skill-registry": {
+      "skill": "skill-asset-registry",
+      "script": "_shared/scripts/govern_skill_assets.py",
+      "args": [],
+      "outputs": [
+        "data/skills/current/skill-asset-registry/references/skill-asset-registry.json",
+        "data/skills/current/skill-asset-registry/references/asset-audit-report.md"
+      ],
+      "description": "生成小蟹 Skill 注册表、脚本索引、文档索引和治理审计报告。"
+    },
+    "heatmap-market-cap-refresh": {
+      "skill": "market-heatmap",
+      "script": "market-heatmap/scripts/refresh_market_cap_cache.py",
+      "args": [],
+      "outputs": [
+        "../../runtime/market_heatmap/market_cap_snapshot.json"
+      ],
+      "description": "每日 08:30 刷新热力图市值快照；优先知兔，失败时使用东方财富总市值兜底。"
+    },
+    "market-pass-line-refresh": {
+      "skill": "market-pass-line",
+      "args": [],
+      "outputs": [
+        "../../runtime/market_breadth/latest.json"
+      ],
+      "description": "登记市场今日及格收益线能力；实际刷新由市场宽度快照通过 DataSourceRouter 触发，每30秒更新并按覆盖率处理过期回退。"
+    },
+    "market-risk-opportunity-refresh": {
+      "skill": "market-emotion-indicator",
+      "script": "market-emotion-indicator/scripts/refresh_market_risk_opportunity.py",
+      "args": [],
+      "outputs": [
+        "../../runtime/market_risk_opportunity/latest.json",
+        "../../runtime/market_risk_opportunity/YYYY-MM-DD/HH-MM.json"
+      ],
+      "description": "每5分钟更新60/120/250日大盘周期、题材结构状态、风险机遇指数和建议仓位快照。"
+    },
+    "market-profit-loss-bootstrap": {
+      "skill": "market-emotion-indicator",
+      "script": "market-emotion-indicator/scripts/refresh_market_profit_loss.py",
+      "args": ["--mode", "bootstrap"],
+      "outputs": ["../../runtime/market_crowding/market_crowding.duckdb"],
+      "description": "手动断点回补2020年至今市场池、未复权日线匹配、赚钱/亏钱效应及其回测。"
+    },
+    "market-risk-opportunity-audit": {
+      "skill": "market-emotion-indicator",
+      "script": "market-emotion-indicator/scripts/audit_market_risk_opportunity.py",
+      "args": [],
+      "outputs": ["../../workspace/outputs/market_model_audit/latest.json"],
+      "description": "手动重放2020年至今的日终周期、全A宽度、成交额、ARBR与行业代理，审计时序、尺度与样本外方向；不修改实时模型。"
+    },
+    "market-profit-loss-official": {
+      "skill": "market-emotion-indicator",
+      "script": "market-emotion-indicator/scripts/refresh_market_profit_loss.py",
+      "args": ["--mode", "official"],
+      "outputs": ["../../runtime/market_crowding/market_crowding.duckdb"],
+      "description": "收盘正式日K冻结后写入市场池并结算赚钱/亏钱效应研究数据。"
+    },
+    "single-stock-analysis-report": {
+      "skill": "single-stock-analysis",
+      "script": "single-stock-analysis/scripts/analyze_stock.py",
+      "args": ["--code", "<ts_code>", "--as-of", "latest", "--output-dir", "../../workspace/outputs/stock_analysis"],
+      "outputs": ["../../workspace/outputs/stock_analysis/YYYY-MM-DD_<ts_code>.json", "../../workspace/outputs/stock_analysis/YYYY-MM-DD_<ts_code>.html"],
+      "description": "自动取数并生成单只A股多因子决策驾驶舱 JSON 与固定格式离线 HTML 报告。"
+    },
+    "market-crowding-catch-up": {
+      "skill": "market-crowding-monitor",
+      "script": "market-crowding-monitor/scripts/refresh_market_crowding.py",
+      "args": ["--mode", "catch-up"],
+      "outputs": ["../../runtime/market_crowding/bootstrap-progress.json"],
+      "description": "07:30检查并断点补齐全市场日K和板块成分快照。"
+    },
+    "market-crowding-estimate": {
+      "skill": "market-crowding-monitor",
+      "script": "market-crowding-monitor/scripts/refresh_market_crowding.py",
+      "args": ["--mode", "estimate"],
+      "outputs": ["../../runtime/market_crowding/snapshots/estimate-latest.json"],
+      "description": "交易时段每15分钟生成大盘与板块盘中拥挤度估算及细分题材主线日历；个股只使用正式日K。"
+    },
+    "market-crowding-official": {
+      "skill": "market-crowding-monitor",
+      "script": "market-crowding-monitor/scripts/refresh_market_crowding.py",
+      "args": ["--mode", "official"],
+      "outputs": ["../../runtime/market_crowding/snapshots/official-latest.json"],
+      "description": "15:20起每10分钟检查Tushare完整收盘日K，冻结正式拥挤度与主线板块日历；覆盖不足不冻结，重试至16:00。"
+    },
+    "market-crowding-bootstrap": {
+      "skill": "market-crowding-monitor",
+      "script": "market-crowding-monitor/scripts/refresh_market_crowding.py",
+      "args": ["--mode", "bootstrap"],
+      "outputs": ["../../runtime/market_crowding/market_crowding.duckdb"],
+      "description": "手动启动可恢复的816交易日全量初始化任务：756日基线加60日预热。"
+    },
+    "mom-index-membership-daily": {
+      "skill": "mom-index-observer",
+      "script": "mom-index-observer/scripts/run_mom_index.py",
+      "args": ["membership"],
+      "outputs": ["../../runtime/mom_index/mom_index.duckdb"],
+      "description": "每天07:01更新启用题材与Top 5热门股的成员版本。"
+    },
+    "mom-index-hourly-collect": {
+      "skill": "mom-index-observer",
+      "script": "mom-index-observer/scripts/run_mom_index.py",
+      "args": ["collect"],
+      "outputs": ["../../runtime/mom_index/mom_index.duckdb"],
+      "description": "07:05-21:05每小时串联采集东方财富股吧帖子、正文和符合条件帖子的评论，验证页来源只做到期轻量探针。"
+    },
+    "mom-index-hourly-llm": {
+      "skill": "mom-index-observer",
+      "script": "mom-index-observer/scripts/run_mom_index.py",
+      "args": ["llm"],
+      "outputs": ["../../runtime/mom_index/mom_index.duckdb"],
+      "description": "00:15-23:15每小时处理宝妈指数候选内容的结构化LLM队列，不请求东方财富。"
+    },
+    "mom-index-weekly-rollup": {
+      "skill": "mom-index-observer",
+      "script": "mom-index-observer/scripts/run_mom_index.py",
+      "args": ["weekly"],
+      "outputs": ["../../runtime/mom_index/mom_index.duckdb"],
+      "description": "每周一固化上一周宝妈指数综合热度排行。"
+    }
+  },
+  "validations": {
+    "daily-review": {
+      "files_exist": [
+        "outputs/daily_reviews/2026-06-04_a_share_review.md",
+        "../skills/current/_shared/fixtures/validation/2026-06-04_robotics_selection.md"
+      ],
+      "contains": {
+        "outputs/daily_reviews/2026-06-04_a_share_review.md": [
+          "## 当前持有",
+          "中超控股 002471（",
+          "国机精工 002046（",
+          "## 盘前策略评估",
+          "## 分时量能复核",
+          "人工分时截图复核",
+          "公告利好高开但站不稳 7.60",
+          "#### 目标策略",
+          "#### 今日数据",
+          "## 重点关注",
+          "## 持续关注"
+        ],
+        "../skills/current/_shared/fixtures/validation/2026-06-04_robotics_selection.md": [
+          "机器人板块选股",
+          "独立任务"
+        ]
+      },
+      "not_contains": {
+        "outputs/daily_reviews/2026-06-04_a_share_review.md": [
+          "premarket_plans验证",
+          "## 上证指数走势",
+          "## 主线板块",
+          "支撑证据"
+        ]
+      }
+    },
+    "site": {
+      "files_exist": [
+        "../../index.html",
+        "site/backend/review-data.js",
+        "site/frontend/review-app.js",
+        "site/frontend/styles.css",
+        "site/review_site/2026-06-04.html",
+        "site/premarket_site/2026-06-04.html"
+      ],
+      "contains": {
+        "../../index.html": [
+          "小蟹 3.0 工作台入口",
+          "自动化 Web 行动工作台",
+          "xiaoxie3://launch",
+          "http://127.0.0.1:8130/health"
+        ],
+        "site/backend/review-data.js": [
+          "\"latestDate\": \"2026-06-04\"",
+          "\"latestPremarketDate\": \"2026-06-05\"",
+          "2026-06-04_a_share_review.md",
+          "2026-06-05_premarket_plan.md",
+          "分时量能复核",
+          "\"premarketPlans\""
+        ],
+        "site/review_site/2026-06-04.html": [
+          "data-date=\"2026-06-04\"",
+          "中超控股 002471（",
+          "国机精工 002046（",
+          "分时量能复核",
+          "人工分时截图复核",
+          "../backend/review-data.js",
+          "target-strategy-panel"
+        ],
+        "site/premarket_site/2026-06-05.html": [
+          "data-page=\"premarket-detail\"",
+          "data-date=\"2026-06-05\"",
+          "0605 盘前策略",
+          "AI硬件仍是第一主线",
+          "中超控股",
+          "7.60",
+          "../backend/review-data.js"
+        ]
+      }
+    },
+    "workspace-isolation": {
+      "any_files_exist": [
+        [
+          "../../config/token.json"
+        ]
+      ],
+      "local_only": [
+        "../../config/token.json"
+      ],
+      "files_exist": [
+        "../stock/review_stock_pool.xlsx",
+        "../../index.html",
+        "WORKSPACE.md"
+      ],
+      "not_exists": [
+        "../../token.json",
+        "../review_stock_pool.xlsx",
+        "data/token.json",
+        "data/review_stock_pool.xlsx",
+        "site/index.html",
+        "index.html",
+        "daily_reviews",
+        "daily_data",
+        "tools",
+        "review_site"
+      ]
+    },
+    "tail-close-overnight": {
+      "files_exist": [
+        "../skills/current/_shared/fixtures/validation/2026-06-02_tail_close_market_grade.json",
+        "../skills/current/_shared/fixtures/validation/2026-06-02_tail_close_overnight_selection.md"
+      ],
+      "contains": {
+        "../skills/current/_shared/fixtures/validation/2026-06-02_tail_close_overnight_selection.md": [
+          "# 0602",
+          "avoid",
+          "600172",
+          "0.80913"
+        ],
+        "../skills/current/_shared/fixtures/validation/2026-06-02_tail_close_market_grade.json": [
+          "market_gate",
+          "grade_counts",
+          "buy_factor",
+          "avoid"
+        ]
+      }
+    }
+  }
+}

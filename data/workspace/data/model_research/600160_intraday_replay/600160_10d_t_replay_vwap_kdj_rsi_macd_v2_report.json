@@ -1,0 +1,890 @@
+{
+  "code": "600160",
+  "name": "????",
+  "dates": [
+    "2026-06-16",
+    "2026-06-17",
+    "2026-06-18",
+    "2026-06-22",
+    "2026-06-23",
+    "2026-06-24",
+    "2026-06-25",
+    "2026-06-26",
+    "2026-06-29",
+    "2026-06-30"
+  ],
+  "source": "sina CN_MarketDataService 5m",
+  "strategy_version": "vwap_kdj_rsi_macd_v2",
+  "initial_cash": 1000000.0,
+  "base_allocation": 500000.0,
+  "constraints": [
+    "VWAP????MACD????RSI????KDJ???",
+    "?T??????",
+    "?T?????????",
+    "?T90??????",
+    "??T 20%-40%",
+    "?????1????T",
+    "30????",
+    "????3?T",
+    "??T+1"
+  ],
+  "trades": [
+    {
+      "datetime": "2026-06-16 09:35",
+      "side": "B",
+      "qty": 10900,
+      "price": 45.81,
+      "amount": 499329.0,
+      "fee": 129.82554,
+      "kind": "base_build",
+      "reason": "?????50w",
+      "cash_after": 500541.17446,
+      "shares_after": 10900,
+      "sellable_after": 0,
+      "pending_after": 10900,
+      "pair_id": "BASE",
+      "env": "MIXED",
+      "vwap": 46.19561324492027,
+      "vwap_gap": -0.00834739963025964,
+      "rsi6": null,
+      "kdj_j": null,
+      "macd_hist": 0.0
+    },
+    {
+      "datetime": "2026-06-17 13:45",
+      "side": "B",
+      "qty": 2100,
+      "price": 45.62,
+      "amount": 95802.0,
+      "fee": 24.90852,
+      "kind": "positive_t_buy",
+      "reason": "?T??V2?gap=-0.56%?env=RANGE?KDJ/RSI/MACD???????20%",
+      "cash_after": 404714.26594,
+      "shares_after": 13000,
+      "sellable_after": 10900,
+      "pending_after": 2100,
+      "pair_id": "V2_01",
+      "env": "RANGE",
+      "vwap": 45.87876208403765,
+      "vwap_gap": -0.005640127856189161,
+      "rsi6": 53.33333333333326,
+      "kdj_j": 24.13133434488742,
+      "macd_hist": -0.15217151771280615
+    },
+    {
+      "datetime": "2026-06-17 14:40",
+      "side": "S",
+      "qty": 2100,
+      "price": 47.01,
+      "amount": 98721.0,
+      "fee": 75.02796000000001,
+      "kind": "positive_t_sell_old",
+      "reason": "?T??V2??????????/??VWAP?KDJ/RSI/MACD??",
+      "cash_after": 503360.23798,
+      "shares_after": 10900,
+      "sellable_after": 8800,
+      "pending_after": 2100,
+      "pair_id": "V2_01",
+      "env": "UP",
+      "vwap": 46.06151363400369,
+      "vwap_gap": 0.02059173247177259,
+      "rsi6": 78.72340425531917,
+      "kdj_j": 83.87659056687414,
+      "macd_hist": 0.3049575723909613
+    },
+    {
+      "datetime": "2026-06-18 13:55",
+      "side": "B",
+      "qty": 3200,
+      "price": 44.21,
+      "amount": 141472.0,
+      "fee": 36.78272,
+      "kind": "positive_t_buy",
+      "reason": "?T??V2?gap=-1.66%?env=MIXED?KDJ/RSI/MACD???????30%",
+      "cash_after": 361851.45525999996,
+      "shares_after": 14100,
+      "sellable_after": 10900,
+      "pending_after": 3200,
+      "pair_id": "V2_02",
+      "env": "MIXED",
+      "vwap": 44.95703838284616,
+      "vwap_gap": -0.016616716975093204,
+      "rsi6": 52.00000000000008,
+      "kdj_j": 39.78660326584473,
+      "macd_hist": 0.1541907427667264
+    },
+    {
+      "datetime": "2026-06-22 10:15",
+      "side": "S",
+      "qty": 3200,
+      "price": 45.57,
+      "amount": 145824.0,
+      "fee": 110.82624000000001,
+      "kind": "positive_t_sell_old",
+      "reason": "?T??V2??????????/??VWAP?KDJ/RSI/MACD??",
+      "cash_after": 507564.62902,
+      "shares_after": 10900,
+      "sellable_after": 10900,
+      "pending_after": 0,
+      "pair_id": "V2_02",
+      "env": "UP",
+      "vwap": 44.975772187633076,
+      "vwap_gap": 0.013212175877445368,
+      "rsi6": 79.64601769911525,
+      "kdj_j": 71.11943404078238,
+      "macd_hist": 0.35191827548283383
+    },
+    {
+      "datetime": "2026-06-22 13:35",
+      "side": "S",
+      "qty": 3200,
+      "price": 48.51,
+      "amount": 155232.0,
+      "fee": 117.97632,
+      "kind": "reverse_t_sell_old",
+      "reason": "?T??V2?gap=5.11%?env=UP????????30%",
+      "cash_after": 662678.6527,
+      "shares_after": 7700,
+      "sellable_after": 7700,
+      "pending_after": 0,
+      "pair_id": "V2_03",
+      "env": "UP",
+      "vwap": 46.15259413432707,
+      "vwap_gap": 0.05107851270096983,
+      "rsi6": 66.66666666666272,
+      "kdj_j": 102.6992824548476,
+      "macd_hist": 0.18972245070682758
+    },
+    {
+      "datetime": "2026-06-23 09:50",
+      "side": "B",
+      "qty": 3200,
+      "price": 48.27,
+      "amount": 154464.0,
+      "fee": 40.160639999999994,
+      "kind": "reverse_t_cover",
+      "reason": "?T???????90????????",
+      "cash_after": 508174.49205999996,
+      "shares_after": 10900,
+      "sellable_after": 7700,
+      "pending_after": 3200,
+      "pair_id": "V2_03",
+      "env": "MIXED",
+      "vwap": 49.33051862055268,
+      "vwap_gap": -0.021498225646280386,
+      "rsi6": null,
+      "kdj_j": null,
+      "macd_hist": -0.1042446467358841
+    },
+    {
+      "datetime": "2026-06-23 10:25",
+      "side": "B",
+      "qty": 2300,
+      "price": 48.59,
+      "amount": 111757.00000000001,
+      "fee": 29.056820000000002,
+      "kind": "positive_t_buy",
+      "reason": "?T??V2?gap=-1.06%?env=MIXED?KDJ/RSI/MACD???????30%",
+      "cash_after": 396388.43523999996,
+      "shares_after": 13200,
+      "sellable_after": 7700,
+      "pending_after": 5500,
+      "pair_id": "V2_04",
+      "env": "MIXED",
+      "vwap": 49.11110470848763,
+      "vwap_gap": -0.010610730741668026,
+      "rsi6": 46.47887323943669,
+      "kdj_j": 22.485781661811814,
+      "macd_hist": -0.17185185854902987
+    },
+    {
+      "datetime": "2026-06-24 10:50",
+      "side": "S",
+      "qty": 2300,
+      "price": 48.97,
+      "amount": 112631.0,
+      "fee": 85.59956000000001,
+      "kind": "positive_t_sell_old",
+      "reason": "?T??V2??????????/??VWAP?KDJ/RSI/MACD??",
+      "cash_after": 508933.83567999996,
+      "shares_after": 10900,
+      "sellable_after": 10900,
+      "pending_after": 0,
+      "pair_id": "V2_04",
+      "env": "UP",
+      "vwap": 48.114542868116864,
+      "vwap_gap": 0.017779595957670508,
+      "rsi6": 60.73619631901833,
+      "kdj_j": 62.8200524785843,
+      "macd_hist": 0.16280395592838393
+    },
+    {
+      "datetime": "2026-06-25 10:30",
+      "side": "B",
+      "qty": 2000,
+      "price": 50.77,
+      "amount": 101540.0,
+      "fee": 26.400399999999998,
+      "kind": "positive_t_buy",
+      "reason": "?T??V2?gap=-0.95%?env=DOWN?KDJ/RSI/MACD???????20%",
+      "cash_after": 407367.43528,
+      "shares_after": 12900,
+      "sellable_after": 10900,
+      "pending_after": 2000,
+      "pair_id": "V2_05",
+      "env": "DOWN",
+      "vwap": 51.25493344373034,
+      "vwap_gap": -0.009461205217693102,
+      "rsi6": 41.90476190476193,
+      "kdj_j": 15.150407389874772,
+      "macd_hist": -0.20108665252654773
+    },
+    {
+      "datetime": "2026-06-26 14:10",
+      "side": "S",
+      "qty": 2000,
+      "price": 51.18,
+      "amount": 102360.0,
+      "fee": 77.7936,
+      "kind": "positive_t_sell_old",
+      "reason": "?T??V2??????????/??VWAP?KDJ/RSI/MACD??",
+      "cash_after": 509649.64168,
+      "shares_after": 10900,
+      "sellable_after": 10900,
+      "pending_after": 0,
+      "pair_id": "V2_05",
+      "env": "UP",
+      "vwap": 50.995435224681174,
+      "vwap_gap": 0.0036192411047312498,
+      "rsi6": 68.7074829931972,
+      "kdj_j": 64.85440122099817,
+      "macd_hist": 0.1889094010866918
+    },
+    {
+      "datetime": "2026-06-29 13:25",
+      "side": "B",
+      "qty": 3000,
+      "price": 50.52,
+      "amount": 151560.0,
+      "fee": 39.4056,
+      "kind": "positive_t_buy",
+      "reason": "?T??V2?gap=-1.44%?env=MIXED?KDJ/RSI/MACD???????30%",
+      "cash_after": 358050.23608,
+      "shares_after": 13900,
+      "sellable_after": 10900,
+      "pending_after": 3000,
+      "pair_id": "V2_06",
+      "env": "MIXED",
+      "vwap": 51.256631633586345,
+      "vwap_gap": -0.014371440535777569,
+      "rsi6": 45.962732919254805,
+      "kdj_j": 34.93389129009282,
+      "macd_hist": 0.49358122300737906
+    },
+    {
+      "datetime": "2026-06-29 14:00",
+      "side": "S",
+      "qty": 3000,
+      "price": 51.6,
+      "amount": 154800.0,
+      "fee": 117.64800000000001,
+      "kind": "positive_t_sell_old",
+      "reason": "?T??V2??????????/??VWAP?KDJ/RSI/MACD??",
+      "cash_after": 512732.58808,
+      "shares_after": 10900,
+      "sellable_after": 7900,
+      "pending_after": 3000,
+      "pair_id": "V2_06",
+      "env": "UP",
+      "vwap": 51.27038940719206,
+      "vwap_gap": 0.006428868526629557,
+      "rsi6": 75.74468085106399,
+      "kdj_j": 93.38395373149669,
+      "macd_hist": 0.6066662538081257
+    }
+  ],
+  "pairs": [
+    {
+      "id": "V2_01",
+      "buy_dt": "2026-06-17 13:45",
+      "qty": 2100,
+      "buy_price": 45.62,
+      "buy_fee": 24.90852,
+      "sell_dt": "2026-06-17 14:40",
+      "sell_price": 47.01,
+      "sell_fee": 75.02796000000001,
+      "gross": 2919.0000000000014,
+      "type": "positive_t"
+    },
+    {
+      "id": "V2_02",
+      "buy_dt": "2026-06-18 13:55",
+      "qty": 3200,
+      "buy_price": 44.21,
+      "buy_fee": 36.78272,
+      "sell_dt": "2026-06-22 10:15",
+      "sell_price": 45.57,
+      "sell_fee": 110.82624000000001,
+      "gross": 4351.999999999998,
+      "type": "positive_t"
+    },
+    {
+      "id": "V2_03",
+      "sell_dt": "2026-06-22 13:35",
+      "qty": 3200,
+      "sell_price": 48.51,
+      "sell_fee": 117.97632,
+      "cover_dt": "2026-06-23 09:50",
+      "cover_price": 48.27,
+      "cover_fee": 40.160639999999994,
+      "gross": 767.9999999999836,
+      "type": "reverse_t"
+    },
+    {
+      "id": "V2_04",
+      "buy_dt": "2026-06-23 10:25",
+      "qty": 2300,
+      "buy_price": 48.59,
+      "buy_fee": 29.056820000000002,
+      "sell_dt": "2026-06-24 10:50",
+      "sell_price": 48.97,
+      "sell_fee": 85.59956000000001,
+      "gross": 873.9999999999895,
+      "type": "positive_t"
+    },
+    {
+      "id": "V2_05",
+      "buy_dt": "2026-06-25 10:30",
+      "qty": 2000,
+      "buy_price": 50.77,
+      "buy_fee": 26.400399999999998,
+      "sell_dt": "2026-06-26 14:10",
+      "sell_price": 51.18,
+      "sell_fee": 77.7936,
+      "gross": 819.9999999999932,
+      "type": "positive_t"
+    },
+    {
+      "id": "V2_06",
+      "buy_dt": "2026-06-29 13:25",
+      "qty": 3000,
+      "buy_price": 50.52,
+      "buy_fee": 39.4056,
+      "sell_dt": "2026-06-29 14:00",
+      "sell_price": 51.6,
+      "sell_fee": 117.64800000000001,
+      "gross": 3239.999999999995,
+      "type": "positive_t"
+    }
+  ],
+  "open_positive_t": [],
+  "open_reverse_t": [],
+  "blocked": [
+    {
+      "datetime": "2026-06-17 13:15",
+      "side": "B",
+      "price": 45.58,
+      "reason": "?T???????",
+      "env": "DOWN"
+    },
+    {
+      "datetime": "2026-06-17 13:20",
+      "side": "B",
+      "price": 45.67,
+      "reason": "?T???????",
+      "env": "DOWN"
+    },
+    {
+      "datetime": "2026-06-17 14:15",
+      "side": "S",
+      "price": 46.06,
+      "reason": "???????T???",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-17 14:20",
+      "side": "S",
+      "price": 46.27,
+      "reason": "???????T???",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-17 14:25",
+      "side": "S",
+      "price": 46.6,
+      "reason": "???????T???",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-17 14:30",
+      "side": "S",
+      "price": 47.25,
+      "reason": "???????T???",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-17 14:35",
+      "side": "S",
+      "price": 47.41,
+      "reason": "???????T???",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-18 10:15",
+      "side": "B",
+      "price": 45.28,
+      "reason": "?T???????",
+      "env": "DOWN"
+    },
+    {
+      "datetime": "2026-06-18 10:20",
+      "side": "B",
+      "price": 45.07,
+      "reason": "?T???????",
+      "env": "DOWN"
+    },
+    {
+      "datetime": "2026-06-18 10:25",
+      "side": "B",
+      "price": 44.7,
+      "reason": "?T???????",
+      "env": "DOWN"
+    },
+    {
+      "datetime": "2026-06-18 10:30",
+      "side": "B",
+      "price": 44.6,
+      "reason": "?T???????",
+      "env": "DOWN"
+    },
+    {
+      "datetime": "2026-06-18 10:35",
+      "side": "B",
+      "price": 44.93,
+      "reason": "?T???????",
+      "env": "DOWN"
+    },
+    {
+      "datetime": "2026-06-18 10:40",
+      "side": "B",
+      "price": 44.82,
+      "reason": "?T???????",
+      "env": "DOWN"
+    },
+    {
+      "datetime": "2026-06-18 10:45",
+      "side": "B",
+      "price": 44.62,
+      "reason": "?T???????",
+      "env": "DOWN"
+    },
+    {
+      "datetime": "2026-06-18 10:50",
+      "side": "B",
+      "price": 44.56,
+      "reason": "?T???????",
+      "env": "DOWN"
+    },
+    {
+      "datetime": "2026-06-18 10:55",
+      "side": "B",
+      "price": 44.27,
+      "reason": "?T???????",
+      "env": "DOWN"
+    },
+    {
+      "datetime": "2026-06-18 11:00",
+      "side": "B",
+      "price": 43.98,
+      "reason": "?T???????",
+      "env": "DOWN"
+    },
+    {
+      "datetime": "2026-06-18 11:05",
+      "side": "B",
+      "price": 43.96,
+      "reason": "?T???????",
+      "env": "DOWN"
+    },
+    {
+      "datetime": "2026-06-18 11:10",
+      "side": "B",
+      "price": 44.16,
+      "reason": "?T???????",
+      "env": "DOWN"
+    },
+    {
+      "datetime": "2026-06-18 11:15",
+      "side": "B",
+      "price": 43.32,
+      "reason": "?T???????",
+      "env": "DOWN"
+    },
+    {
+      "datetime": "2026-06-18 11:20",
+      "side": "B",
+      "price": 44.0,
+      "reason": "?T???????",
+      "env": "DOWN"
+    },
+    {
+      "datetime": "2026-06-18 11:25",
+      "side": "B",
+      "price": 44.15,
+      "reason": "?T???????",
+      "env": "MIXED"
+    },
+    {
+      "datetime": "2026-06-18 13:50",
+      "side": "B",
+      "price": 44.08,
+      "reason": "?T???????",
+      "env": "MIXED"
+    },
+    {
+      "datetime": "2026-06-22 10:05",
+      "side": "S",
+      "price": 45.7,
+      "reason": "???????T???",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-22 10:10",
+      "side": "S",
+      "price": 45.8,
+      "reason": "???????T???",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-22 10:45",
+      "side": "S",
+      "price": 46.39,
+      "reason": "?T?????????????",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-22 11:20",
+      "side": "S",
+      "price": 46.99,
+      "reason": "?T?????????????",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-22 11:25",
+      "side": "S",
+      "price": 47.23,
+      "reason": "?T?????????????",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-22 11:30",
+      "side": "S",
+      "price": 47.41,
+      "reason": "?T?????????????",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-22 13:05",
+      "side": "S",
+      "price": 48.49,
+      "reason": "?T?????????????",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-22 13:10",
+      "side": "S",
+      "price": 48.53,
+      "reason": "?T?????????????",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-22 13:15",
+      "side": "S",
+      "price": 48.53,
+      "reason": "?T?????????????",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-22 13:20",
+      "side": "S",
+      "price": 48.53,
+      "reason": "?T?????????????",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-22 13:25",
+      "side": "S",
+      "price": 48.53,
+      "reason": "?T?????????????",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-22 13:30",
+      "side": "S",
+      "price": 48.53,
+      "reason": "?T?????????????",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-23 10:20",
+      "side": "B",
+      "price": 48.32,
+      "reason": "?T???????",
+      "env": "MIXED"
+    },
+    {
+      "datetime": "2026-06-24 10:10",
+      "side": "S",
+      "price": 48.84,
+      "reason": "???????T???",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-24 10:25",
+      "side": "S",
+      "price": 48.84,
+      "reason": "???????T???",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-24 10:45",
+      "side": "S",
+      "price": 49.42,
+      "reason": "???????T???",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-24 11:30",
+      "side": "S",
+      "price": 50.79,
+      "reason": "?T?????????????",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-24 13:05",
+      "side": "S",
+      "price": 50.75,
+      "reason": "?T?????????????",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-24 13:10",
+      "side": "S",
+      "price": 50.65,
+      "reason": "?T?????????????",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-24 13:15",
+      "side": "S",
+      "price": 50.81,
+      "reason": "?T?????????????",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-24 13:20",
+      "side": "S",
+      "price": 50.5,
+      "reason": "?T?????????????",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-25 10:15",
+      "side": "B",
+      "price": 50.47,
+      "reason": "?T???????",
+      "env": "DOWN"
+    },
+    {
+      "datetime": "2026-06-25 10:25",
+      "side": "B",
+      "price": 50.7,
+      "reason": "?T???????",
+      "env": "DOWN"
+    },
+    {
+      "datetime": "2026-06-26 13:55",
+      "side": "S",
+      "price": 51.47,
+      "reason": "???????T???",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-26 14:00",
+      "side": "S",
+      "price": 51.64,
+      "reason": "???????T???",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-26 14:05",
+      "side": "S",
+      "price": 51.39,
+      "reason": "???????T???",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-29 10:15",
+      "side": "B",
+      "price": 49.19,
+      "reason": "?T???????",
+      "env": "DOWN"
+    },
+    {
+      "datetime": "2026-06-29 10:20",
+      "side": "B",
+      "price": 49.0,
+      "reason": "?T???????",
+      "env": "DOWN"
+    },
+    {
+      "datetime": "2026-06-29 10:25",
+      "side": "B",
+      "price": 49.1,
+      "reason": "?T???????",
+      "env": "DOWN"
+    },
+    {
+      "datetime": "2026-06-29 10:30",
+      "side": "B",
+      "price": 49.38,
+      "reason": "?T???????",
+      "env": "DOWN"
+    },
+    {
+      "datetime": "2026-06-29 10:35",
+      "side": "B",
+      "price": 48.43,
+      "reason": "?T???????",
+      "env": "DOWN"
+    },
+    {
+      "datetime": "2026-06-29 10:40",
+      "side": "B",
+      "price": 48.6,
+      "reason": "?T???????",
+      "env": "DOWN"
+    },
+    {
+      "datetime": "2026-06-29 10:45",
+      "side": "B",
+      "price": 48.86,
+      "reason": "?T???????",
+      "env": "DOWN"
+    },
+    {
+      "datetime": "2026-06-29 10:50",
+      "side": "B",
+      "price": 49.31,
+      "reason": "?T???????",
+      "env": "MIXED"
+    },
+    {
+      "datetime": "2026-06-29 10:55",
+      "side": "B",
+      "price": 49.02,
+      "reason": "?T???????",
+      "env": "MIXED"
+    },
+    {
+      "datetime": "2026-06-29 13:15",
+      "side": "B",
+      "price": 49.99,
+      "reason": "?T???????",
+      "env": "MIXED"
+    },
+    {
+      "datetime": "2026-06-29 13:20",
+      "side": "B",
+      "price": 50.22,
+      "reason": "?T???????",
+      "env": "MIXED"
+    },
+    {
+      "datetime": "2026-06-29 13:55",
+      "side": "S",
+      "price": 51.8,
+      "reason": "???????T???",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-30 10:15",
+      "side": "S",
+      "price": 52.67,
+      "reason": "?T?????????????",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-30 10:20",
+      "side": "S",
+      "price": 52.85,
+      "reason": "?T?????????????",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-30 10:55",
+      "side": "S",
+      "price": 53.64,
+      "reason": "?T?????????????",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-30 11:00",
+      "side": "S",
+      "price": 53.26,
+      "reason": "?T?????????????",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-30 11:15",
+      "side": "S",
+      "price": 53.88,
+      "reason": "?T?????????????",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-30 11:20",
+      "side": "S",
+      "price": 53.9,
+      "reason": "?T?????????????",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-30 11:25",
+      "side": "S",
+      "price": 53.92,
+      "reason": "?T?????????????",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-30 11:30",
+      "side": "S",
+      "price": 53.71,
+      "reason": "?T?????????????",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-30 13:05",
+      "side": "S",
+      "price": 54.89,
+      "reason": "?T?????????????",
+      "env": "UP"
+    },
+    {
+      "datetime": "2026-06-30 13:10",
+      "side": "S",
+      "price": 54.59,
+      "reason": "?T?????????????",
+      "env": "UP"
+    }
+  ],
+  "final_cash": 512732.58808,
+  "final_shares": 10900,
+  "last_price": 53.01,
+  "final_value": 1090541.5880800001,
+  "absolute_profit": 90541.58808000013,
+  "baseline_value_50base_idle_cash": 1078350.17446,
+  "t_excess_vs_baseline": 12191.41362000024,
+  "t_gross": 12972.99999999996,
+  "fees_total": 911.41192
+}

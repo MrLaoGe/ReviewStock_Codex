@@ -1,0 +1,10 @@
+{
+  "zhituapi": [
+    "your_zhituapi_token_1",
+    "your_zhituapi_token_2"
+  ],
+  "mairuiapi": [
+    "your_mairuiapi_token_1",
+    "your_mairuiapi_token_2"
+  ]
+}

@@ -1,0 +1,7 @@
+interface:
+  display_name: "新闻情报雷达"
+  short_description: "同步新闻公告，聚合主题并生成 LLM 情报解读"
+  default_prompt: "Use $news-intelligence to sync the latest news radar, review LLM status, and summarize high-priority investor signals."
+
+policy:
+  allow_implicit_invocation: true

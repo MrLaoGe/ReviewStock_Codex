@@ -1,0 +1,3592 @@
+{
+  "schema_version": "2.1.0",
+  "meta": {
+    "as_of": "2026-09-09",
+    "data_status": "正式收盘",
+    "analysis_mode": "多因子决策驾驶舱·证据校验版",
+    "horizons": "短线1-10日 / 波段2-8周 / 趋势1-6个月",
+    "generated_at": "2026-09-09T21:37:16+08:00",
+    "sources": [
+      "Tushare:stock_basic",
+      "Tushare:daily",
+      "Tushare:index_daily:000001.SH",
+      "Tushare:index_daily:000300.SH",
+      "Tushare:index_daily:000905.SH",
+      "Tushare:index_daily:000852.SH",
+      "Tushare:index_daily:399006.SZ",
+      "Tushare:index_daily:000688.SH",
+      "Tushare:income",
+      "Tushare:balancesheet",
+      "Tushare:cashflow",
+      "Tushare:fina_indicator",
+      "Tushare:daily_basic"
+    ],
+    "adjustment": "行情使用未复权收盘价，仅用于结构观察；财务按公告日截断"
+  },
+  "instrument": {
+    "ts_code": "000852.SZ",
+    "name": "石化机械",
+    "exchange": "SZSE",
+    "industry": "化工机械",
+    "status": "正常交易"
+  },
+  "market_context": {
+    "as_of": "2026-09-09",
+    "indices": {
+      "上证指数": {
+        "latest": 3951.5068,
+        "returns": {
+          "5d": 0.002567776788785725,
+          "20d": 0.0012242203260099949,
+          "60d": -0.03430806831959898,
+          "120d": -0.027437368452608357
+        },
+        "trade_date": "2026-09-09"
+      },
+      "沪深300": {
+        "latest": 4572.5995,
+        "returns": {
+          "5d": 0.005418610149671821,
+          "20d": -0.02522257644108561,
+          "60d": -0.06380382570673038,
+          "120d": -0.018404204045207262
+        },
+        "trade_date": "2026-09-09"
+      },
+      "中证500": {
+        "latest": 7768.1055,
+        "returns": {
+          "5d": 0.005029256977263863,
+          "20d": -0.03445540363833599,
+          "60d": -0.08696240572923786,
+          "120d": -0.04055147729598674
+        },
+        "trade_date": "2026-09-09"
+      },
+      "中证1000": {
+        "latest": 7648.798,
+        "returns": {
+          "5d": 0.008576502310682077,
+          "20d": -0.018594273989822496,
+          "60d": -0.1153780773170957,
+          "120d": -0.05530680626378881
+        },
+        "trade_date": "2026-09-09"
+      },
+      "创业板指": {
+        "latest": 3354.969,
+        "returns": {
+          "5d": 0.012899354733372226,
+          "20d": -0.0686032125573991,
+          "60d": -0.18230164642099145,
+          "120d": 0.0025711181365117852
+        },
+        "trade_date": "2026-09-09"
+      },
+      "科创50": {
+        "latest": 1580.0588,
+        "returns": {
+          "5d": -0.023205969695660245,
+          "20d": -0.0903472625537769,
+          "60d": -0.10143489819636264,
+          "120d": 0.15116273309085027
+        },
+        "trade_date": "2026-09-09"
+      }
+    },
+    "breadth": {
+      "advance_count": 1729,
+      "flat_count": 111,
+      "decline_count": 3369,
+      "limit_up_count": 48,
+      "limit_down_count": 7,
+      "strong_pool_count": 337,
+      "broken_limit_count": 27,
+      "pool_status": {
+        "zbgc": {
+          "status": "正式池",
+          "coverage": 1.0,
+          "source": "东方财富情绪池",
+          "cache_hit": false,
+          "cache_age_seconds": null
+        },
+        "qsgc": {
+          "status": "正式池",
+          "coverage": 1.0,
+          "source": "东方财富情绪池",
+          "cache_hit": false,
+          "cache_age_seconds": null
+        },
+        "dtgc": {
+          "status": "正式池",
+          "coverage": 1.0,
+          "source": "东方财富情绪池",
+          "cache_hit": false,
+          "cache_age_seconds": null
+        },
+        "ztgc": {
+          "status": "正式池",
+          "coverage": 1.0,
+          "source": "东方财富情绪池",
+          "cache_hit": false,
+          "cache_age_seconds": null
+        }
+      },
+      "turnover_amount": 18554.28,
+      "stock_count": 5557,
+      "priced_stock_count": 5557,
+      "uncovered_stock_count": 0,
+      "updated_at": "2026-09-09T20:11:17.863301",
+      "source_updated_at": "2026-09-09T20:11:17.858861",
+      "cache_hit": false,
+      "cache_age_seconds": null,
+      "is_stale": false,
+      "pass_return_pct": -0.64,
+      "pass_return_sample_count": 5164,
+      "pass_return_priced_count": 5209,
+      "pass_return_coverage": 0.9374,
+      "pass_return_status": "有效",
+      "pass_return_is_stale": false,
+      "pass_return_method_version": "market-pass-line-v1.0.0",
+      "pass_return_percentile": 50,
+      "pass_return_refresh_seconds": 30,
+      "pass_return_updated_at": "2026-09-09T20:11:17.858861",
+      "pass_return_extreme_excluded_count": 43,
+      "pass_return_no_trade_excluded_count": 2,
+      "previous_turnover_amount": 19601.44,
+      "previous_turnover_reference_at": "2026-09-08T20:09:26.882576",
+      "previous_turnover_reference_date": "2026-09-08",
+      "previous_turnover_delta": -1047.16
+    },
+    "risk_index": 50.84,
+    "opportunity_index": 41.06,
+    "market_stage": "底部筑底",
+    "profit_index": null,
+    "loss_index": null,
+    "influence_on_stock": "市场环境仅用于约束追涨和仓位，个股信号仍需行业与价格确认",
+    "evidence_layer": "已观察事实",
+    "source_note": "指数为Tushare日线；每项指数的交易日为数据时点，来源为Tushare:index_daily；赚钱/亏钱指数和风险/机遇指数仅在本地正式快照可用时展示，缺失不以零补齐",
+    "source_records": [
+      {
+        "source": "Tushare:index_daily:000001.SH",
+        "published_date": "2026-09-09",
+        "data_as_of": "2026-09-09",
+        "field": "上证指数"
+      },
+      {
+        "source": "Tushare:index_daily:000300.SH",
+        "published_date": "2026-09-09",
+        "data_as_of": "2026-09-09",
+        "field": "沪深300"
+      },
+      {
+        "source": "Tushare:index_daily:000905.SH",
+        "published_date": "2026-09-09",
+        "data_as_of": "2026-09-09",
+        "field": "中证500"
+      },
+      {
+        "source": "Tushare:index_daily:000852.SH",
+        "published_date": "2026-09-09",
+        "data_as_of": "2026-09-09",
+        "field": "中证1000"
+      },
+      {
+        "source": "Tushare:index_daily:399006.SZ",
+        "published_date": "2026-09-09",
+        "data_as_of": "2026-09-09",
+        "field": "创业板指"
+      },
+      {
+        "source": "Tushare:index_daily:000688.SH",
+        "published_date": "2026-09-09",
+        "data_as_of": "2026-09-09",
+        "field": "科创50"
+      }
+    ]
+  },
+  "sector_context": {
+    "industry_name": "化工机械",
+    "role": "精确行业主线/分支/补涨/后排：数据不足；代理板块仅作当前日结构观察",
+    "relative_strength": {
+      "market_excess": {
+        "5d": -0.009979752026768707,
+        "20d": 0.16791405025487727,
+        "60d": 0.14115820992504224,
+        "120d": -0.16393401083066228,
+        "250d": -0.2365756328007822
+      },
+      "industry_excess": {
+        "5d": null,
+        "20d": null,
+        "60d": null,
+        "120d": null,
+        "250d": null
+      },
+      "industry_proxy_excess": {
+        "5d": null,
+        "20d": null,
+        "60d": null,
+        "120d": null,
+        "250d": null
+      },
+      "industry_name": "化工机械",
+      "industry_benchmark_available": false,
+      "industry_proxy_available": false
+    },
+    "diffusion": "数据不足，未取得精确行业成员上涨比例",
+    "capital_change": {
+      "category": "industry",
+      "code": "BK0910",
+      "name": "专用设备",
+      "change_pct": -0.0064,
+      "main_net_inflow": 212767872.0,
+      "main_net_inflow_pct": 0.0062,
+      "super_large_net_inflow": 195711104.0,
+      "super_large_net_inflow_pct": 0.005699999999999999,
+      "large_net_inflow": 17056768.0,
+      "large_net_inflow_pct": 0.0005,
+      "medium_net_inflow": -301888512.0,
+      "medium_net_inflow_pct": -0.0088,
+      "small_net_inflow": 41433856.0,
+      "small_net_inflow_pct": 0.0012,
+      "leading_stock": "高澜股份",
+      "leading_stock_code": "300499",
+      "source_updated_at": "2026-09-09T14:57:57",
+      "data_as_of": "2026-09-09",
+      "published_date": "2026-09-09",
+      "level": "B（东方财富公开资金流，非公司公告）",
+      "unit_note": "东方财富原始涨跌幅/资金流占比为百分点；报告已换算为比例后展示"
+    },
+    "sustainability": "数据不足，代理板块仅有当前资金流/历史价格序列时才可观察持续性",
+    "industry_proxy": {
+      "category": "industry",
+      "code": "BK0910",
+      "name": "专用设备",
+      "change_pct": -0.0064,
+      "main_net_inflow": 212767872.0,
+      "main_net_inflow_pct": 0.0062,
+      "super_large_net_inflow": 195711104.0,
+      "super_large_net_inflow_pct": 0.005699999999999999,
+      "large_net_inflow": 17056768.0,
+      "large_net_inflow_pct": 0.0005,
+      "medium_net_inflow": -301888512.0,
+      "medium_net_inflow_pct": -0.0088,
+      "small_net_inflow": 41433856.0,
+      "small_net_inflow_pct": 0.0012,
+      "leading_stock": "高澜股份",
+      "leading_stock_code": "300499",
+      "source_updated_at": "2026-09-09T14:57:57",
+      "data_as_of": "2026-09-09",
+      "published_date": "2026-09-09",
+      "level": "B（东方财富公开资金流，非公司公告）",
+      "unit_note": "东方财富原始涨跌幅/资金流占比为百分点；报告已换算为比例后展示"
+    },
+    "industry_proxy_note": "股票基本资料行业为‘化工机械’，未取得同名指数序列；采用‘专用设备’作为最近可观测板块代理，仅用于当前日涨跌与资金流观察。",
+    "source_note": "精确行业基准优先；若缺失，代理板块不替代精确行业超额收益。"
+  },
+  "business": {
+    "main_business": "综合能源装备研发、制造和专业技术服务；业务覆盖油气开采高端装备、油气集输、加氢制氢装备及油气机械设备检测，形成油气装备为核心、新兴产业和服务业务为增长极的‘一体两极’布局。",
+    "products": [
+      {
+        "name": "石油机械设备",
+        "revenue": 1773473338.87,
+        "revenue_share": 0.6157906103378091,
+        "cost": 1518946915.54,
+        "gross_margin": 0.1435,
+        "yoy": -0.0972
+      },
+      {
+        "name": "钻头及钻具",
+        "revenue": 350854702.96,
+        "revenue_share": 0.12182479823084971,
+        "cost": 259009720.79,
+        "gross_margin": 0.2619,
+        "yoy": 0.0082
+      },
+      {
+        "name": "油气钢管",
+        "revenue": 648194074.55,
+        "revenue_share": 0.22506784626309775,
+        "cost": 637384492.75,
+        "gross_margin": 0.0167,
+        "yoy": 0.0831
+      },
+      {
+        "name": "氢能装备",
+        "revenue": 28082094.3,
+        "revenue_share": 0.00975074708457656,
+        "cost": 27880578.29,
+        "gross_margin": 0.0072,
+        "yoy": -0.4413
+      },
+      {
+        "name": "其他",
+        "revenue": 79389912.48,
+        "revenue_share": 0.027565998083666728,
+        "cost": 45008398.87,
+        "gross_margin": 0.4335,
+        "yoy": 0.0869
+      }
+    ],
+    "product_denominator": "主营业务分产品收入合计 2,879,994,123.16 元；收入占比=各产品收入/该主营业务分产品合计，不是占合并营业收入。",
+    "regions": [
+      {
+        "name": "境内",
+        "revenue": 2080426851.71,
+        "revenue_share": 0.744,
+        "cost": 1786698981.77
+      },
+      {
+        "name": "境外",
+        "revenue": 799567271.45,
+        "revenue_share": 0.256,
+        "cost": 701531124.47
+      }
+    ],
+    "customer_structure": "2025年年报披露关联方收入31.33亿元、非关联方收入40.70亿元；前五大客户销售额44.56亿元，占营业收入61.85%。客户集中度和关联交易均需持续跟踪。",
+    "orders": "2026年半年度报告期末已签订但尚未履行或尚未履行完毕的履约义务为57.89亿元，其中预计2026年下半年确认44.65亿元、2027年确认8.41亿元、2028年及以后确认4.83亿元。报告期新增物探装备订货1759万元、水下井口合同总额7144万元、LNG加气设备34台套订单5544万元。",
+    "competitive_position": "公司年报自述为国内研发实力领先、产品门类齐全的综合能源装备企业；已形成‘四超’核心技术并出口43个国家和地区。该结论属于公司披露，不等同于独立市场份额排名。",
+    "evidence": [
+      {
+        "source": "石化机械2026年半年度报告",
+        "published_date": "2026-08-28",
+        "data_as_of": "2026-06-30",
+        "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12559829&stockid=000852",
+        "level": "A（公司定期报告）"
+      },
+      {
+        "source": "石化机械2025年年度报告摘要",
+        "published_date": "2026-04-24",
+        "data_as_of": "2025-12-31",
+        "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12173755&stockid=000852",
+        "level": "A（公司定期报告）"
+      }
+    ]
+  },
+  "financial": {
+    "latest_period": "2026-06-30",
+    "announcement_date": "2026-08-28",
+    "revenue": 3122895035.88,
+    "net_profit": -6410413.95,
+    "operating_cash_flow": -699090408.17,
+    "operating_cost": 2713483137.92,
+    "equity_at_period_end": 3148215721.05,
+    "current_liabilities": 6801004007.15,
+    "gross_margin": 13.11,
+    "net_margin": 0.0329,
+    "roe": -0.2042,
+    "debt_to_assets": 69.2143,
+    "ocf_to_profit": -3376.005,
+    "rd_expense": 88414756.16,
+    "accounts_receivable": 3078589585.47,
+    "inventory": 3979134359.08,
+    "contract_liabilities": 251491582.13,
+    "goodwill": null,
+    "source_rows": {
+      "income": {
+        "ts_code": "000852.SZ",
+        "ann_date": "20260828",
+        "end_date": "20260630",
+        "revenue": 3122895035.88,
+        "oper_cost": 2713483137.92,
+        "n_income_attr_p": -6410413.95,
+        "total_profit": 20326097.45,
+        "operate_profit": 20707623.59
+      },
+      "balancesheet": {
+        "ts_code": "000852.SZ",
+        "ann_date": "20260828",
+        "end_date": "20260630",
+        "total_assets": 10787860789.18,
+        "total_liab": 7466740586.66,
+        "total_hldr_eqy_exc_min_int": 3148215721.05,
+        "total_cur_liab": 6801004007.15,
+        "accounts_receiv": 3078589585.47,
+        "inventories": 3979134359.08,
+        "goodwill": null,
+        "contract_liab": 251491582.13
+      },
+      "cashflow": {
+        "ts_code": "000852.SZ",
+        "ann_date": "20260828",
+        "end_date": "20260630",
+        "n_cashflow_act": -699090408.17
+      },
+      "fina_indicator": {
+        "ts_code": "000852.SZ",
+        "ann_date": "20260828",
+        "end_date": "20260630",
+        "grossprofit_margin": 13.11,
+        "netprofit_margin": 0.0329,
+        "roe": -0.2042,
+        "debt_to_assets": 69.2143,
+        "ocf_to_profit": -3376.005,
+        "rd_exp": 88414756.16
+      }
+    },
+    "history": [
+      {
+        "period": "2023-09-30",
+        "announcement_date": "2023-10-18",
+        "revenue": 6126671188.72,
+        "operating_cost": 5227601084.18,
+        "net_profit": 87856733.64,
+        "operating_cash_flow": null,
+        "reported_gross_margin": null,
+        "reported_net_margin": null,
+        "reported_roe": null,
+        "revenue_growth": null,
+        "gross_margin_calculated": 0.14674691636713022,
+        "net_margin_calculated": 0.01434004387272418,
+        "ocf_to_revenue_calculated": null
+      },
+      {
+        "period": "2023-12-31",
+        "announcement_date": "2024-04-26",
+        "revenue": 8398011729.95,
+        "operating_cost": 7062861678.73,
+        "net_profit": 91960066.76,
+        "operating_cash_flow": null,
+        "reported_gross_margin": 15.8984,
+        "reported_net_margin": 1.295,
+        "reported_roe": 3.1257,
+        "revenue_growth": null,
+        "gross_margin_calculated": 0.1589840660091516,
+        "net_margin_calculated": 0.010950218899080714,
+        "ocf_to_revenue_calculated": null
+      },
+      {
+        "period": "2024-03-31",
+        "announcement_date": "2024-04-26",
+        "revenue": 1672329885.95,
+        "operating_cost": 1430669422.28,
+        "net_profit": 25305398.79,
+        "operating_cash_flow": null,
+        "reported_gross_margin": 14.4505,
+        "reported_net_margin": 1.8517,
+        "reported_roe": 0.8427,
+        "revenue_growth": null,
+        "gross_margin_calculated": 0.1445052592196665,
+        "net_margin_calculated": 0.015131822377033444,
+        "ocf_to_revenue_calculated": null
+      },
+      {
+        "period": "2024-06-30",
+        "announcement_date": "2024-08-08",
+        "revenue": 3885734355.29,
+        "operating_cost": 3305605985.62,
+        "net_profit": 65690388.36,
+        "operating_cash_flow": null,
+        "reported_gross_margin": 14.9297,
+        "reported_net_margin": 2.0224,
+        "reported_roe": 2.1716,
+        "revenue_growth": null,
+        "gross_margin_calculated": 0.14929697108095386,
+        "net_margin_calculated": 0.016905527335024782,
+        "ocf_to_revenue_calculated": null
+      },
+      {
+        "period": "2024-09-30",
+        "announcement_date": "2024-10-23",
+        "revenue": 5643816267.23,
+        "operating_cost": 4763110458.68,
+        "net_profit": 84505316.35,
+        "operating_cash_flow": null,
+        "reported_gross_margin": 15.6048,
+        "reported_net_margin": 1.8464,
+        "reported_roe": 2.7825,
+        "revenue_growth": -0.07881195295399557,
+        "gross_margin_calculated": 0.15604792339957796,
+        "net_margin_calculated": 0.014973080686674344,
+        "ocf_to_revenue_calculated": null
+      },
+      {
+        "period": "2024-12-31",
+        "announcement_date": "2025-04-24",
+        "revenue": 8036797787.29,
+        "operating_cost": 6716097345.42,
+        "net_profit": 96875788.73,
+        "operating_cash_flow": -390807975.7,
+        "reported_gross_margin": 16.4332,
+        "reported_net_margin": 1.518,
+        "reported_roe": 3.1844,
+        "revenue_growth": -0.04301184069221953,
+        "gross_margin_calculated": 0.16433167498112933,
+        "net_margin_calculated": 0.012054028394643288,
+        "ocf_to_revenue_calculated": -0.048627324718565554
+      },
+      {
+        "period": "2025-03-31",
+        "announcement_date": "2025-04-24",
+        "revenue": 1540729225.13,
+        "operating_cost": 1363529123.63,
+        "net_profit": 5846095.7,
+        "operating_cash_flow": -231133993.86,
+        "reported_gross_margin": 11.5011,
+        "reported_net_margin": 0.5981,
+        "reported_roe": 0.1886,
+        "revenue_growth": -0.07869300305258942,
+        "gross_margin_calculated": 0.11501054085934448,
+        "net_margin_calculated": 0.0037943693185327433,
+        "ocf_to_revenue_calculated": -0.15001597301465994
+      },
+      {
+        "period": "2025-06-30",
+        "announcement_date": "2025-08-21",
+        "revenue": 3475780982.37,
+        "operating_cost": 3076790840.09,
+        "net_profit": 28028597.77,
+        "operating_cash_flow": -172441559.99,
+        "reported_gross_margin": 11.4792,
+        "reported_net_margin": 1.0253,
+        "reported_roe": 0.8966,
+        "revenue_growth": -0.10550216135127555,
+        "gross_margin_calculated": 0.11479150852823405,
+        "net_margin_calculated": 0.008063971208821215,
+        "ocf_to_revenue_calculated": -0.04961232047262622
+      },
+      {
+        "period": "2025-09-30",
+        "announcement_date": "2025-10-23",
+        "revenue": 4818917351.39,
+        "operating_cost": 4219150700.98,
+        "net_profit": 6885622.87,
+        "operating_cash_flow": 183224769.77,
+        "reported_gross_margin": 12.4461,
+        "reported_net_margin": 0.3907,
+        "reported_roe": 0.2209,
+        "revenue_growth": -0.14615977501423194,
+        "gross_margin_calculated": 0.12446087091263347,
+        "net_margin_calculated": 0.0014288734103343494,
+        "ocf_to_revenue_calculated": 0.03802197805221736
+      },
+      {
+        "period": "2025-12-31",
+        "announcement_date": "2026-04-24",
+        "revenue": 7203677806.46,
+        "operating_cost": 6188637691.87,
+        "net_profit": 10858163.44,
+        "operating_cash_flow": 591141237.03,
+        "reported_gross_margin": 14.0906,
+        "reported_net_margin": 0.4274,
+        "reported_roe": 0.3487,
+        "revenue_growth": -0.10366317566774652,
+        "gross_margin_calculated": 0.14090581809194025,
+        "net_margin_calculated": 0.0015073083127430807,
+        "ocf_to_revenue_calculated": 0.08206103228268839
+      },
+      {
+        "period": "2026-03-31",
+        "announcement_date": "2026-04-24",
+        "revenue": 1327478101.38,
+        "operating_cost": 1158642653.11,
+        "net_profit": -6398143.27,
+        "operating_cash_flow": -557081578.81,
+        "reported_gross_margin": 12.7185,
+        "reported_net_margin": -0.2029,
+        "reported_roe": -0.2045,
+        "revenue_growth": -0.13840921576080756,
+        "gross_margin_calculated": 0.12718510994229193,
+        "net_margin_calculated": -0.004819773119683641,
+        "ocf_to_revenue_calculated": -0.4196540630168417
+      },
+      {
+        "period": "2026-06-30",
+        "announcement_date": "2026-08-28",
+        "revenue": 3122895035.88,
+        "operating_cost": 2713483137.92,
+        "net_profit": -6410413.95,
+        "operating_cash_flow": -699090408.17,
+        "reported_gross_margin": 13.11,
+        "reported_net_margin": 0.0329,
+        "reported_roe": -0.2042,
+        "revenue_growth": -0.10152709514204794,
+        "gross_margin_calculated": 0.1311001148793437,
+        "net_margin_calculated": -0.002052715149356152,
+        "ocf_to_revenue_calculated": -0.22385971995149154,
+        "roe_calculated": -0.0020362054312663123
+      }
+    ],
+    "calculated": {
+      "revenue_growth": -0.10152709514204794,
+      "gross_margin_calculated": 0.1311001148793437,
+      "net_margin_calculated": -0.002052715149356152,
+      "ocf_to_revenue_calculated": -0.22385971995149154,
+      "roe_calculated": -0.0020362054312663123
+    },
+    "roe_calculation_method": "简化ROE=当期归母净利润/期末归母权益；平均权益字段缺失时不等同完整年度ROE",
+    "source": "Tushare:income、balancesheet、cashflow、fina_indicator",
+    "display": {
+      "最新报告期": "2026-06-30",
+      "公告日期": "2026-08-28",
+      "营业收入": 3122895035.88,
+      "归母净利润": -6410413.95,
+      "经营现金流": -699090408.17,
+      "重算营收增速": -0.10152709514204794,
+      "重算毛利率": 0.1311001148793437,
+      "重算净利率": -0.002052715149356152,
+      "重算ROE": -0.0020362054312663123,
+      "重算经营现金流/营收": -0.22385971995149154,
+      "供应商毛利率": "13.1100%（原始字段按百分点解释）",
+      "供应商净利率": "0.0329（原始值；单位未知/不可用，不参与比较或估值）",
+      "供应商ROE": "-0.2042%（原始字段按百分点解释）",
+      "重算说明": "重算使用同一报告期报表金额；供应商净利率仅保留原始值，单位未知/不可用，不参与比较、估值或固定投资门槛。"
+    },
+    "calculated_display_note": "以下指标均由报表金额重算；收入、利润和经营现金流的图表采用首个有效点标准化，不共用原始金额坐标轴。"
+  },
+  "valuation": {
+    "市盈率TTM": "N/M",
+    "市净率": 1.8307,
+    "市销率": null,
+    "企业价值倍数": null,
+    "经营现金流/净利润": "N/M",
+    "估值口径": "净利润为负或接近零，市盈率和经营现金流/净利润倍数均标记为 N/M；市净率仅作资产口径辅助证据。",
+    "数据时点": "2026-09-09",
+    "来源": "Tushare:daily_basic"
+  },
+  "price_behavior": {
+    "latest_close": 6.03,
+    "returns": {
+      "5d": -0.004950495049504844,
+      "20d": 0.13345864661654128,
+      "60d": 0.05419580419580439,
+      "120d": -0.20448548812664902,
+      "250d": -0.12861271676300579
+    },
+    "drawdowns": {
+      "20d": -0.10880829015544036,
+      "60d": -0.13035714285714284,
+      "120d": -0.34543010752688175,
+      "250d": -0.47858672376873657
+    },
+    "price_position": {
+      "20": 0.9666666666666673,
+      "60": 0.9747899159663871,
+      "120": 0.45136186770428016,
+      "250": 0.25950782997762867
+    },
+    "ranges": {
+      "20": {
+        "low": 5.16,
+        "high": 6.06,
+        "return_pct": 0.13345864661654128
+      },
+      "60": {
+        "low": 4.87,
+        "high": 6.06,
+        "return_pct": 0.05419580419580439
+      },
+      "120": {
+        "low": 4.87,
+        "high": 7.44,
+        "return_pct": -0.20448548812664902
+      },
+      "250": {
+        "low": 4.87,
+        "high": 9.34,
+        "return_pct": -0.12861271676300579
+      }
+    },
+    "log_trend_60d": {
+      "slope_per_day": 0.0017879023117740903,
+      "residual_volatility": 0.03945542179292663
+    },
+    "log_trend_250d": {
+      "slope_per_day": -0.001411818791672694,
+      "residual_volatility": 0.12157545989599201
+    },
+    "structure": {
+      "high_low_state": "高低点未同步抬高",
+      "trend_days": 4,
+      "interruptions_120d": 59,
+      "rising_days_120d": 55
+    },
+    "volume_ratio_5_to_20": 1.7955173594377987,
+    "close_location": 0.8260869565217392,
+    "latest_change_pct": 0.0,
+    "latest_amount": 355579063.46999997,
+    "latest_turnover_rate": null
+  },
+  "capital_liquidity": {
+    "volume_amount": {
+      "latest_amount": 355579063.46999997,
+      "volume_ratio_5_to_20": 1.7955173594377987,
+      "turnover_rate": null
+    },
+    "price_volume_relation": "放量承压",
+    "stock_capital_flow": {
+      "rank": 5287,
+      "code": "000852",
+      "name": "石化机械",
+      "target": "石化机械",
+      "latest": 6.03,
+      "change_pct": 0.0,
+      "main_net_inflow": -53143248.0,
+      "main_net_inflow_pct": -0.1495,
+      "super_large_net_inflow": -27897637.0,
+      "super_large_net_inflow_pct": -0.0785,
+      "large_net_inflow": -25245611.0,
+      "large_net_inflow_pct": -0.071,
+      "medium_net_inflow": -4480491.0,
+      "medium_net_inflow_pct": -0.0126,
+      "small_net_inflow": 57623740.0,
+      "small_net_inflow_pct": 0.16210000000000002,
+      "amount": null,
+      "source_updated_at": "2026-09-09T15:34:12",
+      "updated_at": "2026-09-09T15:34:12",
+      "data_as_of": "2026-09-09",
+      "published_date": "2026-09-09",
+      "level": "B（东方财富公开资金流，非公司公告）",
+      "unit_note": "东方财富原始涨跌幅/资金流占比为百分点；报告已换算为比例后展示"
+    },
+    "industry_capital_flow": {
+      "category": "industry",
+      "code": "BK0910",
+      "name": "专用设备",
+      "change_pct": -0.0064,
+      "main_net_inflow": 212767872.0,
+      "main_net_inflow_pct": 0.0062,
+      "super_large_net_inflow": 195711104.0,
+      "super_large_net_inflow_pct": 0.005699999999999999,
+      "large_net_inflow": 17056768.0,
+      "large_net_inflow_pct": 0.0005,
+      "medium_net_inflow": -301888512.0,
+      "medium_net_inflow_pct": -0.0088,
+      "small_net_inflow": 41433856.0,
+      "small_net_inflow_pct": 0.0012,
+      "leading_stock": "高澜股份",
+      "leading_stock_code": "300499",
+      "source_updated_at": "2026-09-09T14:57:57",
+      "data_as_of": "2026-09-09",
+      "published_date": "2026-09-09",
+      "level": "B（东方财富公开资金流，非公司公告）",
+      "unit_note": "东方财富原始涨跌幅/资金流占比为百分点；报告已换算为比例后展示"
+    },
+    "industry_proxy_note": "股票基本资料行业为‘化工机械’，未取得同名指数序列；采用‘专用设备’作为最近可观测板块代理，仅用于当前日涨跌与资金流观察。",
+    "divergence": "资金流可用，但行业精确映射与历史序列仍需复核",
+    "source_records": [
+      {
+        "source": "东方财富资金流",
+        "published_date": "2026-09-09",
+        "data_as_of": "2026-09-09",
+        "level": "B（东方财富公开资金流，非公司公告）",
+        "field": "个股资金流"
+      },
+      {
+        "source": "东方财富行业板块资金流缓存 | 东方财富概念板块资金流缓存",
+        "published_date": "2026-09-09",
+        "data_as_of": "2026-09-09",
+        "level": "B（东方财富公开资金流，非公司公告）",
+        "field": "行业板块资金流"
+      }
+    ]
+  },
+  "events": [],
+  "oil_context": {
+    "as_of": "2026-09-09",
+    "facts": [
+      {
+        "topic": "Brent",
+        "value": "约100.29美元/桶（盘中曾上破100美元）",
+        "trend": "阶段上行，单日快速上涨",
+        "published_date": "2026-09-09",
+        "data_as_of": "2026-09-09",
+        "source": "Associated Press",
+        "url": "https://apnews.com/article/7538e6386a819bcdc2547d530ec3472e",
+        "level": "B"
+      },
+      {
+        "topic": "WTI",
+        "value": "约94.77美元/桶",
+        "trend": "阶段上行",
+        "published_date": "2026-09-09",
+        "data_as_of": "2026-09-09",
+        "source": "Associated Press",
+        "url": "https://apnews.com/article/7538e6386a819bcdc2547d530ec3472e",
+        "level": "B"
+      },
+      {
+        "topic": "OPEC+产量安排",
+        "value": "七国会议决定维持2026年9月的必需产量安排，用于2026年10月；具体配额以公告表格为准",
+        "trend": "供给端未因本次会议进一步快速增产",
+        "published_date": "2026-09-06",
+        "data_as_of": "2026-09-06",
+        "source": "OPEC",
+        "url": "https://www.opec.org/pr-detail/613-6-september-2026.html",
+        "level": "A"
+      },
+      {
+        "topic": "地缘政治与供应链",
+        "value": "中东冲突、设施/船运风险推升运输和保险不确定性；油价上涨不等于设备订单立即增加",
+        "trend": "供应链风险上升",
+        "published_date": "2026-09-09",
+        "data_as_of": "2026-09-09",
+        "source": "Associated Press / ICIS",
+        "url": "https://www.icis.com/explore/resources/news/2026/09/09/11232511/oil-jumps-amid-fresh-us-iran-strikes-in-mideast-brent-crude-at-above-99-bbl/",
+        "level": "B"
+      },
+      {
+        "topic": "中国石油勘探开发资本开支",
+        "value": "2026年油气和新能源资本性支出预计2208亿元",
+        "trend": "维持较高投入，需继续核对实际执行和设备招标",
+        "published_date": "2026-03-20",
+        "data_as_of": "2025-12-31/2026计划",
+        "source": "中国石油2025年年报",
+        "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12034549&stockid=601857",
+        "level": "A"
+      },
+      {
+        "topic": "中国石化勘探开发资本开支",
+        "value": "2026年计划勘探及开发资本支出723亿元；总资本支出1316亿至1486亿元",
+        "trend": "上游资本开支计划明确，仍需拆解到招标和供应商订单",
+        "published_date": "2026-03-20",
+        "data_as_of": "2026计划",
+        "source": "中国石化2025年度报告摘要",
+        "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12009908&stockid=600028",
+        "level": "A"
+      }
+    ],
+    "transmission": [
+      "油价上涨→油企预算：通常先影响预算重估、项目经济性和资本开支优先级，时间尺度为数周至数月。",
+      "油企预算→设备招标：经过立项、技术方案、招标和供应商认证，通常滞后数月，且受油价持续性、库存和现金流约束。",
+      "设备招标→石化机械收入：合同签订、生产交付、验收和收入确认继续滞后，可能跨季度至年度；本次油价上涨尚不能单独证明已传导至石化机械订单。"
+    ],
+    "conclusion": "油价是行业景气的外部催化，但截至报告时点没有将油价、资本开支计划与石化机械新增订单逐笔匹配的证据，因此‘油价上涨已传导至公司订单’暂判为未证实。",
+    "order_linkage": {
+      "oil_company": "中国石油、中国石化资本开支计划已披露，但未与本公司订单逐笔对应",
+      "bid_projects": "公司披露物探装备、 水下井口、LNG加气设备等订单金额，未证明由本轮油价变动触发",
+      "delivery_timing": "期末履约义务按2026年下半年、2027年及以后分期确认，具体收入仍受交付/验收影响",
+      "revenue_recognition_basis": "以合同履约、交付/验收和客户确认等收入准则条件为依据；本报告未取得逐合同收入确认底稿",
+      "status": "油价上涨已传导至订单：未证实"
+    }
+  },
+  "risk": [
+    {
+      "type": "市场风险",
+      "evidence": "底部筑底",
+      "impact_horizon": "短线至波段",
+      "invalidation": "主要指数和市场宽度同步改善"
+    },
+    {
+      "type": "行业退潮风险",
+      "evidence": "行业基准序列缺失，无法确认行业扩散和持续性",
+      "impact_horizon": "短线至波段",
+      "invalidation": "行业基准、上涨比例、成交占比和资金方向同时可核验"
+    },
+    {
+      "type": "财务和现金流风险",
+      "evidence": "最新净利润/经营现金流及其重算指标，详见校验表",
+      "impact_horizon": "波段至趋势",
+      "invalidation": "后续公告显示利润和经营现金流连续改善"
+    },
+    {
+      "type": "客户集中与履约风险",
+      "evidence": "2025年年报披露关联方收入31.33亿元、非关联方收入40.70亿元；前五大客户销售额44.56亿元，占营业收入61.85%。客户集中度和关联交易均需持续跟踪。",
+      "impact_horizon": "波段至趋势",
+      "invalidation": "前五大客户占比下降且履约义务按计划确认"
+    }
+  ],
+  "decision": {
+    "phase": "multi_period",
+    "phase_label": "短线：短线走弱；中线：中期修复；长线：长期下降趋势",
+    "periods": {
+      "short": {
+        "label": "短线走弱",
+        "basis": "近5个交易日收盘收益为 -0.50%。",
+        "return": -0.004950495049504844
+      },
+      "mid": {
+        "label": "中期修复",
+        "basis": "近20个交易日收盘收益为 13.35%；120日位置为 45.14%。",
+        "return": 0.13345864661654128
+      },
+      "long": {
+        "label": "长期下降趋势",
+        "basis": "近250个交易日收盘收益为 -12.86%；250日对数趋势斜率为 -0.14%/日。",
+        "return": -0.12861271676300579
+      }
+    },
+    "status": "结论暂停（指标矛盾）",
+    "reason": "先完成数据校验，再按短线、中线、长线分别判断；整体结论受覆盖率和矛盾门槛约束。",
+    "primary_action": "观察，不输出无条件交易命令",
+    "confidence": "低",
+    "final_answers": {
+      "基本面": "不确定",
+      "油价传导订单": "未证实",
+      "交易属性": "等待观察",
+      "证伪数据": "后续半年报/季报利润与经营现金流、订单/履约义务确认、行业相对强弱、设备招标和油企资本开支执行"
+    }
+  },
+  "investment_policy": {
+    "scope": "双轨：中短线波段/趋势跟踪为主，固定投资仅作条件化观察；精确行业相对强弱基准补齐且覆盖率达到70%以上前，不得启动或加投。",
+    "target_horizon": "交易：1-10个交易日、2-8周、1-6个月；固定投资复核：6-12个月",
+    "frequency": "固定投资每月仅一次，在正式财务/订单数据更新后复核；不因盘中波动临时加投。",
+    "plan_amount_formula": "计划总资金由用户预先设定为T；单次金额=min(T×5%，可用现金×5%)；未通过门槛时计划投入=0。",
+    "initial_position": "启动前仓位0%；即使门槛通过，首期不超过T×5%，累计不超过T×20%；连续两次正式复核通过后才可提升上限。",
+    "execution_window": "每月第一个A股交易日收盘后复核，在下一交易日开盘后至收盘前分批执行；不在盘中临时触发。",
+    "single_contribution_cap": "单次投入不超过计划总资金5%；数据门槛未通过时累计仓位上限20%。",
+    "valuation_range": "历史估值分位数据缺失，当前不设数值估值阈值；PE与经营现金流/净利润为N/M，PB仅记录当前观测值，不作为启动或加投依据。",
+    "add_conditions": "精确行业相对强弱基准已补齐且覆盖率达到70%以上；数据校验无矛盾；最近两期归母净利润与经营现金流均为正；订单/履约义务未恶化。此前不得启动或加投。",
+    "pause_conditions": "收盘价较固定投资平均成本回撤达到12%；或连续两期利润与经营现金流同时恶化；或行业/订单数据失真。",
+    "exit_conditions": "固定投资风险复核线为平均成本回撤15%；或主营竞争地位、重大合同履约、监管/退市风险出现结构性破坏。执行前需重新核对公告，不构成自动卖出指令。",
+    "max_drawdown_tolerance": "15%硬风险上限；12%触发暂停新增投入。默认值需结合个人资金承受能力校准。",
+    "holder_branch": "已持有者：达到12%回撤暂停新增并复核；达到15%触发风险退出复核；不因单一油价新闻加仓。",
+    "non_holder_branch": "未持有者：精确行业基准、净利率口径、最近两期利润/现金流和订单链路均通过后才可启动；否则仓位0%。",
+    "pause_action": "达到12%后暂停全部新增，记录回撤并在下一次正式财务/订单数据发布后复核。",
+    "exit_action": "达到15%后停止新增并执行退出复核；若同时出现基本面或订单结构性破坏，按个人账户纪律减仓或退出。",
+    "current_status": "当前精确行业基准未补齐且财务校验有矛盾，计划金额=0，仓位=0%。"
+  },
+  "scenarios": [
+    {
+      "情景": "强势情景",
+      "触发": "收盘价达到或超过 6.09 元",
+      "确认": "连续2个交易日收盘站稳触发价，成交额不低于近20日均值，且行业相对收益序列恢复可核验",
+      "目标观察区": "前高上方形成的新平台，不预设无证据目标价",
+      "失效": "收盘跌破 5.16 元或突破后2个交易日内收盘跌回区间",
+      "动作": "数据不足或校验未通过，仅观察，不输出买入、加仓或持仓结论",
+      "观察周期": "5-10个交易日",
+      "最大风险": "假突破与高位放量回落"
+    },
+    {
+      "情景": "基准情景",
+      "触发": "价格维持20日区间",
+      "确认": "短线涨幅逐步消化，成交额回落而价格不破区间中下部，财务与订单数据没有继续恶化",
+      "目标观察区": "20日区间 5.16-6.06 元",
+      "失效": "收盘跌破 5.16 元",
+      "动作": "观察，等待行业相对强弱和现金流同时改善",
+      "观察周期": "2-8周",
+      "最大风险": "基本面弱于价格表现导致修复失败"
+    },
+    {
+      "情景": "弱势情景",
+      "触发": "收盘跌破 5.16 元或新增订单/履约义务明显低于预期",
+      "确认": "反抽不能收回破位位，且行业和市场同步转弱",
+      "目标观察区": "下一历史支撑结构，需新数据确认",
+      "失效": "重新收回破位位并连续2日确认",
+      "动作": "降低风险，模型重置",
+      "观察周期": "5-20个交易日",
+      "最大风险": "下跌趋势延续与流动性恶化"
+    }
+  ],
+  "holder_action": [
+    {
+      "对象": "持有者",
+      "周期": "短线/波段",
+      "触发": "收盘跌破 5.16 元",
+      "确认": "破位后不能在2个交易日内收回，或财务矛盾未解决",
+      "失效": "重新收回破位位且校验通过",
+      "最大风险": "数据缺口和盈利/现金流恶化",
+      "观察期限": "5-20个交易日",
+      "结论": "降低风险；在数据校验完成前不扩大暴露。"
+    }
+  ],
+  "non_holder_action": [
+    {
+      "对象": "非持有者",
+      "周期": "短线/波段",
+      "触发": "收盘价达到或超过 6.09 元",
+      "确认": "连续2日站稳、量价有效、行业相对强弱可审计且核心财务矛盾消除",
+      "失效": "突破失败或行业确认缺失",
+      "最大风险": "追高后快速回撤",
+      "观察期限": "5-10个交易日",
+      "结论": "暂不参与，等待数据质量达标和结构确认。"
+    }
+  ],
+  "observed_facts": [
+    {
+      "事实": "最新收盘价为 6.03 元",
+      "来源": "Tushare:daily",
+      "发布日期": "2026-09-09",
+      "数据时点": "2026-09-09"
+    },
+    {
+      "事实": "综合能源装备研发、制造和专业技术服务；业务覆盖油气开采高端装备、油气集输、加氢制氢装备及油气机械设备检测，形成油气装备为核心、新兴产业和服务业务为增长极的‘一体两极’布局。",
+      "来源": "石化机械2026年半年度报告",
+      "发布日期": "2026-08-28",
+      "数据时点": "2026-06-30"
+    }
+  ],
+  "calculation_results": {
+    "financial": {
+      "revenue_growth": -0.10152709514204794,
+      "gross_margin_calculated": 0.1311001148793437,
+      "net_margin_calculated": -0.002052715149356152,
+      "ocf_to_revenue_calculated": -0.22385971995149154,
+      "roe_calculated": -0.0020362054312663123
+    },
+    "period_stages": {
+      "short": {
+        "label": "短线走弱",
+        "basis": "近5个交易日收盘收益为 -0.50%。",
+        "return": -0.004950495049504844
+      },
+      "mid": {
+        "label": "中期修复",
+        "basis": "近20个交易日收盘收益为 13.35%；120日位置为 45.14%。",
+        "return": 0.13345864661654128
+      },
+      "long": {
+        "label": "长期下降趋势",
+        "basis": "近250个交易日收盘收益为 -12.86%；250日对数趋势斜率为 -0.14%/日。",
+        "return": -0.12861271676300579
+      }
+    },
+    "validation": {
+      "as_of": "2026-09-09",
+      "checks": [
+        {
+          "指标": "毛利率",
+          "公式": "报表金额重算；净利率=归母净利润/营业收入，毛利率=(营业收入-营业成本)/营业收入，ROE=归母净利润/期末归母权益",
+          "重算值": 0.1311001148793437,
+          "供应商披露值": 0.1311,
+          "供应商可比值": 0.1311,
+          "供应商原始值": "13.1100",
+          "单位状态": "已确认",
+          "单位说明": "Tushare返回为百分点，重算值为比例，披露值除以100后比较",
+          "状态": "可核对"
+        },
+        {
+          "指标": "净利率",
+          "公式": "报表金额重算；净利率=归母净利润/营业收入，毛利率=(营业收入-营业成本)/营业收入，ROE=归母净利润/期末归母权益",
+          "重算值": -0.002052715149356152,
+          "供应商披露值": null,
+          "供应商可比值": null,
+          "供应商原始值": "0.0329",
+          "单位状态": "未知/不可用",
+          "单位说明": "供应商原始值保留，但单位和口径无法由当前返回字段确认；不可转换为可比百分比",
+          "状态": "矛盾"
+        },
+        {
+          "指标": "ROE",
+          "公式": "报表金额重算；净利率=归母净利润/营业收入，毛利率=(营业收入-营业成本)/营业收入，ROE=归母净利润/期末归母权益",
+          "重算值": -0.0020362054312663123,
+          "供应商披露值": -0.002042,
+          "供应商可比值": -0.002042,
+          "供应商原始值": "-0.2042",
+          "单位状态": "已确认",
+          "单位说明": "Tushare返回为百分点，重算值为比例，披露值除以100后比较",
+          "状态": "可核对"
+        }
+      ],
+      "conflicts": [
+        {
+          "指标": "净利率",
+          "重算值": -0.002052715149356152,
+          "供应商披露值": null,
+          "供应商原始值": "0.0329",
+          "矛盾": "供应商净利率单位/口径无法确认，且不能与报表金额重算值建立可比关系",
+          "口径说明": "供应商原始值保留，但单位和口径无法由当前返回字段确认；不可转换为可比百分比",
+          "处理": "单位确认前不参与比较、估值或固定投资门槛；暂停整体结论"
+        }
+      ],
+      "has_conflict": true,
+      "required_fields": {
+        "日线": true,
+        "营收": true,
+        "净利润": true,
+        "经营现金流": true,
+        "行业相对强弱": false
+      },
+      "validation_status": "发现矛盾，结论暂停",
+      "method": "逐项将同一报告期的报表金额重算值与供应商指标统一到比例口径比较；缺失不补零，差异超过0.05个百分点或方向不一致即标记矛盾"
+    }
+  },
+  "analysis_derivations": [
+    {
+      "推导": "短线价格上涨不等于长期趋势反转",
+      "依据": "短线走弱；中期修复；长期下降趋势",
+      "置信度": "中"
+    },
+    {
+      "推导": "油价是行业景气的外部催化，但截至报告时点没有将油价、资本开支计划与石化机械新增订单逐笔匹配的证据，因此‘油价上涨已传导至公司订单’暂判为未证实。",
+      "依据": "油价、油企资本开支与公司订单未完成逐笔匹配",
+      "置信度": "低"
+    }
+  ],
+  "hypotheses_to_verify": [
+    "油价上涨可能提高油气设备资本开支意愿，但需要设备招标、合同金额和公司订单逐笔核验。",
+    "若2026年下半年履约义务按计划确认，收入可能改善，但利润率和经营现金流能否同步修复仍待验证。",
+    "尚不能把油价上涨直接归因于石化机械订单：需补充对应油企、招标项目、合同金额、交付时间和公司收入确认依据。"
+  ],
+  "validation": {
+    "as_of": "2026-09-09",
+    "checks": [
+      {
+        "指标": "毛利率",
+        "公式": "报表金额重算；净利率=归母净利润/营业收入，毛利率=(营业收入-营业成本)/营业收入，ROE=归母净利润/期末归母权益",
+        "重算值": 0.1311001148793437,
+        "供应商披露值": 0.1311,
+        "供应商可比值": 0.1311,
+        "供应商原始值": "13.1100",
+        "单位状态": "已确认",
+        "单位说明": "Tushare返回为百分点，重算值为比例，披露值除以100后比较",
+        "状态": "可核对"
+      },
+      {
+        "指标": "净利率",
+        "公式": "报表金额重算；净利率=归母净利润/营业收入，毛利率=(营业收入-营业成本)/营业收入，ROE=归母净利润/期末归母权益",
+        "重算值": -0.002052715149356152,
+        "供应商披露值": null,
+        "供应商可比值": null,
+        "供应商原始值": "0.0329",
+        "单位状态": "未知/不可用",
+        "单位说明": "供应商原始值保留，但单位和口径无法由当前返回字段确认；不可转换为可比百分比",
+        "状态": "矛盾"
+      },
+      {
+        "指标": "ROE",
+        "公式": "报表金额重算；净利率=归母净利润/营业收入，毛利率=(营业收入-营业成本)/营业收入，ROE=归母净利润/期末归母权益",
+        "重算值": -0.0020362054312663123,
+        "供应商披露值": -0.002042,
+        "供应商可比值": -0.002042,
+        "供应商原始值": "-0.2042",
+        "单位状态": "已确认",
+        "单位说明": "Tushare返回为百分点，重算值为比例，披露值除以100后比较",
+        "状态": "可核对"
+      }
+    ],
+    "conflicts": [
+      {
+        "指标": "净利率",
+        "重算值": -0.002052715149356152,
+        "供应商披露值": null,
+        "供应商原始值": "0.0329",
+        "矛盾": "供应商净利率单位/口径无法确认，且不能与报表金额重算值建立可比关系",
+        "口径说明": "供应商原始值保留，但单位和口径无法由当前返回字段确认；不可转换为可比百分比",
+        "处理": "单位确认前不参与比较、估值或固定投资门槛；暂停整体结论"
+      }
+    ],
+    "has_conflict": true,
+    "required_fields": {
+      "日线": true,
+      "营收": true,
+      "净利润": true,
+      "经营现金流": true,
+      "行业相对强弱": false
+    },
+    "validation_status": "发现矛盾，结论暂停",
+    "method": "逐项将同一报告期的报表金额重算值与供应商指标统一到比例口径比较；缺失不补零，差异超过0.05个百分点或方向不一致即标记矛盾"
+  },
+  "data_quality": {
+    "state": "结论暂停（指标矛盾）",
+    "coverage": {
+      "市场环境": 1.0,
+      "价格行为": 1.0,
+      "财务质量": 1.0,
+      "行业相对强弱": 0.0,
+      "行业资金流": 1.0,
+      "个股资金流": 1.0,
+      "主营与订单": 1.0
+    },
+    "overall_coverage": 0.86,
+    "coverage_method": "总体覆盖率=市场环境、价格行为、财务质量、精确行业相对强弱、行业资金流、个股资金流、主营与订单七个模块可用率的简单平均；关键模块缺失或校验冲突仍强制观察。当前精确行业基准缺失，代理板块不计入精确行业相对强弱覆盖。",
+    "critical_missing": [
+      "行业相对强弱"
+    ],
+    "no_future_function": true,
+    "financial_cutoff": "2026-09-09",
+    "threshold": "覆盖率低于70%或校验冲突时仅输出观察；缺失字段保持数据不足",
+    "notes": "未使用MACD、均线交叉或其他单一技术指标作为阶段和动作触发器"
+  },
+  "data_gaps": [
+    "行业代理历史基准不可用：东方财富板块历史接口连接中断或未返回有效序列",
+    "所属行业缺少可审计历史基准序列，无法计算精确行业相对收益、扩散与持续性；仅保留最近可观测板块代理",
+    "供应商财务比率与报表金额重算值存在矛盾，等待口径复核"
+  ],
+  "sources": [
+    "Tushare:stock_basic",
+    "Tushare:daily",
+    "Tushare:index_daily:000001.SH",
+    "Tushare:index_daily:000300.SH",
+    "Tushare:index_daily:000905.SH",
+    "Tushare:index_daily:000852.SH",
+    "Tushare:index_daily:399006.SZ",
+    "Tushare:index_daily:000688.SH",
+    "Tushare:income",
+    "Tushare:balancesheet",
+    "Tushare:cashflow",
+    "Tushare:fina_indicator",
+    "Tushare:daily_basic",
+    {
+      "source": "石化机械2026年半年度报告",
+      "published_date": "2026-08-28",
+      "data_as_of": "2026-06-30",
+      "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12559829&stockid=000852",
+      "level": "A（公司定期报告）"
+    },
+    {
+      "source": "石化机械2025年年度报告摘要",
+      "published_date": "2026-04-24",
+      "data_as_of": "2025-12-31",
+      "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12173755&stockid=000852",
+      "level": "A（公司定期报告）"
+    },
+    {
+      "topic": "Brent",
+      "value": "约100.29美元/桶（盘中曾上破100美元）",
+      "trend": "阶段上行，单日快速上涨",
+      "published_date": "2026-09-09",
+      "data_as_of": "2026-09-09",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/7538e6386a819bcdc2547d530ec3472e",
+      "level": "B"
+    },
+    {
+      "topic": "WTI",
+      "value": "约94.77美元/桶",
+      "trend": "阶段上行",
+      "published_date": "2026-09-09",
+      "data_as_of": "2026-09-09",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/7538e6386a819bcdc2547d530ec3472e",
+      "level": "B"
+    },
+    {
+      "topic": "OPEC+产量安排",
+      "value": "七国会议决定维持2026年9月的必需产量安排，用于2026年10月；具体配额以公告表格为准",
+      "trend": "供给端未因本次会议进一步快速增产",
+      "published_date": "2026-09-06",
+      "data_as_of": "2026-09-06",
+      "source": "OPEC",
+      "url": "https://www.opec.org/pr-detail/613-6-september-2026.html",
+      "level": "A"
+    },
+    {
+      "topic": "地缘政治与供应链",
+      "value": "中东冲突、设施/船运风险推升运输和保险不确定性；油价上涨不等于设备订单立即增加",
+      "trend": "供应链风险上升",
+      "published_date": "2026-09-09",
+      "data_as_of": "2026-09-09",
+      "source": "Associated Press / ICIS",
+      "url": "https://www.icis.com/explore/resources/news/2026/09/09/11232511/oil-jumps-amid-fresh-us-iran-strikes-in-mideast-brent-crude-at-above-99-bbl/",
+      "level": "B"
+    },
+    {
+      "topic": "中国石油勘探开发资本开支",
+      "value": "2026年油气和新能源资本性支出预计2208亿元",
+      "trend": "维持较高投入，需继续核对实际执行和设备招标",
+      "published_date": "2026-03-20",
+      "data_as_of": "2025-12-31/2026计划",
+      "source": "中国石油2025年年报",
+      "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12034549&stockid=601857",
+      "level": "A"
+    },
+    {
+      "topic": "中国石化勘探开发资本开支",
+      "value": "2026年计划勘探及开发资本支出723亿元；总资本支出1316亿至1486亿元",
+      "trend": "上游资本开支计划明确，仍需拆解到招标和供应商订单",
+      "published_date": "2026-03-20",
+      "data_as_of": "2026计划",
+      "source": "中国石化2025年度报告摘要",
+      "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12009908&stockid=600028",
+      "level": "A"
+    }
+  ],
+  "charts": {
+    "price_volume": [
+      {
+        "date": "2026-01-14",
+        "open": 7.85,
+        "high": 8.2,
+        "low": 7.84,
+        "close": 7.94,
+        "volume": 71245121.0
+      },
+      {
+        "date": "2026-01-15",
+        "open": 7.9,
+        "high": 7.9,
+        "low": 7.73,
+        "close": 7.84,
+        "volume": 41689040.0
+      },
+      {
+        "date": "2026-01-16",
+        "open": 7.78,
+        "high": 7.8,
+        "low": 7.59,
+        "close": 7.62,
+        "volume": 31613978.999999996
+      },
+      {
+        "date": "2026-01-19",
+        "open": 7.56,
+        "high": 7.78,
+        "low": 7.55,
+        "close": 7.7,
+        "volume": 18957840.0
+      },
+      {
+        "date": "2026-01-20",
+        "open": 7.69,
+        "high": 7.83,
+        "low": 7.6,
+        "close": 7.65,
+        "volume": 18967420.0
+      },
+      {
+        "date": "2026-01-21",
+        "open": 7.59,
+        "high": 7.87,
+        "low": 7.54,
+        "close": 7.86,
+        "volume": 28110678.999999996
+      },
+      {
+        "date": "2026-01-22",
+        "open": 7.83,
+        "high": 8.08,
+        "low": 7.82,
+        "close": 8.04,
+        "volume": 38348998.0
+      },
+      {
+        "date": "2026-01-23",
+        "open": 7.98,
+        "high": 8.05,
+        "low": 7.96,
+        "close": 8.01,
+        "volume": 29710727.0
+      },
+      {
+        "date": "2026-01-26",
+        "open": 8.02,
+        "high": 8.18,
+        "low": 7.99,
+        "close": 8.08,
+        "volume": 37145982.0
+      },
+      {
+        "date": "2026-01-27",
+        "open": 8.05,
+        "high": 8.29,
+        "low": 7.89,
+        "close": 8.2,
+        "volume": 40153499.0
+      },
+      {
+        "date": "2026-01-28",
+        "open": 8.21,
+        "high": 8.41,
+        "low": 8.12,
+        "close": 8.3,
+        "volume": 45370877.0
+      },
+      {
+        "date": "2026-01-29",
+        "open": 8.22,
+        "high": 8.43,
+        "low": 8.15,
+        "close": 8.22,
+        "volume": 43112011.0
+      },
+      {
+        "date": "2026-01-30",
+        "open": 8.17,
+        "high": 8.3,
+        "low": 7.88,
+        "close": 8.1,
+        "volume": 48803007.0
+      },
+      {
+        "date": "2026-02-02",
+        "open": 7.88,
+        "high": 8.01,
+        "low": 7.68,
+        "close": 7.74,
+        "volume": 30154420.0
+      },
+      {
+        "date": "2026-02-03",
+        "open": 7.82,
+        "high": 7.94,
+        "low": 7.7,
+        "close": 7.9,
+        "volume": 20236402.0
+      },
+      {
+        "date": "2026-02-04",
+        "open": 7.9,
+        "high": 8.47,
+        "low": 7.85,
+        "close": 8.33,
+        "volume": 54413163.0
+      },
+      {
+        "date": "2026-02-05",
+        "open": 8.1,
+        "high": 8.27,
+        "low": 8.01,
+        "close": 8.06,
+        "volume": 31756390.999999996
+      },
+      {
+        "date": "2026-02-06",
+        "open": 7.95,
+        "high": 8.17,
+        "low": 7.81,
+        "close": 8.06,
+        "volume": 23255730.0
+      },
+      {
+        "date": "2026-02-09",
+        "open": 8.09,
+        "high": 8.14,
+        "low": 7.96,
+        "close": 8.02,
+        "volume": 18184706.0
+      },
+      {
+        "date": "2026-02-10",
+        "open": 8.02,
+        "high": 8.12,
+        "low": 7.94,
+        "close": 7.96,
+        "volume": 18339295.0
+      },
+      {
+        "date": "2026-02-11",
+        "open": 7.92,
+        "high": 7.99,
+        "low": 7.9,
+        "close": 7.95,
+        "volume": 12286820.0
+      },
+      {
+        "date": "2026-02-12",
+        "open": 7.93,
+        "high": 8.02,
+        "low": 7.79,
+        "close": 7.88,
+        "volume": 17566667.0
+      },
+      {
+        "date": "2026-02-13",
+        "open": 7.82,
+        "high": 7.86,
+        "low": 7.68,
+        "close": 7.7,
+        "volume": 18614180.0
+      },
+      {
+        "date": "2026-02-24",
+        "open": 7.83,
+        "high": 8.15,
+        "low": 7.83,
+        "close": 8.09,
+        "volume": 39613817.0
+      },
+      {
+        "date": "2026-02-25",
+        "open": 8.09,
+        "high": 8.22,
+        "low": 8.02,
+        "close": 8.13,
+        "volume": 27375459.999999996
+      },
+      {
+        "date": "2026-02-26",
+        "open": 8.1,
+        "high": 8.24,
+        "low": 8.04,
+        "close": 8.08,
+        "volume": 13919370.000000002
+      },
+      {
+        "date": "2026-02-27",
+        "open": 8.07,
+        "high": 8.43,
+        "low": 8.03,
+        "close": 8.38,
+        "volume": 32959023.0
+      },
+      {
+        "date": "2026-03-02",
+        "open": 8.59,
+        "high": 8.75,
+        "low": 8.36,
+        "close": 8.72,
+        "volume": 95815382.0
+      },
+      {
+        "date": "2026-03-03",
+        "open": 8.64,
+        "high": 9.58,
+        "low": 8.44,
+        "close": 8.98,
+        "volume": 142877451.0
+      },
+      {
+        "date": "2026-03-04",
+        "open": 8.76,
+        "high": 9.18,
+        "low": 8.5,
+        "close": 9.02,
+        "volume": 107877933.0
+      },
+      {
+        "date": "2026-03-05",
+        "open": 8.88,
+        "high": 9.25,
+        "low": 8.83,
+        "close": 9.08,
+        "volume": 77914394.0
+      },
+      {
+        "date": "2026-03-06",
+        "open": 8.99,
+        "high": 9.11,
+        "low": 8.64,
+        "close": 8.7,
+        "volume": 56928697.0
+      },
+      {
+        "date": "2026-03-09",
+        "open": 9.18,
+        "high": 9.45,
+        "low": 8.36,
+        "close": 8.41,
+        "volume": 80245035.0
+      },
+      {
+        "date": "2026-03-10",
+        "open": 8.13,
+        "high": 8.22,
+        "low": 7.97,
+        "close": 8.09,
+        "volume": 52694449.0
+      },
+      {
+        "date": "2026-03-11",
+        "open": 8.02,
+        "high": 8.06,
+        "low": 7.78,
+        "close": 7.97,
+        "volume": 44040490.0
+      },
+      {
+        "date": "2026-03-12",
+        "open": 8.08,
+        "high": 8.44,
+        "low": 7.93,
+        "close": 8.15,
+        "volume": 58223418.99999999
+      },
+      {
+        "date": "2026-03-13",
+        "open": 8.22,
+        "high": 8.34,
+        "low": 7.96,
+        "close": 8.01,
+        "volume": 36621910.0
+      },
+      {
+        "date": "2026-03-16",
+        "open": 8.12,
+        "high": 8.24,
+        "low": 7.85,
+        "close": 7.89,
+        "volume": 28416201.0
+      },
+      {
+        "date": "2026-03-17",
+        "open": 7.99,
+        "high": 8.09,
+        "low": 7.67,
+        "close": 7.7,
+        "volume": 28081690.999999996
+      },
+      {
+        "date": "2026-03-18",
+        "open": 7.7,
+        "high": 7.74,
+        "low": 7.47,
+        "close": 7.58,
+        "volume": 22750875.0
+      },
+      {
+        "date": "2026-03-19",
+        "open": 7.75,
+        "high": 7.8,
+        "low": 7.39,
+        "close": 7.44,
+        "volume": 26473500.0
+      },
+      {
+        "date": "2026-03-20",
+        "open": 7.38,
+        "high": 7.44,
+        "low": 7.14,
+        "close": 7.17,
+        "volume": 30666637.0
+      },
+      {
+        "date": "2026-03-23",
+        "open": 7.08,
+        "high": 7.09,
+        "low": 6.71,
+        "close": 6.76,
+        "volume": 30361440.000000004
+      },
+      {
+        "date": "2026-03-24",
+        "open": 6.89,
+        "high": 6.98,
+        "low": 6.72,
+        "close": 6.96,
+        "volume": 26795399.0
+      },
+      {
+        "date": "2026-03-25",
+        "open": 7.01,
+        "high": 7.15,
+        "low": 6.86,
+        "close": 7.11,
+        "volume": 23689315.0
+      },
+      {
+        "date": "2026-03-26",
+        "open": 7.09,
+        "high": 7.14,
+        "low": 6.89,
+        "close": 6.91,
+        "volume": 20810100.0
+      },
+      {
+        "date": "2026-03-27",
+        "open": 6.84,
+        "high": 7.08,
+        "low": 6.78,
+        "close": 7.04,
+        "volume": 16880868.0
+      },
+      {
+        "date": "2026-03-30",
+        "open": 7.03,
+        "high": 7.08,
+        "low": 6.9,
+        "close": 7.01,
+        "volume": 15292829.999999998
+      },
+      {
+        "date": "2026-03-31",
+        "open": 6.99,
+        "high": 7.09,
+        "low": 6.9,
+        "close": 6.9,
+        "volume": 13786896.0
+      },
+      {
+        "date": "2026-04-01",
+        "open": 6.99,
+        "high": 7.03,
+        "low": 6.92,
+        "close": 6.98,
+        "volume": 12708078.0
+      },
+      {
+        "date": "2026-04-02",
+        "open": 6.94,
+        "high": 7.38,
+        "low": 6.93,
+        "close": 7.14,
+        "volume": 43623778.0
+      },
+      {
+        "date": "2026-04-03",
+        "open": 7.06,
+        "high": 7.13,
+        "low": 6.78,
+        "close": 6.82,
+        "volume": 30764734.999999996
+      },
+      {
+        "date": "2026-04-07",
+        "open": 6.84,
+        "high": 7.0,
+        "low": 6.71,
+        "close": 6.98,
+        "volume": 16902672.0
+      },
+      {
+        "date": "2026-04-08",
+        "open": 7.01,
+        "high": 7.1,
+        "low": 6.91,
+        "close": 7.09,
+        "volume": 19821700.0
+      },
+      {
+        "date": "2026-04-09",
+        "open": 7.05,
+        "high": 7.1,
+        "low": 6.95,
+        "close": 6.99,
+        "volume": 12136758.0
+      },
+      {
+        "date": "2026-04-10",
+        "open": 7.0,
+        "high": 7.11,
+        "low": 7.0,
+        "close": 7.06,
+        "volume": 11383768.0
+      },
+      {
+        "date": "2026-04-13",
+        "open": 7.07,
+        "high": 7.1,
+        "low": 6.93,
+        "close": 7.07,
+        "volume": 12294250.0
+      },
+      {
+        "date": "2026-04-14",
+        "open": 7.07,
+        "high": 7.1,
+        "low": 6.92,
+        "close": 6.98,
+        "volume": 15479065.0
+      },
+      {
+        "date": "2026-04-15",
+        "open": 6.97,
+        "high": 6.99,
+        "low": 6.85,
+        "close": 6.86,
+        "volume": 12465140.0
+      },
+      {
+        "date": "2026-04-16",
+        "open": 6.86,
+        "high": 6.9,
+        "low": 6.78,
+        "close": 6.87,
+        "volume": 12571231.0
+      },
+      {
+        "date": "2026-04-17",
+        "open": 6.83,
+        "high": 6.86,
+        "low": 6.7,
+        "close": 6.73,
+        "volume": 15547004.0
+      },
+      {
+        "date": "2026-04-20",
+        "open": 6.7,
+        "high": 6.88,
+        "low": 6.7,
+        "close": 6.87,
+        "volume": 12298594.0
+      },
+      {
+        "date": "2026-04-21",
+        "open": 6.87,
+        "high": 7.37,
+        "low": 6.83,
+        "close": 7.23,
+        "volume": 43592245.0
+      },
+      {
+        "date": "2026-04-22",
+        "open": 7.23,
+        "high": 7.25,
+        "low": 7.06,
+        "close": 7.17,
+        "volume": 19163664.0
+      },
+      {
+        "date": "2026-04-23",
+        "open": 7.14,
+        "high": 7.3,
+        "low": 7.14,
+        "close": 7.28,
+        "volume": 19378480.0
+      },
+      {
+        "date": "2026-04-24",
+        "open": 7.12,
+        "high": 7.26,
+        "low": 6.9,
+        "close": 7.14,
+        "volume": 21150109.0
+      },
+      {
+        "date": "2026-04-27",
+        "open": 7.18,
+        "high": 7.34,
+        "low": 7.05,
+        "close": 7.3,
+        "volume": 17374489.0
+      },
+      {
+        "date": "2026-04-28",
+        "open": 7.25,
+        "high": 7.34,
+        "low": 7.12,
+        "close": 7.21,
+        "volume": 12343149.0
+      },
+      {
+        "date": "2026-04-29",
+        "open": 7.16,
+        "high": 7.28,
+        "low": 7.16,
+        "close": 7.21,
+        "volume": 10766333.0
+      },
+      {
+        "date": "2026-04-30",
+        "open": 7.22,
+        "high": 7.32,
+        "low": 7.2,
+        "close": 7.27,
+        "volume": 12757372.0
+      },
+      {
+        "date": "2026-05-06",
+        "open": 7.24,
+        "high": 7.29,
+        "low": 7.14,
+        "close": 7.24,
+        "volume": 12796462.0
+      },
+      {
+        "date": "2026-05-07",
+        "open": 7.22,
+        "high": 7.38,
+        "low": 7.16,
+        "close": 7.26,
+        "volume": 19905847.0
+      },
+      {
+        "date": "2026-05-08",
+        "open": 7.21,
+        "high": 7.3,
+        "low": 7.17,
+        "close": 7.27,
+        "volume": 11966725.0
+      },
+      {
+        "date": "2026-05-11",
+        "open": 7.3,
+        "high": 7.41,
+        "low": 7.25,
+        "close": 7.31,
+        "volume": 14696096.0
+      },
+      {
+        "date": "2026-05-12",
+        "open": 7.29,
+        "high": 7.55,
+        "low": 7.17,
+        "close": 7.21,
+        "volume": 22865514.0
+      },
+      {
+        "date": "2026-05-13",
+        "open": 7.21,
+        "high": 7.32,
+        "low": 7.16,
+        "close": 7.23,
+        "volume": 14674063.0
+      },
+      {
+        "date": "2026-05-14",
+        "open": 7.25,
+        "high": 7.3,
+        "low": 7.18,
+        "close": 7.18,
+        "volume": 15031901.999999998
+      },
+      {
+        "date": "2026-05-15",
+        "open": 7.18,
+        "high": 7.23,
+        "low": 6.96,
+        "close": 7.01,
+        "volume": 15265456.0
+      },
+      {
+        "date": "2026-05-18",
+        "open": 7.02,
+        "high": 7.16,
+        "low": 6.86,
+        "close": 7.11,
+        "volume": 15153840.0
+      },
+      {
+        "date": "2026-05-19",
+        "open": 7.06,
+        "high": 7.14,
+        "low": 6.93,
+        "close": 7.01,
+        "volume": 13685851.0
+      },
+      {
+        "date": "2026-05-20",
+        "open": 7.0,
+        "high": 7.05,
+        "low": 6.9,
+        "close": 6.91,
+        "volume": 9932588.0
+      },
+      {
+        "date": "2026-05-21",
+        "open": 6.91,
+        "high": 6.95,
+        "low": 6.32,
+        "close": 6.37,
+        "volume": 29807925.0
+      },
+      {
+        "date": "2026-05-22",
+        "open": 6.42,
+        "high": 6.46,
+        "low": 6.25,
+        "close": 6.39,
+        "volume": 16166704.999999998
+      },
+      {
+        "date": "2026-05-25",
+        "open": 6.35,
+        "high": 6.43,
+        "low": 6.18,
+        "close": 6.27,
+        "volume": 13960121.0
+      },
+      {
+        "date": "2026-05-26",
+        "open": 6.19,
+        "high": 6.23,
+        "low": 6.0,
+        "close": 6.09,
+        "volume": 16038524.0
+      },
+      {
+        "date": "2026-05-27",
+        "open": 6.17,
+        "high": 6.17,
+        "low": 5.83,
+        "close": 5.9,
+        "volume": 15757025.0
+      },
+      {
+        "date": "2026-05-28",
+        "open": 5.88,
+        "high": 6.04,
+        "low": 5.85,
+        "close": 5.98,
+        "volume": 11756110.0
+      },
+      {
+        "date": "2026-05-29",
+        "open": 5.98,
+        "high": 6.03,
+        "low": 5.83,
+        "close": 5.86,
+        "volume": 9511530.0
+      },
+      {
+        "date": "2026-06-01",
+        "open": 5.86,
+        "high": 6.02,
+        "low": 5.8,
+        "close": 5.97,
+        "volume": 12759004.0
+      },
+      {
+        "date": "2026-06-02",
+        "open": 5.98,
+        "high": 6.01,
+        "low": 5.75,
+        "close": 5.81,
+        "volume": 12694986.0
+      },
+      {
+        "date": "2026-06-03",
+        "open": 5.77,
+        "high": 5.89,
+        "low": 5.75,
+        "close": 5.87,
+        "volume": 9411525.0
+      },
+      {
+        "date": "2026-06-04",
+        "open": 5.86,
+        "high": 5.86,
+        "low": 5.65,
+        "close": 5.72,
+        "volume": 10184589.0
+      },
+      {
+        "date": "2026-06-05",
+        "open": 5.72,
+        "high": 5.83,
+        "low": 5.66,
+        "close": 5.76,
+        "volume": 11418952.0
+      },
+      {
+        "date": "2026-06-08",
+        "open": 5.7,
+        "high": 5.8,
+        "low": 5.6,
+        "close": 5.67,
+        "volume": 14044373.000000002
+      },
+      {
+        "date": "2026-06-09",
+        "open": 5.7,
+        "high": 5.72,
+        "low": 5.52,
+        "close": 5.61,
+        "volume": 10121501.0
+      },
+      {
+        "date": "2026-06-10",
+        "open": 5.57,
+        "high": 5.64,
+        "low": 5.46,
+        "close": 5.5,
+        "volume": 9862499.0
+      },
+      {
+        "date": "2026-06-11",
+        "open": 5.55,
+        "high": 5.62,
+        "low": 5.45,
+        "close": 5.53,
+        "volume": 10013909.0
+      },
+      {
+        "date": "2026-06-12",
+        "open": 5.55,
+        "high": 5.71,
+        "low": 5.5,
+        "close": 5.67,
+        "volume": 13349544.0
+      },
+      {
+        "date": "2026-06-15",
+        "open": 5.67,
+        "high": 5.76,
+        "low": 5.6,
+        "close": 5.66,
+        "volume": 12393181.0
+      },
+      {
+        "date": "2026-06-16",
+        "open": 5.67,
+        "high": 5.82,
+        "low": 5.58,
+        "close": 5.72,
+        "volume": 12394382.0
+      },
+      {
+        "date": "2026-06-17",
+        "open": 5.78,
+        "high": 5.91,
+        "low": 5.57,
+        "close": 5.6,
+        "volume": 13053946.0
+      },
+      {
+        "date": "2026-06-18",
+        "open": 5.59,
+        "high": 5.64,
+        "low": 5.51,
+        "close": 5.55,
+        "volume": 7903739.999999999
+      },
+      {
+        "date": "2026-06-22",
+        "open": 5.51,
+        "high": 5.54,
+        "low": 5.28,
+        "close": 5.46,
+        "volume": 14697404.0
+      },
+      {
+        "date": "2026-06-23",
+        "open": 5.44,
+        "high": 5.59,
+        "low": 5.41,
+        "close": 5.44,
+        "volume": 9357665.0
+      },
+      {
+        "date": "2026-06-24",
+        "open": 5.48,
+        "high": 5.48,
+        "low": 5.2,
+        "close": 5.22,
+        "volume": 12861422.0
+      },
+      {
+        "date": "2026-06-25",
+        "open": 5.2,
+        "high": 5.2,
+        "low": 5.0,
+        "close": 5.04,
+        "volume": 15942179.999999998
+      },
+      {
+        "date": "2026-06-26",
+        "open": 5.23,
+        "high": 5.27,
+        "low": 5.0,
+        "close": 5.04,
+        "volume": 14737065.0
+      },
+      {
+        "date": "2026-06-29",
+        "open": 5.06,
+        "high": 5.09,
+        "low": 4.88,
+        "close": 5.01,
+        "volume": 13234412.0
+      },
+      {
+        "date": "2026-06-30",
+        "open": 5.0,
+        "high": 5.1,
+        "low": 4.9,
+        "close": 4.96,
+        "volume": 14277350.0
+      },
+      {
+        "date": "2026-07-01",
+        "open": 5.0,
+        "high": 5.14,
+        "low": 4.91,
+        "close": 5.02,
+        "volume": 14944948.000000002
+      },
+      {
+        "date": "2026-07-02",
+        "open": 5.0,
+        "high": 5.12,
+        "low": 4.98,
+        "close": 5.01,
+        "volume": 12598040.0
+      },
+      {
+        "date": "2026-07-03",
+        "open": 5.05,
+        "high": 5.14,
+        "low": 5.02,
+        "close": 5.1,
+        "volume": 12108540.0
+      },
+      {
+        "date": "2026-07-06",
+        "open": 5.08,
+        "high": 5.15,
+        "low": 4.99,
+        "close": 5.03,
+        "volume": 10750800.0
+      },
+      {
+        "date": "2026-07-07",
+        "open": 5.03,
+        "high": 5.03,
+        "low": 4.86,
+        "close": 4.91,
+        "volume": 11691640.0
+      },
+      {
+        "date": "2026-07-08",
+        "open": 4.9,
+        "high": 5.01,
+        "low": 4.84,
+        "close": 4.93,
+        "volume": 13128035.999999998
+      },
+      {
+        "date": "2026-07-09",
+        "open": 5.0,
+        "high": 5.06,
+        "low": 4.86,
+        "close": 4.92,
+        "volume": 15708404.0
+      },
+      {
+        "date": "2026-07-10",
+        "open": 4.91,
+        "high": 5.09,
+        "low": 4.79,
+        "close": 5.0,
+        "volume": 17075741.0
+      },
+      {
+        "date": "2026-07-13",
+        "open": 5.02,
+        "high": 5.08,
+        "low": 4.84,
+        "close": 4.87,
+        "volume": 13386047.0
+      },
+      {
+        "date": "2026-07-14",
+        "open": 4.9,
+        "high": 5.06,
+        "low": 4.88,
+        "close": 5.06,
+        "volume": 16848899.0
+      },
+      {
+        "date": "2026-07-15",
+        "open": 5.06,
+        "high": 5.16,
+        "low": 5.0,
+        "close": 5.11,
+        "volume": 14312203.0
+      },
+      {
+        "date": "2026-07-16",
+        "open": 5.11,
+        "high": 5.21,
+        "low": 4.99,
+        "close": 5.12,
+        "volume": 11810546.0
+      },
+      {
+        "date": "2026-07-17",
+        "open": 5.09,
+        "high": 5.24,
+        "low": 4.97,
+        "close": 5.03,
+        "volume": 15211129.0
+      },
+      {
+        "date": "2026-07-20",
+        "open": 5.11,
+        "high": 5.29,
+        "low": 5.07,
+        "close": 5.2,
+        "volume": 24768451.0
+      },
+      {
+        "date": "2026-07-21",
+        "open": 5.18,
+        "high": 5.18,
+        "low": 4.91,
+        "close": 4.99,
+        "volume": 27490226.0
+      },
+      {
+        "date": "2026-07-22",
+        "open": 5.0,
+        "high": 5.05,
+        "low": 4.95,
+        "close": 5.04,
+        "volume": 13053832.0
+      },
+      {
+        "date": "2026-07-23",
+        "open": 5.06,
+        "high": 5.32,
+        "low": 5.06,
+        "close": 5.26,
+        "volume": 24509857.0
+      },
+      {
+        "date": "2026-07-24",
+        "open": 5.28,
+        "high": 5.4,
+        "low": 5.03,
+        "close": 5.06,
+        "volume": 19097451.0
+      },
+      {
+        "date": "2026-07-27",
+        "open": 4.97,
+        "high": 5.18,
+        "low": 4.95,
+        "close": 5.16,
+        "volume": 13305529.999999998
+      },
+      {
+        "date": "2026-07-28",
+        "open": 5.1,
+        "high": 5.2,
+        "low": 5.09,
+        "close": 5.14,
+        "volume": 9573613.0
+      },
+      {
+        "date": "2026-07-29",
+        "open": 5.11,
+        "high": 5.23,
+        "low": 5.11,
+        "close": 5.2,
+        "volume": 11046103.0
+      },
+      {
+        "date": "2026-07-30",
+        "open": 5.2,
+        "high": 5.28,
+        "low": 5.15,
+        "close": 5.19,
+        "volume": 10452863.0
+      },
+      {
+        "date": "2026-07-31",
+        "open": 5.18,
+        "high": 5.3,
+        "low": 5.17,
+        "close": 5.27,
+        "volume": 11784370.0
+      },
+      {
+        "date": "2026-08-03",
+        "open": 5.25,
+        "high": 5.44,
+        "low": 5.25,
+        "close": 5.43,
+        "volume": 14440332.999999998
+      },
+      {
+        "date": "2026-08-04",
+        "open": 5.43,
+        "high": 5.47,
+        "low": 5.36,
+        "close": 5.41,
+        "volume": 10286190.0
+      },
+      {
+        "date": "2026-08-05",
+        "open": 5.4,
+        "high": 5.42,
+        "low": 5.28,
+        "close": 5.37,
+        "volume": 13275504.999999998
+      },
+      {
+        "date": "2026-08-06",
+        "open": 5.35,
+        "high": 5.37,
+        "low": 5.25,
+        "close": 5.31,
+        "volume": 9051394.0
+      },
+      {
+        "date": "2026-08-07",
+        "open": 5.33,
+        "high": 5.34,
+        "low": 5.19,
+        "close": 5.27,
+        "volume": 10149545.0
+      },
+      {
+        "date": "2026-08-10",
+        "open": 5.27,
+        "high": 5.35,
+        "low": 5.24,
+        "close": 5.32,
+        "volume": 10073761.0
+      },
+      {
+        "date": "2026-08-11",
+        "open": 5.35,
+        "high": 5.4,
+        "low": 5.28,
+        "close": 5.33,
+        "volume": 12002564.0
+      },
+      {
+        "date": "2026-08-12",
+        "open": 5.33,
+        "high": 5.35,
+        "low": 5.26,
+        "close": 5.32,
+        "volume": 9753591.0
+      },
+      {
+        "date": "2026-08-13",
+        "open": 5.32,
+        "high": 5.34,
+        "low": 5.21,
+        "close": 5.23,
+        "volume": 9210537.0
+      },
+      {
+        "date": "2026-08-14",
+        "open": 5.22,
+        "high": 5.25,
+        "low": 5.15,
+        "close": 5.18,
+        "volume": 8301510.000000001
+      },
+      {
+        "date": "2026-08-17",
+        "open": 5.18,
+        "high": 5.29,
+        "low": 5.13,
+        "close": 5.26,
+        "volume": 8701844.0
+      },
+      {
+        "date": "2026-08-18",
+        "open": 5.42,
+        "high": 5.79,
+        "low": 5.34,
+        "close": 5.79,
+        "volume": 28948953.999999996
+      },
+      {
+        "date": "2026-08-19",
+        "open": 5.79,
+        "high": 5.79,
+        "low": 5.34,
+        "close": 5.38,
+        "volume": 52556227.0
+      },
+      {
+        "date": "2026-08-20",
+        "open": 5.4,
+        "high": 5.42,
+        "low": 5.21,
+        "close": 5.24,
+        "volume": 30310398.0
+      },
+      {
+        "date": "2026-08-21",
+        "open": 5.22,
+        "high": 5.29,
+        "low": 5.16,
+        "close": 5.26,
+        "volume": 19843561.0
+      },
+      {
+        "date": "2026-08-24",
+        "open": 5.23,
+        "high": 5.26,
+        "low": 5.11,
+        "close": 5.16,
+        "volume": 14962317.000000002
+      },
+      {
+        "date": "2026-08-25",
+        "open": 5.1,
+        "high": 5.37,
+        "low": 5.08,
+        "close": 5.34,
+        "volume": 23786919.0
+      },
+      {
+        "date": "2026-08-26",
+        "open": 5.34,
+        "high": 5.45,
+        "low": 5.31,
+        "close": 5.43,
+        "volume": 17257009.0
+      },
+      {
+        "date": "2026-08-27",
+        "open": 5.4,
+        "high": 5.47,
+        "low": 5.37,
+        "close": 5.44,
+        "volume": 13366966.0
+      },
+      {
+        "date": "2026-08-28",
+        "open": 5.45,
+        "high": 5.52,
+        "low": 5.41,
+        "close": 5.49,
+        "volume": 15250404.0
+      },
+      {
+        "date": "2026-08-31",
+        "open": 5.48,
+        "high": 5.53,
+        "low": 5.41,
+        "close": 5.49,
+        "volume": 10739390.0
+      },
+      {
+        "date": "2026-09-01",
+        "open": 5.52,
+        "high": 5.57,
+        "low": 5.48,
+        "close": 5.51,
+        "volume": 12401589.0
+      },
+      {
+        "date": "2026-09-02",
+        "open": 5.82,
+        "high": 6.06,
+        "low": 5.68,
+        "close": 6.06,
+        "volume": 58184155.00000001
+      },
+      {
+        "date": "2026-09-03",
+        "open": 5.71,
+        "high": 5.79,
+        "low": 5.55,
+        "close": 5.58,
+        "volume": 78930860.0
+      },
+      {
+        "date": "2026-09-04",
+        "open": 5.58,
+        "high": 5.69,
+        "low": 5.55,
+        "close": 5.58,
+        "volume": 39275755.0
+      },
+      {
+        "date": "2026-09-07",
+        "open": 5.58,
+        "high": 5.68,
+        "low": 5.55,
+        "close": 5.64,
+        "volume": 22208700.0
+      },
+      {
+        "date": "2026-09-08",
+        "open": 5.64,
+        "high": 6.2,
+        "low": 5.61,
+        "close": 6.03,
+        "volume": 63711206.00000001
+      },
+      {
+        "date": "2026-09-09",
+        "open": 6.01,
+        "high": 6.07,
+        "low": 5.84,
+        "close": 6.03,
+        "volume": 59621361.0
+      }
+    ],
+    "relative_strength": [
+      {
+        "date": "2026-01-14",
+        "stock_vs_market": -0.19588503965393844,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-01-15",
+        "stock_vs_market": -0.20558482441406156,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-01-16",
+        "stock_vs_market": -0.22875922522577707,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-01-19",
+        "stock_vs_market": -0.22585967702359777,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-01-20",
+        "stock_vs_market": -0.22714328400742234,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-01-21",
+        "stock_vs_market": -0.21471640514443524,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-01-22",
+        "stock_vs_market": -0.20128006140567867,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-01-23",
+        "stock_vs_market": -0.22302527027840657,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-01-26",
+        "stock_vs_market": -0.20854446591092668,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-01-27",
+        "stock_vs_market": -0.20075870649511407,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-01-28",
+        "stock_vs_market": -0.19592460456295102,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-01-29",
+        "stock_vs_market": -0.19588507872323324,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-01-30",
+        "stock_vs_market": -0.1936780282069428,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-02-02",
+        "stock_vs_market": -0.19754542465515512,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-02-03",
+        "stock_vs_market": -0.20563266401258773,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-02-04",
+        "stock_vs_market": -0.16364210216367991,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-02-05",
+        "stock_vs_market": -0.17555660153826325,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-02-06",
+        "stock_vs_market": -0.17558751912916037,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-02-09",
+        "stock_vs_market": -0.19595152511748692,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-02-10",
+        "stock_vs_market": -0.20150203487943052,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-02-11",
+        "stock_vs_market": -0.2043601521542674,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-02-12",
+        "stock_vs_market": -0.2205181927900478,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-02-13",
+        "stock_vs_market": -0.22694520661077577,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-02-24",
+        "stock_vs_market": -0.19682183149593113,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-02-25",
+        "stock_vs_market": -0.20559544298124066,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-02-26",
+        "stock_vs_market": -0.2132173115721413,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-02-27",
+        "stock_vs_market": -0.19354566725216749,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-03-02",
+        "stock_vs_market": -0.16081425237767422,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-03-03",
+        "stock_vs_market": -0.0964810061871475,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-03-04",
+        "stock_vs_market": -0.08886221151209228,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-03-05",
+        "stock_vs_market": -0.0894494407000418,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-03-06",
+        "stock_vs_market": -0.13289534544740456,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-03-09",
+        "stock_vs_market": -0.15361334730812326,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-03-10",
+        "stock_vs_market": -0.1984828701672401,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-03-11",
+        "stock_vs_market": -0.20971661258743224,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-03-12",
+        "stock_vs_market": -0.18762848775347596,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-03-13",
+        "stock_vs_market": -0.18998720254839396,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-03-16",
+        "stock_vs_market": -0.19679540603954626,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-03-17",
+        "stock_vs_market": -0.19959917703471275,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-03-18",
+        "stock_vs_market": -0.2198974486426889,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-03-19",
+        "stock_vs_market": -0.2129849138963409,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-03-20",
+        "stock_vs_market": -0.23010531585060467,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-03-23",
+        "stock_vs_market": -0.24298201363317684,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-03-24",
+        "stock_vs_market": -0.2366535178777237,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-03-25",
+        "stock_vs_market": -0.23729776255816815,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-03-26",
+        "stock_vs_market": -0.24657583727633314,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-03-27",
+        "stock_vs_market": -0.24187380043676476,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-03-30",
+        "stock_vs_market": -0.24667280963106386,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-03-31",
+        "stock_vs_market": -0.24521638108208033,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-04-01",
+        "stock_vs_market": -0.24954531782330913,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-04-02",
+        "stock_vs_market": -0.2177272908798059,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-04-03",
+        "stock_vs_market": -0.2458102584856594,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-04-07",
+        "stock_vs_market": -0.2318044952504078,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-04-08",
+        "stock_vs_market": -0.2564333273308168,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-04-09",
+        "stock_vs_market": -0.2626033246173588,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-04-10",
+        "stock_vs_market": -0.2618290770571987,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-04-13",
+        "stock_vs_market": -0.2606287947827771,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-04-14",
+        "stock_vs_market": -0.2809490350397855,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-04-15",
+        "stock_vs_market": -0.2894022799693341,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-04-16",
+        "stock_vs_market": -0.30019823142637425,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-04-17",
+        "stock_vs_market": -0.3173060672778958,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-04-20",
+        "stock_vs_market": -0.3094788862360133,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-04-21",
+        "stock_vs_market": -0.271563722763856,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-04-22",
+        "stock_vs_market": -0.2867380739733699,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-04-23",
+        "stock_vs_market": -0.2687260874549763,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-04-24",
+        "stock_vs_market": -0.27867327450727153,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-04-27",
+        "stock_vs_market": -0.26705652723219453,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-04-28",
+        "stock_vs_market": -0.2677024422934109,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-04-29",
+        "stock_vs_market": -0.27985648379065653,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-04-30",
+        "stock_vs_market": -0.27447989820922425,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-05-06",
+        "stock_vs_market": -0.2975745884095877,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-05-07",
+        "stock_vs_market": -0.30441033252258554,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-05-08",
+        "stock_vs_market": -0.30324167349702,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-05-11",
+        "stock_vs_market": -0.3109452337267151,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-05-12",
+        "stock_vs_market": -0.31621270340386665,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-05-13",
+        "stock_vs_market": -0.32448480916119693,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-05-14",
+        "stock_vs_market": -0.3099613898818905,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-05-15",
+        "stock_vs_market": -0.31573863587089157,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-05-18",
+        "stock_vs_market": -0.3074290972105026,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-05-19",
+        "stock_vs_market": -0.32300334330787306,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-05-20",
+        "stock_vs_market": -0.3348472877079779,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-05-21",
+        "stock_vs_market": -0.3696065934102716,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-05-22",
+        "stock_vs_market": -0.3792104389663127,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-05-25",
+        "stock_vs_market": -0.3997528987620568,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-05-26",
+        "stock_vs_market": -0.4139366248614671,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-05-27",
+        "stock_vs_market": -0.42372602492759126,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-05-28",
+        "stock_vs_market": -0.41811130428903354,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-05-29",
+        "stock_vs_market": -0.41589604498613053,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-06-01",
+        "stock_vs_market": -0.3987935705974477,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-06-02",
+        "stock_vs_market": -0.41822661105490055,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-06-03",
+        "stock_vs_market": -0.41508095087198527,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-06-04",
+        "stock_vs_market": -0.42965867647086553,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-06-05",
+        "stock_vs_market": -0.4183196139081069,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-06-08",
+        "stock_vs_market": -0.40672291748459155,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-06-09",
+        "stock_vs_market": -0.42827336348086176,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-06-10",
+        "stock_vs_market": -0.4316767277106255,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-06-11",
+        "stock_vs_market": -0.4265796688906629,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-06-12",
+        "stock_vs_market": -0.41717051703974495,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-06-15",
+        "stock_vs_market": -0.4389980944218743,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-06-16",
+        "stock_vs_market": -0.43979690625612755,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-06-17",
+        "stock_vs_market": -0.459121374985319,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-06-18",
+        "stock_vs_market": -0.46679395499989973,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-06-22",
+        "stock_vs_market": -0.48701508744992805,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-06-23",
+        "stock_vs_market": -0.47829450630296844,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-06-24",
+        "stock_vs_market": -0.5081305356244227,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-06-25",
+        "stock_vs_market": -0.5301431460972513,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-06-26",
+        "stock_vs_market": -0.517486711127847,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-06-29",
+        "stock_vs_market": -0.5267493867169897,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-06-30",
+        "stock_vs_market": -0.542381526905115,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-07-01",
+        "stock_vs_market": -0.5367203376539447,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-07-02",
+        "stock_vs_market": -0.5198408076060337,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-07-03",
+        "stock_vs_market": -0.5140704107950729,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-07-06",
+        "stock_vs_market": -0.515525547706613,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-07-07",
+        "stock_vs_market": -0.519172063312221,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-07-08",
+        "stock_vs_market": -0.5103791724892046,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-07-09",
+        "stock_vs_market": -0.5262109503199762,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-07-10",
+        "stock_vs_market": -0.5100811058809098,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-07-13",
+        "stock_vs_market": -0.5013687369018696,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-07-14",
+        "stock_vs_market": -0.4905410739797711,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-07-15",
+        "stock_vs_market": -0.4774013654698641,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-07-16",
+        "stock_vs_market": -0.46374730872756,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-07-17",
+        "stock_vs_market": -0.4421898155075813,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-07-20",
+        "stock_vs_market": -0.4153659652416506,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-07-21",
+        "stock_vs_market": -0.466974491626467,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-07-22",
+        "stock_vs_market": -0.4582341208996996,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-07-23",
+        "stock_vs_market": -0.43331711222120695,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-07-24",
+        "stock_vs_market": -0.4402736658805818,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-07-27",
+        "stock_vs_market": -0.44310320421226856,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-07-28",
+        "stock_vs_market": -0.42460543798191885,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-07-29",
+        "stock_vs_market": -0.42416084296538736,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-07-30",
+        "stock_vs_market": -0.4083686990330808,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-07-31",
+        "stock_vs_market": -0.41403223552991375,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-08-03",
+        "stock_vs_market": -0.38977139772493197,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-08-04",
+        "stock_vs_market": -0.4074404625030974,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-08-05",
+        "stock_vs_market": -0.4270149273319911,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-08-06",
+        "stock_vs_market": -0.43487554074413215,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-08-07",
+        "stock_vs_market": -0.4497286806211658,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-08-10",
+        "stock_vs_market": -0.44802331803677853,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-08-11",
+        "stock_vs_market": -0.44258460105883435,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-08-12",
+        "stock_vs_market": -0.449008645937657,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-08-13",
+        "stock_vs_market": -0.4531004923674634,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-08-14",
+        "stock_vs_market": -0.4598167691409333,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-08-17",
+        "stock_vs_market": -0.46449681953950683,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-08-18",
+        "stock_vs_market": -0.4100011880614213,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-08-19",
+        "stock_vs_market": -0.42404872839029284,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-08-20",
+        "stock_vs_market": -0.4438199621960093,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-08-21",
+        "stock_vs_market": -0.44197670369178144,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-08-24",
+        "stock_vs_market": -0.4428497348931957,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-08-25",
+        "stock_vs_market": -0.42295449859506695,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-08-26",
+        "stock_vs_market": -0.417729410080652,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-08-27",
+        "stock_vs_market": -0.42956196100905675,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-08-28",
+        "stock_vs_market": -0.4206095591379775,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-08-31",
+        "stock_vs_market": -0.4247368998123916,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-09-01",
+        "stock_vs_market": -0.41576590514660616,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-09-02",
+        "stock_vs_market": -0.3467007752523995,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-09-03",
+        "stock_vs_market": -0.4004738943110472,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-09-04",
+        "stock_vs_market": -0.3924303364845868,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-09-07",
+        "stock_vs_market": -0.39434025933724537,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-09-08",
+        "stock_vs_market": -0.35340648596919355,
+        "stock_vs_industry": null
+      },
+      {
+        "date": "2026-09-09",
+        "stock_vs_market": -0.35318791402671756,
+        "stock_vs_industry": null
+      }
+    ],
+    "financial_trend": [
+      {
+        "period": "2023-09-30",
+        "announcement_date": "2023-10-18",
+        "revenue": 6126671188.72,
+        "operating_cost": 5227601084.18,
+        "net_profit": 87856733.64,
+        "operating_cash_flow": null,
+        "reported_gross_margin": null,
+        "reported_net_margin": null,
+        "reported_roe": null,
+        "revenue_growth": null,
+        "gross_margin_calculated": 0.14674691636713022,
+        "net_margin_calculated": 0.01434004387272418,
+        "ocf_to_revenue_calculated": null
+      },
+      {
+        "period": "2023-12-31",
+        "announcement_date": "2024-04-26",
+        "revenue": 8398011729.95,
+        "operating_cost": 7062861678.73,
+        "net_profit": 91960066.76,
+        "operating_cash_flow": null,
+        "reported_gross_margin": 15.8984,
+        "reported_net_margin": 1.295,
+        "reported_roe": 3.1257,
+        "revenue_growth": null,
+        "gross_margin_calculated": 0.1589840660091516,
+        "net_margin_calculated": 0.010950218899080714,
+        "ocf_to_revenue_calculated": null
+      },
+      {
+        "period": "2024-03-31",
+        "announcement_date": "2024-04-26",
+        "revenue": 1672329885.95,
+        "operating_cost": 1430669422.28,
+        "net_profit": 25305398.79,
+        "operating_cash_flow": null,
+        "reported_gross_margin": 14.4505,
+        "reported_net_margin": 1.8517,
+        "reported_roe": 0.8427,
+        "revenue_growth": null,
+        "gross_margin_calculated": 0.1445052592196665,
+        "net_margin_calculated": 0.015131822377033444,
+        "ocf_to_revenue_calculated": null
+      },
+      {
+        "period": "2024-06-30",
+        "announcement_date": "2024-08-08",
+        "revenue": 3885734355.29,
+        "operating_cost": 3305605985.62,
+        "net_profit": 65690388.36,
+        "operating_cash_flow": null,
+        "reported_gross_margin": 14.9297,
+        "reported_net_margin": 2.0224,
+        "reported_roe": 2.1716,
+        "revenue_growth": null,
+        "gross_margin_calculated": 0.14929697108095386,
+        "net_margin_calculated": 0.016905527335024782,
+        "ocf_to_revenue_calculated": null
+      },
+      {
+        "period": "2024-09-30",
+        "announcement_date": "2024-10-23",
+        "revenue": 5643816267.23,
+        "operating_cost": 4763110458.68,
+        "net_profit": 84505316.35,
+        "operating_cash_flow": null,
+        "reported_gross_margin": 15.6048,
+        "reported_net_margin": 1.8464,
+        "reported_roe": 2.7825,
+        "revenue_growth": -0.07881195295399557,
+        "gross_margin_calculated": 0.15604792339957796,
+        "net_margin_calculated": 0.014973080686674344,
+        "ocf_to_revenue_calculated": null
+      },
+      {
+        "period": "2024-12-31",
+        "announcement_date": "2025-04-24",
+        "revenue": 8036797787.29,
+        "operating_cost": 6716097345.42,
+        "net_profit": 96875788.73,
+        "operating_cash_flow": -390807975.7,
+        "reported_gross_margin": 16.4332,
+        "reported_net_margin": 1.518,
+        "reported_roe": 3.1844,
+        "revenue_growth": -0.04301184069221953,
+        "gross_margin_calculated": 0.16433167498112933,
+        "net_margin_calculated": 0.012054028394643288,
+        "ocf_to_revenue_calculated": -0.048627324718565554
+      },
+      {
+        "period": "2025-03-31",
+        "announcement_date": "2025-04-24",
+        "revenue": 1540729225.13,
+        "operating_cost": 1363529123.63,
+        "net_profit": 5846095.7,
+        "operating_cash_flow": -231133993.86,
+        "reported_gross_margin": 11.5011,
+        "reported_net_margin": 0.5981,
+        "reported_roe": 0.1886,
+        "revenue_growth": -0.07869300305258942,
+        "gross_margin_calculated": 0.11501054085934448,
+        "net_margin_calculated": 0.0037943693185327433,
+        "ocf_to_revenue_calculated": -0.15001597301465994
+      },
+      {
+        "period": "2025-06-30",
+        "announcement_date": "2025-08-21",
+        "revenue": 3475780982.37,
+        "operating_cost": 3076790840.09,
+        "net_profit": 28028597.77,
+        "operating_cash_flow": -172441559.99,
+        "reported_gross_margin": 11.4792,
+        "reported_net_margin": 1.0253,
+        "reported_roe": 0.8966,
+        "revenue_growth": -0.10550216135127555,
+        "gross_margin_calculated": 0.11479150852823405,
+        "net_margin_calculated": 0.008063971208821215,
+        "ocf_to_revenue_calculated": -0.04961232047262622
+      },
+      {
+        "period": "2025-09-30",
+        "announcement_date": "2025-10-23",
+        "revenue": 4818917351.39,
+        "operating_cost": 4219150700.98,
+        "net_profit": 6885622.87,
+        "operating_cash_flow": 183224769.77,
+        "reported_gross_margin": 12.4461,
+        "reported_net_margin": 0.3907,
+        "reported_roe": 0.2209,
+        "revenue_growth": -0.14615977501423194,
+        "gross_margin_calculated": 0.12446087091263347,
+        "net_margin_calculated": 0.0014288734103343494,
+        "ocf_to_revenue_calculated": 0.03802197805221736
+      },
+      {
+        "period": "2025-12-31",
+        "announcement_date": "2026-04-24",
+        "revenue": 7203677806.46,
+        "operating_cost": 6188637691.87,
+        "net_profit": 10858163.44,
+        "operating_cash_flow": 591141237.03,
+        "reported_gross_margin": 14.0906,
+        "reported_net_margin": 0.4274,
+        "reported_roe": 0.3487,
+        "revenue_growth": -0.10366317566774652,
+        "gross_margin_calculated": 0.14090581809194025,
+        "net_margin_calculated": 0.0015073083127430807,
+        "ocf_to_revenue_calculated": 0.08206103228268839
+      },
+      {
+        "period": "2026-03-31",
+        "announcement_date": "2026-04-24",
+        "revenue": 1327478101.38,
+        "operating_cost": 1158642653.11,
+        "net_profit": -6398143.27,
+        "operating_cash_flow": -557081578.81,
+        "reported_gross_margin": 12.7185,
+        "reported_net_margin": -0.2029,
+        "reported_roe": -0.2045,
+        "revenue_growth": -0.13840921576080756,
+        "gross_margin_calculated": 0.12718510994229193,
+        "net_margin_calculated": -0.004819773119683641,
+        "ocf_to_revenue_calculated": -0.4196540630168417
+      },
+      {
+        "period": "2026-06-30",
+        "announcement_date": "2026-08-28",
+        "revenue": 3122895035.88,
+        "operating_cost": 2713483137.92,
+        "net_profit": -6410413.95,
+        "operating_cash_flow": -699090408.17,
+        "reported_gross_margin": 13.11,
+        "reported_net_margin": 0.0329,
+        "reported_roe": -0.2042,
+        "revenue_growth": -0.10152709514204794,
+        "gross_margin_calculated": 0.1311001148793437,
+        "net_margin_calculated": -0.002052715149356152,
+        "ocf_to_revenue_calculated": -0.22385971995149154,
+        "roe_calculated": -0.0020362054312663123
+      }
+    ],
+    "metadata": {
+      "price_volume": {
+        "title": "石化机械价格行为与成交量",
+        "date_range": "2026-01-14 至 2026-09-09",
+        "unit": "价格/元；成交量/股",
+        "series_mapping": "收盘价=close；成交量=volume（柱状）",
+        "sample_count": 160,
+        "missing_count": 0,
+        "as_of_filter_rule": "trade_date <= 2026-09-09；未复权",
+        "source": "Tushare:daily",
+        "adjustment": "未复权；成交量为原始日线口径"
+      },
+      "relative_strength": {
+        "title": "个股相对中证500与行业代理的超额收益",
+        "date_range": "2026-01-14 至 2026-09-09",
+        "unit": "超额收益/%（曲线起点归一为0）",
+        "series_mapping": "蓝线=个股相对中证500；绿线=个股相对行业代理；精确行业线=null",
+        "sample_count": 160,
+        "missing_count": 160,
+        "as_of_filter_rule": "各序列交易日期交集且 <= 2026-09-09；未复权；精确行业基准不可用",
+        "benchmark_scope": "精确行业缺失；行业代理=专用设备/BK0910，仅作辅助",
+        "source": "个股/中证500：Tushare:daily；行业代理：东方财富板块历史日K；精确行业基准缺失时不作等同解释",
+        "adjustment": "未复权，起点归一为0；行业线为空时显示数据不足"
+      },
+      "financial_trend": {
+        "title": "财务趋势标准化指数",
+        "date_range": "2023-09-30 至 2026-06-30",
+        "unit": "标准化指数（无量纲）",
+        "series_mapping": "蓝线=营业收入；红线=归母净利润；绿线=经营现金流；各序列首个有效点绝对值=100",
+        "sample_count": 12,
+        "missing_count": 5,
+        "as_of_filter_rule": "公告日期 <= 2026-09-09；报告期显示但不作为过滤条件",
+        "standardization": "收入、利润、经营现金流分别独立标准化；负值保留符号；不共用原始金额坐标轴",
+        "source": "Tushare:income/cashflow/fina_indicator",
+        "adjustment": "不适用；财务金额按公告日截断"
+      }
+    }
+  }
+}

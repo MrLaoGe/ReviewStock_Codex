@@ -1,0 +1,1049 @@
+{
+  "date": "2026-08-03",
+  "source": {
+    "review": "data\\workspace\\outputs\\daily_reviews\\2026-08-03_a_share_review.md",
+    "premarket": null,
+    "intraday_notes": [],
+    "market_data": "zhituapi:hs/pool/qsgc+ztgc+zbgc",
+    "market_data_coverage": {
+      "available_days": 5,
+      "requested_days": 5,
+      "missing_dates": [],
+      "target_available": true,
+      "reference_date": "2026-08-03",
+      "is_reference": false
+    }
+  },
+  "market": {
+    "market_stage": "main_uptrend",
+    "market_score": 91,
+    "trend_channel": "right_side_uptrend",
+    "right_side": true,
+    "risk_appetite": "medium",
+    "action_bias": "light_trial",
+    "indexes": [
+      "上证指数：3809.66，-0.59%。",
+      "深证成指：13448.29，-0.96%。",
+      "创业板指：3302.55，-1.24%。"
+    ],
+    "evidence": [
+      "活跃池 180，强势池 112，涨停池 75，炸板池 16",
+      "最佳主线强度 96，活跃池较近期均值变化 -132.2"
+    ],
+    "risk_points": [
+      "活跃池较近期均值收缩：当前 180，近期均值 312.2"
+    ],
+    "invalidation": [
+      "活跃池连续收缩",
+      "炸板率继续抬升",
+      "最强主线跌破强势池连续性"
+    ],
+    "breadth": {
+      "active_count": 180,
+      "strong_pool_count": 112,
+      "limit_up_count": 75,
+      "bomb_count": 16,
+      "bomb_ratio": 0.0856,
+      "active_delta_vs_recent_avg": -132.25,
+      "best_mainline_strength": 96,
+      "reference_date": "2026-08-03",
+      "is_reference": false
+    },
+    "data_status": {
+      "available_days": 5,
+      "requested_days": 5,
+      "missing_dates": [],
+      "target_available": true,
+      "reference_date": "2026-08-03",
+      "is_reference": false
+    }
+  },
+  "mainlines": [
+    {
+      "name": "电力",
+      "strength": 96,
+      "phase": "main-rise",
+      "lifecycle_day": 5,
+      "role": "main_attack",
+      "current_active_count": 16,
+      "strong_count": 6,
+      "limit_up_count": 12,
+      "bomb_count": 1,
+      "amount_yi": 117.98,
+      "avg_pct": 9.26,
+      "persistence_days": 5,
+      "capital_proxy": "active_pool_amount",
+      "core_evidence": [
+        "当前活跃 16 只，强势池 6 只，涨停池 12 只，炸板池 1 只",
+        "活跃成交额代理 117.98 亿，平均涨幅 9.26%，近 5 个样本日出现 5 日"
+      ],
+      "risk_evidence": [],
+      "failure_signal": [
+        "强势池连续收缩",
+        "炸板占比继续上升",
+        "核心高开低走且次日不修复"
+      ]
+    },
+    {
+      "name": "IT服务Ⅱ",
+      "strength": 76,
+      "phase": "main-rise",
+      "lifecycle_day": 5,
+      "role": "main_attack",
+      "current_active_count": 5,
+      "strong_count": 3,
+      "limit_up_count": 3,
+      "bomb_count": 0,
+      "amount_yi": 38.33,
+      "avg_pct": 7.03,
+      "persistence_days": 5,
+      "capital_proxy": "active_pool_amount",
+      "core_evidence": [
+        "当前活跃 5 只，强势池 3 只，涨停池 3 只，炸板池 0 只",
+        "活跃成交额代理 38.33 亿，平均涨幅 7.03%，近 5 个样本日出现 5 日"
+      ],
+      "risk_evidence": [],
+      "failure_signal": [
+        "强势池连续收缩",
+        "炸板占比继续上升",
+        "核心高开低走且次日不修复"
+      ]
+    },
+    {
+      "name": "银行Ⅱ",
+      "strength": 74,
+      "phase": "confirm",
+      "lifecycle_day": 2,
+      "role": "main_attack",
+      "current_active_count": 22,
+      "strong_count": 22,
+      "limit_up_count": 0,
+      "bomb_count": 0,
+      "amount_yi": 104.75,
+      "avg_pct": 1.37,
+      "persistence_days": 2,
+      "capital_proxy": "active_pool_amount",
+      "core_evidence": [
+        "当前活跃 22 只，强势池 22 只，涨停池 0 只，炸板池 0 只",
+        "活跃成交额代理 104.75 亿，平均涨幅 1.37%，近 5 个样本日出现 2 日"
+      ],
+      "risk_evidence": [],
+      "failure_signal": [
+        "强势池连续收缩",
+        "炸板占比继续上升",
+        "核心高开低走且次日不修复"
+      ]
+    },
+    {
+      "name": "航运港口",
+      "strength": 71,
+      "phase": "main-rise",
+      "lifecycle_day": 4,
+      "role": "main_attack",
+      "current_active_count": 7,
+      "strong_count": 7,
+      "limit_up_count": 0,
+      "bomb_count": 0,
+      "amount_yi": 30.4,
+      "avg_pct": 1.23,
+      "persistence_days": 4,
+      "capital_proxy": "active_pool_amount",
+      "core_evidence": [
+        "当前活跃 7 只，强势池 7 只，涨停池 0 只，炸板池 0 只",
+        "活跃成交额代理 30.40 亿，平均涨幅 1.23%，近 5 个样本日出现 4 日"
+      ],
+      "risk_evidence": [],
+      "failure_signal": [
+        "强势池连续收缩",
+        "炸板占比继续上升",
+        "核心高开低走且次日不修复"
+      ]
+    },
+    {
+      "name": "机器人",
+      "strength": 68,
+      "phase": "divergence",
+      "lifecycle_day": 5,
+      "role": "main_attack",
+      "current_active_count": 8,
+      "strong_count": 2,
+      "limit_up_count": 6,
+      "bomb_count": 2,
+      "amount_yi": 91.0,
+      "avg_pct": 12.0,
+      "persistence_days": 5,
+      "capital_proxy": "active_pool_amount",
+      "core_evidence": [
+        "当前活跃 8 只，强势池 2 只，涨停池 6 只，炸板池 2 只",
+        "活跃成交额代理 91.00 亿，平均涨幅 12.00%，近 5 个样本日出现 5 日"
+      ],
+      "risk_evidence": [
+        "活跃股数量较近期均值收缩 8/15.8"
+      ],
+      "failure_signal": [
+        "强势池连续收缩",
+        "炸板占比继续上升",
+        "核心高开低走且次日不修复"
+      ]
+    },
+    {
+      "name": "中药Ⅱ",
+      "strength": 67,
+      "phase": "confirm",
+      "lifecycle_day": 3,
+      "role": "main_attack",
+      "current_active_count": 5,
+      "strong_count": 5,
+      "limit_up_count": 0,
+      "bomb_count": 0,
+      "amount_yi": 20.88,
+      "avg_pct": 2.0,
+      "persistence_days": 3,
+      "capital_proxy": "active_pool_amount",
+      "core_evidence": [
+        "当前活跃 5 只，强势池 5 只，涨停池 0 只，炸板池 0 只",
+        "活跃成交额代理 20.88 亿，平均涨幅 2.00%，近 5 个样本日出现 3 日"
+      ],
+      "risk_evidence": [],
+      "failure_signal": [
+        "强势池连续收缩",
+        "炸板占比继续上升",
+        "核心高开低走且次日不修复"
+      ]
+    },
+    {
+      "name": "饮料乳品",
+      "strength": 64,
+      "phase": "main-rise",
+      "lifecycle_day": 4,
+      "role": "rotation",
+      "current_active_count": 4,
+      "strong_count": 3,
+      "limit_up_count": 2,
+      "bomb_count": 0,
+      "amount_yi": 19.2,
+      "avg_pct": 5.84,
+      "persistence_days": 4,
+      "capital_proxy": "active_pool_amount",
+      "core_evidence": [
+        "当前活跃 4 只，强势池 3 只，涨停池 2 只，炸板池 0 只",
+        "活跃成交额代理 19.20 亿，平均涨幅 5.84%，近 5 个样本日出现 4 日"
+      ],
+      "risk_evidence": [],
+      "failure_signal": [
+        "强势池连续收缩",
+        "炸板占比继续上升",
+        "核心高开低走且次日不修复"
+      ]
+    },
+    {
+      "name": "计算机设",
+      "strength": 61,
+      "phase": "main-rise",
+      "lifecycle_day": 5,
+      "role": "rotation",
+      "current_active_count": 4,
+      "strong_count": 2,
+      "limit_up_count": 3,
+      "bomb_count": 0,
+      "amount_yi": 61.28,
+      "avg_pct": 10.21,
+      "persistence_days": 5,
+      "capital_proxy": "active_pool_amount",
+      "core_evidence": [
+        "当前活跃 4 只，强势池 2 只，涨停池 3 只，炸板池 0 只",
+        "活跃成交额代理 61.28 亿，平均涨幅 10.21%，近 5 个样本日出现 5 日"
+      ],
+      "risk_evidence": [],
+      "failure_signal": [
+        "强势池连续收缩",
+        "炸板占比继续上升",
+        "核心高开低走且次日不修复"
+      ]
+    }
+  ],
+  "stocks": [
+    {
+      "stock": "金龙羽",
+      "code": "002882",
+      "mainline": "电力",
+      "labels": [
+        "电力"
+      ],
+      "role": "elastic_front",
+      "setup": "right_side_trend_push",
+      "selection_score": 80,
+      "grade": "A",
+      "entry_trigger": [
+        "主线强势池维持",
+        "个股放量但不滞涨，分时回踩均价线承接"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "avoid_reason": [],
+      "reference_note": "",
+      "market_data": {
+        "pools": [
+          "qsgc"
+        ],
+        "pct": 6.106194972991943,
+        "amount_yi": 6.461,
+        "turnover": 11.500521659851074,
+        "market_cap_yi": 103.81,
+        "limit_count": 4
+      }
+    },
+    {
+      "stock": "立新能源",
+      "code": "001258",
+      "mainline": "电力",
+      "labels": [
+        "电力"
+      ],
+      "role": "trend_anchor",
+      "setup": "trend_holding",
+      "selection_score": 78,
+      "grade": "A",
+      "entry_trigger": [
+        "主线强势池维持",
+        "个股放量但不滞涨，分时回踩均价线承接"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "avoid_reason": [],
+      "reference_note": "",
+      "market_data": {
+        "pools": [
+          "qsgc"
+        ],
+        "pct": 3.160454034805298,
+        "amount_yi": 17.852,
+        "turnover": 15.17466926574707,
+        "market_cap_yi": 118.81,
+        "limit_count": 13
+      }
+    },
+    {
+      "stock": "税友股份",
+      "code": "603171",
+      "mainline": "IT服务Ⅱ",
+      "labels": [
+        "IT服务Ⅱ"
+      ],
+      "role": "elastic_front",
+      "setup": "trend_holding",
+      "selection_score": 63,
+      "grade": "B",
+      "entry_trigger": [
+        "主线强势池维持",
+        "个股放量但不滞涨，分时回踩均价线承接"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "avoid_reason": [],
+      "reference_note": "",
+      "market_data": {
+        "pools": [
+          "qsgc"
+        ],
+        "pct": 1.0083296298980713,
+        "amount_yi": 11.401,
+        "turnover": 6.049187183380127,
+        "market_cap_yi": 187.24,
+        "limit_count": 3
+      }
+    },
+    {
+      "stock": "兰州银行",
+      "code": "001227",
+      "mainline": "银行Ⅱ",
+      "labels": [
+        "银行Ⅱ"
+      ],
+      "role": "elastic_front",
+      "setup": "trend_holding",
+      "selection_score": 62,
+      "grade": "B",
+      "entry_trigger": [
+        "主线强势池维持",
+        "个股放量但不滞涨，分时回踩均价线承接"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "avoid_reason": [],
+      "reference_note": "",
+      "market_data": {
+        "pools": [
+          "qsgc"
+        ],
+        "pct": 2.7149322032928467,
+        "amount_yi": 3.151,
+        "turnover": 3.3197436332702637,
+        "market_cap_yi": 129.29,
+        "limit_count": 0
+      }
+    },
+    {
+      "stock": "贵阳银行",
+      "code": "601997",
+      "mainline": "银行Ⅱ",
+      "labels": [
+        "银行Ⅱ"
+      ],
+      "role": "elastic_front",
+      "setup": "trend_holding",
+      "selection_score": 62,
+      "grade": "B",
+      "entry_trigger": [
+        "主线强势池维持",
+        "个股放量但不滞涨，分时回踩均价线承接"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "avoid_reason": [],
+      "reference_note": "",
+      "market_data": {
+        "pools": [
+          "qsgc"
+        ],
+        "pct": 1.7301037311553955,
+        "amount_yi": 4.486,
+        "turnover": 2.0999090671539307,
+        "market_cap_yi": 214.98,
+        "limit_count": 0
+      }
+    },
+    {
+      "stock": "唐山港",
+      "code": "601000",
+      "mainline": "航运港口",
+      "labels": [
+        "航运港口"
+      ],
+      "role": "elastic_front",
+      "setup": "trend_holding",
+      "selection_score": 61,
+      "grade": "C",
+      "entry_trigger": [
+        "主线强势池维持",
+        "个股放量但不滞涨，分时回踩均价线承接"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "avoid_reason": [],
+      "reference_note": "",
+      "market_data": {
+        "pools": [
+          "qsgc"
+        ],
+        "pct": 2.0618555545806885,
+        "amount_yi": 3.572,
+        "turnover": 1.2173315286636353,
+        "market_cap_yi": 293.33,
+        "limit_count": 0
+      }
+    },
+    {
+      "stock": "沪农商行",
+      "code": "601825",
+      "mainline": "银行Ⅱ",
+      "labels": [
+        "银行Ⅱ"
+      ],
+      "role": "trend_anchor",
+      "setup": "trend_holding",
+      "selection_score": 61,
+      "grade": "C",
+      "entry_trigger": [
+        "主线强势池维持",
+        "个股放量但不滞涨，分时回踩均价线承接"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "avoid_reason": [],
+      "reference_note": "",
+      "market_data": {
+        "pools": [
+          "qsgc"
+        ],
+        "pct": 1.9790453910827637,
+        "amount_yi": 4.285,
+        "turnover": 0.5261653661727905,
+        "market_cap_yi": 844.85,
+        "limit_count": 0
+      }
+    },
+    {
+      "stock": "瑞丰银行",
+      "code": "601528",
+      "mainline": "银行Ⅱ",
+      "labels": [
+        "银行Ⅱ"
+      ],
+      "role": "elastic_front",
+      "setup": "trend_holding",
+      "selection_score": 60,
+      "grade": "C",
+      "entry_trigger": [
+        "主线强势池维持",
+        "个股放量但不滞涨，分时回踩均价线承接"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "avoid_reason": [],
+      "reference_note": "",
+      "market_data": {
+        "pools": [
+          "qsgc"
+        ],
+        "pct": 3.155818462371826,
+        "amount_yi": 1.705,
+        "turnover": 1.779152512550354,
+        "market_cap_yi": 102.62,
+        "limit_count": 0
+      }
+    },
+    {
+      "stock": "海兴电力",
+      "code": "603556",
+      "mainline": "电力",
+      "labels": [
+        "电力"
+      ],
+      "role": "elastic_front",
+      "setup": "trend_holding",
+      "selection_score": 59,
+      "grade": "C",
+      "entry_trigger": [
+        "主线强势池维持",
+        "个股放量但不滞涨，分时回踩均价线承接"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "avoid_reason": [],
+      "reference_note": "",
+      "market_data": {
+        "pools": [
+          "qsgc"
+        ],
+        "pct": 0.0,
+        "amount_yi": 4.162,
+        "turnover": 3.2193260192871094,
+        "market_cap_yi": 129.49,
+        "limit_count": 4
+      }
+    },
+    {
+      "stock": "中远海特",
+      "code": "600428",
+      "mainline": "航运港口",
+      "labels": [
+        "航运港口"
+      ],
+      "role": "trend_anchor",
+      "setup": "trend_holding",
+      "selection_score": 58,
+      "grade": "C",
+      "entry_trigger": [
+        "主线强势池维持",
+        "个股放量但不滞涨，分时回踩均价线承接"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "avoid_reason": [],
+      "reference_note": "",
+      "market_data": {
+        "pools": [
+          "qsgc"
+        ],
+        "pct": 0.35366931557655334,
+        "amount_yi": 6.838,
+        "turnover": 2.4732511043548584,
+        "market_cap_yi": 311.43,
+        "limit_count": 0
+      }
+    },
+    {
+      "stock": "美利云",
+      "code": "000815",
+      "mainline": "IT服务Ⅱ",
+      "labels": [
+        "IT服务Ⅱ"
+      ],
+      "role": "core_leader",
+      "setup": "limit_up_core",
+      "selection_score": 57,
+      "grade": "avoid",
+      "entry_trigger": [
+        "主线强势池维持",
+        "个股放量但不滞涨，分时回踩均价线承接"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "avoid_reason": [
+        "接近涨停，追价不可执行"
+      ],
+      "reference_note": "",
+      "market_data": {
+        "pools": [
+          "qsgc",
+          "ztgc"
+        ],
+        "pct": 10.013175010681152,
+        "amount_yi": 15.257,
+        "turnover": 13.328880310058594,
+        "market_cap_yi": 116.11,
+        "limit_count": 11
+      }
+    },
+    {
+      "stock": "长沙银行",
+      "code": "601577",
+      "mainline": "银行Ⅱ",
+      "labels": [
+        "银行Ⅱ"
+      ],
+      "role": "trend_anchor",
+      "setup": "trend_holding",
+      "selection_score": 56,
+      "grade": "C",
+      "entry_trigger": [
+        "主线强势池维持",
+        "个股放量但不滞涨，分时回踩均价线承接"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "avoid_reason": [],
+      "reference_note": "",
+      "market_data": {
+        "pools": [
+          "qsgc"
+        ],
+        "pct": 1.8887722492218018,
+        "amount_yi": 2.359,
+        "turnover": 0.6088589429855347,
+        "market_cap_yi": 390.49,
+        "limit_count": 0
+      }
+    },
+    {
+      "stock": "民生银行",
+      "code": "600016",
+      "mainline": "银行Ⅱ",
+      "labels": [
+        "银行Ⅱ"
+      ],
+      "role": "trend_anchor",
+      "setup": "trend_holding",
+      "selection_score": 56,
+      "grade": "C",
+      "entry_trigger": [
+        "主线强势池维持",
+        "个股放量但不滞涨，分时回踩均价线承接"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "avoid_reason": [],
+      "reference_note": "",
+      "market_data": {
+        "pools": [
+          "qsgc"
+        ],
+        "pct": 0.8287292718887329,
+        "amount_yi": 10.812,
+        "turnover": 0.8360079526901245,
+        "market_cap_yi": 1598.06,
+        "limit_count": 0
+      }
+    },
+    {
+      "stock": "中远海控",
+      "code": "601919",
+      "mainline": "航运港口",
+      "labels": [
+        "航运港口"
+      ],
+      "role": "trend_anchor",
+      "setup": "trend_holding",
+      "selection_score": 56,
+      "grade": "C",
+      "entry_trigger": [
+        "主线强势池维持",
+        "个股放量但不滞涨，分时回踩均价线承接"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "avoid_reason": [],
+      "reference_note": "",
+      "market_data": {
+        "pools": [
+          "qsgc"
+        ],
+        "pct": 0.575815737247467,
+        "amount_yi": 13.279,
+        "turnover": 0.6745753288269043,
+        "market_cap_yi": 2400.15,
+        "limit_count": 0
+      }
+    },
+    {
+      "stock": "平安银行",
+      "code": "000001",
+      "mainline": "银行Ⅱ",
+      "labels": [
+        "银行Ⅱ"
+      ],
+      "role": "trend_anchor",
+      "setup": "trend_holding",
+      "selection_score": 56,
+      "grade": "C",
+      "entry_trigger": [
+        "主线强势池维持",
+        "个股放量但不滞涨，分时回踩均价线承接"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "avoid_reason": [],
+      "reference_note": "",
+      "market_data": {
+        "pools": [
+          "qsgc"
+        ],
+        "pct": 0.0,
+        "amount_yi": 12.293,
+        "turnover": 0.5466725826263428,
+        "market_cap_yi": 2254.97,
+        "limit_count": 0
+      }
+    }
+  ],
+  "plans": [
+    {
+      "stock": "金龙羽",
+      "code": "002882",
+      "setup": "right_side_trend_push",
+      "observation_zone": "主线强势股池延续、个股分时承接位、前高/箱体上沿压力区",
+      "entry_trigger": [
+        "主线强势池维持",
+        "个股放量但不滞涨，分时回踩均价线承接"
+      ],
+      "confirmation": [
+        "所属主线强势池不收缩",
+        "放量不滞涨",
+        "收盘站稳关键位"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "target_zone_1": "前高、涨停价附近或箱体上沿压力区",
+      "target_zone_2": "主线继续扩散后的趋势延伸区，需用次日市场池复核",
+      "position_mode": "standard",
+      "holding_assumption": "swing",
+      "failure_action": "跌破风险线或主线退潮时降级/退出/重置模型"
+    },
+    {
+      "stock": "立新能源",
+      "code": "001258",
+      "setup": "trend_holding",
+      "observation_zone": "主线强势股池延续、个股分时承接位、前高/箱体上沿压力区",
+      "entry_trigger": [
+        "主线强势池维持",
+        "个股放量但不滞涨，分时回踩均价线承接"
+      ],
+      "confirmation": [
+        "所属主线强势池不收缩",
+        "放量不滞涨",
+        "收盘站稳关键位"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "target_zone_1": "前高、涨停价附近或箱体上沿压力区",
+      "target_zone_2": "主线继续扩散后的趋势延伸区，需用次日市场池复核",
+      "position_mode": "standard",
+      "holding_assumption": "swing",
+      "failure_action": "跌破风险线或主线退潮时降级/退出/重置模型"
+    },
+    {
+      "stock": "税友股份",
+      "code": "603171",
+      "setup": "trend_holding",
+      "observation_zone": "主线强势股池延续、个股分时承接位、前高/箱体上沿压力区",
+      "entry_trigger": [
+        "主线强势池维持",
+        "个股放量但不滞涨，分时回踩均价线承接"
+      ],
+      "confirmation": [
+        "所属主线强势池不收缩",
+        "放量不滞涨",
+        "收盘站稳关键位"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "target_zone_1": "前高、涨停价附近或箱体上沿压力区",
+      "target_zone_2": "主线继续扩散后的趋势延伸区，需用次日市场池复核",
+      "position_mode": "light_trial",
+      "holding_assumption": "swing",
+      "failure_action": "跌破风险线或主线退潮时降级/退出/重置模型"
+    },
+    {
+      "stock": "兰州银行",
+      "code": "001227",
+      "setup": "trend_holding",
+      "observation_zone": "主线强势股池延续、个股分时承接位、前高/箱体上沿压力区",
+      "entry_trigger": [
+        "主线强势池维持",
+        "个股放量但不滞涨，分时回踩均价线承接"
+      ],
+      "confirmation": [
+        "所属主线强势池不收缩",
+        "放量不滞涨",
+        "收盘站稳关键位"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "target_zone_1": "前高、涨停价附近或箱体上沿压力区",
+      "target_zone_2": "主线继续扩散后的趋势延伸区，需用次日市场池复核",
+      "position_mode": "light_trial",
+      "holding_assumption": "swing",
+      "failure_action": "跌破风险线或主线退潮时降级/退出/重置模型"
+    },
+    {
+      "stock": "贵阳银行",
+      "code": "601997",
+      "setup": "trend_holding",
+      "observation_zone": "主线强势股池延续、个股分时承接位、前高/箱体上沿压力区",
+      "entry_trigger": [
+        "主线强势池维持",
+        "个股放量但不滞涨，分时回踩均价线承接"
+      ],
+      "confirmation": [
+        "所属主线强势池不收缩",
+        "放量不滞涨",
+        "收盘站稳关键位"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "target_zone_1": "前高、涨停价附近或箱体上沿压力区",
+      "target_zone_2": "主线继续扩散后的趋势延伸区，需用次日市场池复核",
+      "position_mode": "light_trial",
+      "holding_assumption": "swing",
+      "failure_action": "跌破风险线或主线退潮时降级/退出/重置模型"
+    },
+    {
+      "stock": "唐山港",
+      "code": "601000",
+      "setup": "trend_holding",
+      "observation_zone": "主线强势股池延续、个股分时承接位、前高/箱体上沿压力区",
+      "entry_trigger": [
+        "主线强势池维持",
+        "个股放量但不滞涨，分时回踩均价线承接"
+      ],
+      "confirmation": [
+        "所属主线强势池不收缩",
+        "放量不滞涨",
+        "收盘站稳关键位"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "target_zone_1": "前高、涨停价附近或箱体上沿压力区",
+      "target_zone_2": "主线继续扩散后的趋势延伸区，需用次日市场池复核",
+      "position_mode": "watch",
+      "holding_assumption": "swing",
+      "failure_action": "跌破风险线或主线退潮时降级/退出/重置模型"
+    },
+    {
+      "stock": "沪农商行",
+      "code": "601825",
+      "setup": "trend_holding",
+      "observation_zone": "主线强势股池延续、个股分时承接位、前高/箱体上沿压力区",
+      "entry_trigger": [
+        "主线强势池维持",
+        "个股放量但不滞涨，分时回踩均价线承接"
+      ],
+      "confirmation": [
+        "所属主线强势池不收缩",
+        "放量不滞涨",
+        "收盘站稳关键位"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "target_zone_1": "前高、涨停价附近或箱体上沿压力区",
+      "target_zone_2": "主线继续扩散后的趋势延伸区，需用次日市场池复核",
+      "position_mode": "watch",
+      "holding_assumption": "swing",
+      "failure_action": "跌破风险线或主线退潮时降级/退出/重置模型"
+    },
+    {
+      "stock": "瑞丰银行",
+      "code": "601528",
+      "setup": "trend_holding",
+      "observation_zone": "主线强势股池延续、个股分时承接位、前高/箱体上沿压力区",
+      "entry_trigger": [
+        "主线强势池维持",
+        "个股放量但不滞涨，分时回踩均价线承接"
+      ],
+      "confirmation": [
+        "所属主线强势池不收缩",
+        "放量不滞涨",
+        "收盘站稳关键位"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "target_zone_1": "前高、涨停价附近或箱体上沿压力区",
+      "target_zone_2": "主线继续扩散后的趋势延伸区，需用次日市场池复核",
+      "position_mode": "watch",
+      "holding_assumption": "swing",
+      "failure_action": "跌破风险线或主线退潮时降级/退出/重置模型"
+    },
+    {
+      "stock": "海兴电力",
+      "code": "603556",
+      "setup": "trend_holding",
+      "observation_zone": "主线强势股池延续、个股分时承接位、前高/箱体上沿压力区",
+      "entry_trigger": [
+        "主线强势池维持",
+        "个股放量但不滞涨，分时回踩均价线承接"
+      ],
+      "confirmation": [
+        "所属主线强势池不收缩",
+        "放量不滞涨",
+        "收盘站稳关键位"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "target_zone_1": "前高、涨停价附近或箱体上沿压力区",
+      "target_zone_2": "主线继续扩散后的趋势延伸区，需用次日市场池复核",
+      "position_mode": "watch",
+      "holding_assumption": "swing",
+      "failure_action": "跌破风险线或主线退潮时降级/退出/重置模型"
+    },
+    {
+      "stock": "中远海特",
+      "code": "600428",
+      "setup": "trend_holding",
+      "observation_zone": "主线强势股池延续、个股分时承接位、前高/箱体上沿压力区",
+      "entry_trigger": [
+        "主线强势池维持",
+        "个股放量但不滞涨，分时回踩均价线承接"
+      ],
+      "confirmation": [
+        "所属主线强势池不收缩",
+        "放量不滞涨",
+        "收盘站稳关键位"
+      ],
+      "risk_line": [
+        "跌破分时均价线后不能收回",
+        "跌出强势股池且所属主线同步收缩"
+      ],
+      "target_zone_1": "前高、涨停价附近或箱体上沿压力区",
+      "target_zone_2": "主线继续扩散后的趋势延伸区，需用次日市场池复核",
+      "position_mode": "watch",
+      "holding_assumption": "swing",
+      "failure_action": "跌破风险线或主线退潮时降级/退出/重置模型"
+    }
+  ],
+  "top_risk": {
+    "top_risk_level": "caution",
+    "reason": [
+      "分化",
+      "破位",
+      "兑现",
+      "活跃池明显收缩"
+    ],
+    "affected_mainlines": [
+      "机器人"
+    ],
+    "affected_stocks": [],
+    "required_action": "stop_adding",
+    "avoid_sectors": [
+      {
+        "name": "机器人",
+        "reason": "主线分歧/炸板/收缩压力，需要规避后排追高",
+        "strength": 68
+      }
+    ]
+  },
+  "cycle_discipline": {
+    "current_assumption": "2026-06-22 老蟹盘后观点：本轮逼空行情开始，主攻大科技及上下游。",
+    "base_node": "2026-06-12 为第 55 个交易日",
+    "emotion_watch": "7 月中旬若情绪接近 80，开始大幅降风险，只保留小仓位试错。",
+    "variation_window": "7 月底附近关注第 88/89 个交易日变盘窗口，变盘线之前执行清仓规避风险纪律。",
+    "validation": [
+      "大科技主线持续扩散",
+      "核心中军承接不破",
+      "情绪仍低于买盘枯竭区",
+      "炸板压力不快速恶化"
+    ],
+    "failure": [
+      "情绪提前接近 80",
+      "核心高开低走且次日不修复",
+      "炸板率快速抬升",
+      "主线从科技扩散到后排弱补涨"
+    ]
+  },
+  "data_quality": {
+    "market_pool_available": true,
+    "fetch_errors": [
+      {
+        "pool": "zbgc",
+        "source": "zhituapi-plus",
+        "token_index": "0",
+        "error": "TimeoutError('The read operation timed out')"
+      }
+    ],
+    "financial_filter": {
+      "checked": 0,
+      "excluded": 0,
+      "data_gap": 40,
+      "errors": []
+    },
+    "rule": "候选股只来自知兔市场池/本地市场池缓存；不从 review_stock_pool.xlsx、持仓复盘表或每日复盘表格生成候选；确认连续两年亏损的股票硬过滤排除。"
+  }
+}

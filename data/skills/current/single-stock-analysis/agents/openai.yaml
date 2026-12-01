@@ -1,0 +1,3 @@
+display_name: "个股分析"
+short_description: "面向中短线、波段和趋势交易的 A 股个股深度分析，并生成固定 HTML 报告。"
+default_prompt: "使用 个股分析，按小蟹 3.0 规则完成全面分析并生成固定格式 HTML 报告。"

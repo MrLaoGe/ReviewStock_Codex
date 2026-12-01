@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="1152" viewBox="0 0 2048 1152">
+  <defs>
+    <style>
+      .title{font-family:"Microsoft YaHei","Noto Sans SC",Arial,sans-serif;font-weight:800;fill:#071426}
+      .text{font-family:"Microsoft YaHei","Noto Sans SC",Arial,sans-serif;fill:#071426}
+      .muted{fill:#56657a}
+      .red{fill:#e5252a}.blue{fill:#2d70ff}.green{fill:#16a34a}.orange{fill:#ff7a1a}.gray{fill:#66758a}.purple{fill:#8b45ff}
+      .card{fill:#fffdf8;stroke:#eadcc7;stroke-width:2.2}
+      .panel-title{font-size:31px;font-weight:800}
+      .box-title{font-size:34px;font-weight:800}
+      .small{font-size:22px}.mid{font-size:26px}.big{font-size:40px;font-weight:800}
+    </style>
+  </defs>
+
+  <rect width="2048" height="1152" fill="#f7f2eb"/>
+
+  <text x="78" y="74" class="title" font-size="44">中超控股 002471：分时与全天策略规划</text>
+  <text x="78" y="126" class="text muted" font-size="24">2026-05-28 盘中 · 截至 09:51 · 当前 7.33 / -1.87% · 成交额约 0.84 亿 · 只画已发生分时</text>
+
+  <rect x="56" y="140" width="1272" height="854" rx="26" class="card"/>
+  <rect x="1368" y="140" width="624" height="854" rx="26" class="card"/>
+
+  <text x="90" y="194" class="title panel-title">分时图：价位标签贴合对应水平线</text>
+
+  <!-- chart area -->
+  <rect x="256" y="206" width="1016" height="698" fill="#fbfdff" stroke="#d8dee8" stroke-width="2"/>
+
+  <!-- zones -->
+  <rect x="256" y="206" width="1016" height="337" fill="#fbe2e2" opacity="0.86"/>
+  <rect x="256" y="543" width="1016" height="175" fill="#e7f0ff" opacity="0.9"/>
+  <rect x="256" y="718" width="1016" height="186" fill="#eefbf0" opacity="0.88"/>
+
+  <!-- x grid labels -->
+  <text x="228" y="952" class="text muted small">09:30</text>
+  <text x="476" y="952" class="text muted small">09:35</text>
+  <text x="724" y="952" class="text muted small">09:40</text>
+  <text x="972" y="952" class="text muted small">09:45</text>
+  <text x="1188" y="952" class="text muted small">09:51</text>
+
+  <!-- levels: mapping price 7.10-7.70; MA21 remains inside the chart frame -->
+  <!-- y = 904 - (price-7.10)/0.60*698 -->
+  <line x1="256" y1="229.3" x2="1272" y2="229.3" stroke="#8b45ff" stroke-width="2.5" stroke-dasharray="28 24"/>
+  <line x1="256" y1="508.5" x2="1272" y2="508.5" stroke="#e5252a" stroke-width="2"/>
+  <line x1="256" y1="543.4" x2="1272" y2="543.4" stroke="#ff7a1a" stroke-width="2"/>
+  <line x1="256" y1="624.8" x2="1272" y2="624.8" stroke="#2d70ff" stroke-width="2"/>
+  <line x1="256" y1="717.8" x2="1272" y2="717.8" stroke="#16a34a" stroke-width="2"/>
+  <line x1="256" y1="834.1" x2="1272" y2="834.1" stroke="#66758a" stroke-width="2.2" stroke-dasharray="28 24"/>
+
+  <!-- left tags -->
+  <rect x="86" y="215" width="164" height="28" fill="#fff" stroke="#8b45ff" stroke-width="2"/>
+  <text x="96" y="237" class="text purple small" font-weight="800">7.68 MA21</text>
+  <line x1="250" y1="229" x2="256" y2="229.3" stroke="#8b45ff" stroke-width="2"/>
+
+  <rect x="86" y="494" width="164" height="28" fill="#fff" stroke="#e5252a" stroke-width="2"/>
+  <text x="96" y="516" class="text red small" font-weight="800">7.44 高点</text>
+  <line x1="250" y1="508" x2="256" y2="508.5" stroke="#e5252a" stroke-width="2"/>
+
+  <rect x="86" y="529" width="164" height="28" fill="#fff" stroke="#ff7a1a" stroke-width="2"/>
+  <text x="96" y="551" class="text orange small" font-weight="800">7.41 S区</text>
+  <line x1="250" y1="543" x2="256" y2="543.4" stroke="#ff7a1a" stroke-width="2"/>
+
+  <rect x="86" y="611" width="164" height="28" fill="#fff" stroke="#2d70ff" stroke-width="2"/>
+  <text x="96" y="633" class="text blue small" font-weight="800">7.34 均价</text>
+  <line x1="250" y1="625" x2="256" y2="624.8" stroke="#2d70ff" stroke-width="2"/>
+
+  <rect x="86" y="704" width="164" height="28" fill="#fff" stroke="#16a34a" stroke-width="2"/>
+  <text x="96" y="726" class="text green small" font-weight="800">7.26 防守</text>
+  <line x1="250" y1="718" x2="256" y2="717.8" stroke="#16a34a" stroke-width="2"/>
+
+  <rect x="86" y="820" width="164" height="28" fill="#fff" stroke="#66758a" stroke-width="2"/>
+  <text x="96" y="842" class="text gray small" font-weight="800">7.16 前低</text>
+  <line x1="250" y1="834" x2="256" y2="834.1" stroke="#66758a" stroke-width="2"/>
+
+  <!-- price path, only 09:30-09:51 -->
+  <polyline fill="none" stroke="#0c4064" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" points="256,624.8 304.4,671.3 352.8,578.3 401.1,555.0 449.5,578.3 497.9,555.0 546.3,566.7 594.7,578.3 643.0,578.3 691.4,613.2 739.8,624.8 788.2,671.3 836.6,648.2 884.9,636.5 933.3,659.8 981.7,659.8 1030.1,636.5 1078.5,636.5 1126.8,648.2 1175.2,648.2 1223.6,648.2 1272,636.5"/>
+  <polyline fill="none" stroke="#24aee8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" points="256,624.8 304.4,671.3 352.8,578.3 401.1,555.0 449.5,578.3 497.9,555.0 546.3,566.7 594.7,578.3 643.0,578.3 691.4,613.2 739.8,624.8 788.2,671.3 836.6,648.2 884.9,636.5 933.3,659.8 981.7,659.8 1030.1,636.5 1078.5,636.5 1126.8,648.2 1175.2,648.2 1223.6,648.2 1272,636.5"/>
+
+  <circle cx="401.1" cy="555.0" r="8" fill="#e5252a"/>
+  <text x="360" y="535" class="text red small" font-weight="800">高点 7.40</text>
+  <circle cx="788.2" cy="671.3" r="8" fill="#16a34a"/>
+  <text x="808" y="701" class="text green small" font-weight="800">低点 7.30</text>
+  <circle cx="1272" cy="636.5" r="9" fill="#2d70ff"/>
+  <text x="1184" y="614" class="text blue small" font-weight="800">当前 7.33</text>
+
+  <text x="430" y="485" class="text red" font-size="30" font-weight="800">快速上冲S区</text>
+  <text x="760" y="606" class="text blue" font-size="30" font-weight="800">均价修复区</text>
+  <text x="1025" y="770" class="text green" font-size="30" font-weight="800">防守观察区</text>
+  <text x="660" y="865" class="text gray" font-size="30" font-weight="800">前低观察区</text>
+
+  <!-- right panel -->
+  <text x="1402" y="194" class="title panel-title">操作分支：只保留核心动作</text>
+
+  <rect x="1406" y="204" width="550" height="242" rx="20" fill="#ffe1e1" stroke="#f53036" stroke-width="3"/>
+  <text x="1438" y="264" class="text red box-title">强修复：站回 7.60</text>
+  <text x="1438" y="306" class="text" font-size="24" font-weight="800">模型修复质量提高</text>
+  <text x="1438" y="360" class="text muted mid">站回 7.60，说明深蹲修复启动。</text>
+  <text x="1438" y="405" class="text muted mid">再看能否收复 7.78-7.79 均线压力。</text>
+
+  <rect x="1406" y="476" width="550" height="242" rx="20" fill="#dcecff" stroke="#2d70ff" stroke-width="3"/>
+  <text x="1438" y="536" class="text blue box-title">普通修复：7.34-7.43</text>
+  <text x="1438" y="578" class="text" font-size="24" font-weight="800">有承接，但强度一般</text>
+  <text x="1438" y="632" class="text muted mid">站稳均价 7.34，是修复第一步。</text>
+  <text x="1438" y="677" class="text muted mid">过不了 7.43，冲高不追。</text>
+
+  <rect x="1406" y="748" width="550" height="242" rx="20" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+  <text x="1438" y="808" class="text green box-title">反包失败：跌破 7.26</text>
+  <text x="1438" y="850" class="text" font-size="24" font-weight="800">先防守，再等新信号</text>
+  <text x="1438" y="904" class="text muted mid">跌破 7.26，优先降低风险。</text>
+  <text x="1438" y="949" class="text muted mid">7.16 附近再看承接，不猜底。</text>
+
+  <rect x="72" y="1032" width="1912" height="70" rx="18" fill="#fff" stroke="#8b8178" stroke-width="2"/>
+  <text x="104" y="1077" class="title" font-size="28">纪律：站回 7.60，模型修复验证；只在 7.34-7.43 内做防守T；跌破 7.26，反包失败先防守。</text>
+</svg>

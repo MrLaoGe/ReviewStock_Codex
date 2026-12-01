@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="1152" viewBox="0 0 2048 1152">
+  <defs>
+    <style>
+      .title{font-family:"Microsoft YaHei","Noto Sans SC",Arial,sans-serif;font-weight:800;fill:#071426}
+      .text{font-family:"Microsoft YaHei","Noto Sans SC",Arial,sans-serif;fill:#071426}
+      .muted{fill:#56657a}.red{fill:#e5252a}.blue{fill:#2d70ff}.green{fill:#16a34a}.orange{fill:#ff7a1a}.gray{fill:#66758a}.purple{fill:#8b45ff}
+      .card{fill:#fffdf8;stroke:#eadcc7;stroke-width:2.2}.panel-title{font-size:31px;font-weight:800}.box-title{font-size:34px;font-weight:800}.small{font-size:22px}.mid{font-size:26px}.big{font-size:40px;font-weight:800}
+    </style>
+  </defs>
+  <rect width="2048" height="1152" fill="#f7f2eb"/>
+  <text x="78" y="74" class="title" font-size="44">中超控股 002471：日内策略图</text>
+  <text x="78" y="126" class="text muted" font-size="24">2026-05-29 盘中 · 截至 11:12 · 当前 7.08 / -3.28% · 成交额约 2.72 亿 · 电力设备 + 军工 + 商业航天</text>
+  <rect x="56" y="140" width="1272" height="854" rx="26" class="card"/>
+  <rect x="1368" y="140" width="624" height="854" rx="26" class="card"/>
+  <text x="90" y="194" class="title panel-title">分时图：价格线、均价线与策略价位</text>
+  <rect x="256.0" y="206.0" width="1016.0" height="698.0" fill="#fbfdff" stroke="#d8dee8" stroke-width="2"/>
+  <line x1="256.0" y1="273.5" x2="1272.0" y2="273.5" stroke="#8b45ff" stroke-width="2.2" stroke-dasharray="24 20"/>
+<rect x="86" y="259.5" width="164" height="28" fill="#fff" stroke="#8b45ff" stroke-width="2"/>
+<text x="96" y="281.5" class="text purple small" font-weight="800">8.12 MA21</text>
+<line x1="250" y1="273.5" x2="256.0" y2="273.5" stroke="#8b45ff" stroke-width="2"/>
+<line x1="256.0" y1="539.3" x2="1272.0" y2="539.3" stroke="#e5252a" stroke-width="2.2"/>
+<rect x="86" y="525.3" width="164" height="28" fill="#fff" stroke="#e5252a" stroke-width="2"/>
+<text x="96" y="547.3" class="text red small" font-weight="800">7.62 MA7</text>
+<line x1="250" y1="539.3" x2="256.0" y2="539.3" stroke="#e5252a" stroke-width="2"/>
+<line x1="256.0" y1="697.8" x2="1272.0" y2="697.8" stroke="#ff7a1a" stroke-width="2.2"/>
+<rect x="86" y="683.8" width="164" height="28" fill="#fff" stroke="#ff7a1a" stroke-width="2"/>
+<text x="96" y="705.8" class="text orange small" font-weight="800">7.32 昨收</text>
+<line x1="250" y1="697.8" x2="256.0" y2="697.8" stroke="#ff7a1a" stroke-width="2"/>
+<line x1="256.0" y1="805.7" x2="1272.0" y2="805.7" stroke="#2d70ff" stroke-width="2.2"/>
+<rect x="86" y="791.7" width="164" height="28" fill="#fff" stroke="#2d70ff" stroke-width="2"/>
+<text x="96" y="813.7" class="text blue small" font-weight="800">7.12 均价</text>
+<line x1="250" y1="805.7" x2="256.0" y2="805.7" stroke="#2d70ff" stroke-width="2"/>
+<line x1="256.0" y1="836.5" x2="1272.0" y2="836.5" stroke="#16a34a" stroke-width="2.2"/>
+<rect x="86" y="856.5" width="164" height="28" fill="#fff" stroke="#16a34a" stroke-width="2"/>
+<text x="96" y="878.5" class="text green small" font-weight="800">7.06 日低</text>
+<line x1="250" y1="836.5" x2="256.0" y2="836.5" stroke="#16a34a" stroke-width="2"/>
+  <text x="228" y="952" class="text muted small">09:30</text>
+  <text x="502" y="952" class="text muted small">10:30</text>
+  <text x="777" y="952" class="text muted small">11:30</text>
+  <text x="1010" y="952" class="text muted small">13:30</text>
+  <text x="1244" y="952" class="text muted small">11:12</text>
+  <polyline fill="none" stroke="#0c4064" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" points="256.0,719.1 266.0,724.4 275.9,740.4 285.9,735.1 295.8,745.8 305.8,756.4 315.8,772.4 325.7,772.4 335.7,767.1 345.6,772.4 355.6,777.8 365.6,804.4 375.5,804.4 385.5,799.1 395.5,815.1 405.4,825.8 415.4,820.4 425.3,815.1 435.3,815.1 445.3,815.1 455.2,815.1 465.2,825.8 475.1,825.8 485.1,831.1 495.1,836.5 505.0,836.5 515.0,836.5 524.9,836.5 534.9,825.8 544.9,815.1 554.8,820.4 564.8,820.4 574.7,820.4 584.7,831.1 594.7,831.1 604.6,831.1 614.6,836.5 624.5,831.1 634.5,825.8 644.5,831.1 654.4,825.8 664.4,831.1 674.4,831.1 684.3,825.8 694.3,815.1 704.2,815.1 714.2,825.8 724.2,820.4 734.1,831.1 744.1,825.8 754.0,831.1 764.0,820.4 774.0,825.8 783.9,815.1 793.9,815.1 803.8,815.1 813.8,815.1 823.8,815.1 833.7,825.8 843.7,825.8 853.6,825.8 863.6,831.1 873.6,825.8 883.5,825.8 893.5,831.1 903.5,825.8 913.4,825.8 923.4,825.8 933.3,825.8 943.3,820.4 953.3,815.1 963.2,815.1 973.2,820.4 983.1,815.1 993.1,815.1 1003.1,809.8 1013.0,799.1 1023.0,793.8 1032.9,799.1 1042.9,809.8 1052.9,809.8 1062.8,804.4 1072.8,809.8 1082.7,804.4 1092.7,809.8 1102.7,809.8 1112.6,815.1 1122.6,809.8 1132.5,815.1 1142.5,815.1 1152.5,820.4 1162.4,820.4 1172.4,825.8 1182.4,820.4 1192.3,820.4 1202.3,825.8 1212.2,820.4 1222.2,820.4 1232.2,825.8 1242.1,825.8 1252.1,825.8 1262.0,825.8 1272.0,825.8"/>
+  <polyline fill="none" stroke="#24aee8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" points="256.0,719.1 266.0,724.4 275.9,740.4 285.9,735.1 295.8,745.8 305.8,756.4 315.8,772.4 325.7,772.4 335.7,767.1 345.6,772.4 355.6,777.8 365.6,804.4 375.5,804.4 385.5,799.1 395.5,815.1 405.4,825.8 415.4,820.4 425.3,815.1 435.3,815.1 445.3,815.1 455.2,815.1 465.2,825.8 475.1,825.8 485.1,831.1 495.1,836.5 505.0,836.5 515.0,836.5 524.9,836.5 534.9,825.8 544.9,815.1 554.8,820.4 564.8,820.4 574.7,820.4 584.7,831.1 594.7,831.1 604.6,831.1 614.6,836.5 624.5,831.1 634.5,825.8 644.5,831.1 654.4,825.8 664.4,831.1 674.4,831.1 684.3,825.8 694.3,815.1 704.2,815.1 714.2,825.8 724.2,820.4 734.1,831.1 744.1,825.8 754.0,831.1 764.0,820.4 774.0,825.8 783.9,815.1 793.9,815.1 803.8,815.1 813.8,815.1 823.8,815.1 833.7,825.8 843.7,825.8 853.6,825.8 863.6,831.1 873.6,825.8 883.5,825.8 893.5,831.1 903.5,825.8 913.4,825.8 923.4,825.8 933.3,825.8 943.3,820.4 953.3,815.1 963.2,815.1 973.2,820.4 983.1,815.1 993.1,815.1 1003.1,809.8 1013.0,799.1 1023.0,793.8 1032.9,799.1 1042.9,809.8 1052.9,809.8 1062.8,804.4 1072.8,809.8 1082.7,804.4 1092.7,809.8 1102.7,809.8 1112.6,815.1 1122.6,809.8 1132.5,815.1 1142.5,815.1 1152.5,820.4 1162.4,820.4 1172.4,825.8 1182.4,820.4 1192.3,820.4 1202.3,825.8 1212.2,820.4 1222.2,820.4 1232.2,825.8 1242.1,825.8 1252.1,825.8 1262.0,825.8 1272.0,825.8"/>
+  <circle cx="256.0" cy="719.1" r="8" fill="#e5252a"/>
+  <text x="256.0" y="701.1" class="text red small" font-weight="800">高点 7.28</text>
+  <circle cx="495.1" cy="836.5" r="8" fill="#16a34a"/>
+  <text x="513.1" y="870.5" class="text green small" font-weight="800">低点 7.06</text>
+  <circle cx="1272.0" cy="825.8" r="9" fill="#2d70ff"/>
+  <text x="1162.0" y="803.8" class="text blue small" font-weight="800">当前 7.08</text>
+  <text x="580" y="255.5" class="text purple" font-size="28" font-weight="800">MA21中期压力区</text>
+<text x="860" y="521.3" class="text red" font-size="28" font-weight="800">强修复压力区</text>
+<text x="580" y="679.8" class="text orange" font-size="28" font-weight="800">昨收修复线</text>
+<text x="860" y="787.7" class="text blue" font-size="28" font-weight="800">均价修复区</text>
+<text x="580" y="818.5" class="text green" font-size="28" font-weight="800">防守观察区</text>
+  <text x="1402" y="194" class="title panel-title">操作分支：只保留核心动作</text>
+  <rect x="1406" y="224" width="550" height="210" rx="20" fill="#ffe1e1" stroke="#f53036" stroke-width="3"/>
+<text x="1438" y="282" class="text red box-title">强确认</text>
+<text x="1438" y="332" class="text muted mid">先收复昨收，再看MA7；没有主动拉升</text>
+<text x="1438" y="374" class="text muted mid">，不做左侧加仓。</text>
+<rect x="1406" y="462" width="550" height="210" rx="20" fill="#e7f0ff" stroke="#2d70ff" stroke-width="3"/>
+<text x="1438" y="520" class="text blue box-title">中段验证</text>
+<text x="1438" y="570" class="text muted mid">围绕均价震荡只算修复观察，必须等主力</text>
+<text x="1438" y="612" class="text muted mid">分时拉升确认。</text>
+<rect x="1406" y="700" width="550" height="210" rx="20" fill="#eefbf0" stroke="#16a34a" stroke-width="3"/>
+<text x="1438" y="758" class="text green box-title">防守纪律</text>
+<text x="1438" y="808" class="text muted mid">跌破日内低点或前低无承接，优先控制回</text>
+<text x="1438" y="850" class="text muted mid">撤，不赌起跳。</text>
+  <rect x="1406" y="936" width="550" height="32" rx="16" fill="#071426" opacity="0.9"/>
+  <text x="1430" y="959" class="text" font-size="20" fill="#fff">模型：深蹲起跳 / 破箱修复验证 · 仅供复盘和纪律训练</text>
+</svg>

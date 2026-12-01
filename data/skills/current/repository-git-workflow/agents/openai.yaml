@@ -1,0 +1,3 @@
+display_name: "ReviewStock Git 工作流"
+short_description: "规范 ReviewStock 主仓 Git 提交和推送，保护 token、缓存、运行产物、历史归档和嵌套仓库。"
+default_prompt: "使用 ReviewStock Git 工作流，按小蟹 3.0 的中文规则完成任务。"

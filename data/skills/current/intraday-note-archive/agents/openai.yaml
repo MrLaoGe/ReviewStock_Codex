@@ -1,0 +1,3 @@
+display_name: "盘中笔记沉淀"
+short_description: "将用户输入的盘前、盘中、心理、政策或个股案例笔记沉淀为可复盘材料。"
+default_prompt: "使用 盘中笔记沉淀，按小蟹 3.0 的中文规则完成任务。"

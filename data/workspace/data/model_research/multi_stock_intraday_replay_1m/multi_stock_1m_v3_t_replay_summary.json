@@ -1,0 +1,53 @@
+[
+  {
+    "report_path": "E:\\ReviewStock_Codex\\\data\\workspace\\data\\model_research\\multi_stock_intraday_replay_1m\\600160_intraday_replay\\600160_1m_v3_t_replay_report.json",
+    "code": "600160",
+    "name": "????",
+    "data_start": "2026-06-17 13:53:00",
+    "data_end": "2026-06-30 15:00:00",
+    "trades": 17,
+    "pairs": 8,
+    "open_pos": 0,
+    "open_rev": 0,
+    "blocked": 0,
+    "final_value": 1081620.5984800002,
+    "baseline_value_50base_idle_cash": 1079222.40118,
+    "t_excess_vs_baseline": 2398.1973000001162,
+    "t_gross": 3357.9999999999973,
+    "fees_total": 1089.40152
+  },
+  {
+    "report_path": "E:\\ReviewStock_Codex\\\data\\workspace\\data\\model_research\\multi_stock_intraday_replay_1m\\600703_intraday_replay\\600703_1m_v3_t_replay_report.json",
+    "code": "600703",
+    "name": "????",
+    "data_start": "2026-06-17 13:53:00",
+    "data_end": "2026-06-30 15:00:00",
+    "trades": 17,
+    "pairs": 8,
+    "open_pos": 0,
+    "open_rev": 0,
+    "blocked": 0,
+    "final_value": 1136977.0211200002,
+    "baseline_value_50base_idle_cash": 1123938.0520000001,
+    "t_excess_vs_baseline": 13038.969120000023,
+    "t_gross": 13886.00000000001,
+    "fees_total": 976.97888
+  },
+  {
+    "report_path": "E:\\ReviewStock_Codex\\\data\\workspace\\data\\model_research\\multi_stock_intraday_replay_1m\\002046_intraday_replay\\002046_1m_v3_t_replay_report.json",
+    "code": "002046",
+    "name": "????",
+    "data_start": "2026-06-17 13:53:00",
+    "data_end": "2026-06-30 15:00:00",
+    "trades": 16,
+    "pairs": 7,
+    "open_pos": 1,
+    "open_rev": 0,
+    "blocked": 0,
+    "final_value": 1098776.1350200002,
+    "baseline_value_50base_idle_cash": 1093951.2688,
+    "t_excess_vs_baseline": 4824.8662200002,
+    "t_gross": 7550.000000000027,
+    "fees_total": 963.86498
+  }
+]

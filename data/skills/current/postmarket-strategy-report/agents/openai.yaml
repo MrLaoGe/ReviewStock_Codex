@@ -1,0 +1,4 @@
+interface:
+  display_name: "盘后策略报告"
+  short_description: "统一记录并维护小蟹盘后复盘报告的结构、规则与业务边界"
+  default_prompt: "使用 $postmarket-strategy-report 设计或维护小蟹盘后复盘报告。"

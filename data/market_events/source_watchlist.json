@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-08-15T07:04:08+08:00",
+  "purpose": "近期大事件的长期候选监控。命中仅生成未确认线索；升级为已确认消息必须由人工核验官方、监管、交易所或多源高可信出处。",
+  "entities": [
+    {
+      "id": "unitree-capital-market",
+      "name": "宇树科技资本市场进程",
+      "category": "资本市场",
+      "event_type": "IPO及融资进展",
+      "importance": "high",
+      "identity_keywords": ["宇树科技", "unitree", "宇树"],
+      "affected_sectors": ["人形机器人", "具身智能", "减速器", "伺服系统", "机器视觉"]
+    },
+    {
+      "id": "landspace-zq3",
+      "name": "蓝箭航天朱雀三号",
+      "category": "商业航天",
+      "event_type": "飞行试验与回收验证",
+      "importance": "high",
+      "identity_keywords": ["朱雀三号", "朱雀3号", "蓝箭航天"],
+      "affected_sectors": ["商业航天", "可回收火箭", "卫星互联网", "液氧甲烷发动机", "高端材料"]
+    },
+    {
+      "id": "semiconductor-capital-events",
+      "name": "半导体重大资本与工程节点",
+      "category": "半导体",
+      "event_type": "上市、投产与验证",
+      "importance": "high",
+      "identity_keywords": ["半导体", "存储", "光刻机", "晶圆"],
+      "affected_sectors": ["半导体", "存储芯片", "半导体设备", "半导体材料", "封测"]
+    },
+    {
+      "id": "humanoid-robotics-industry",
+      "name": "人形机器人重大量产与订单节点",
+      "category": "高端制造",
+      "event_type": "量产、订单与产业大会",
+      "importance": "high",
+      "identity_keywords": ["人形机器人", "具身智能", "机器人"],
+      "affected_sectors": ["人形机器人", "具身智能", "减速器", "伺服系统", "机器视觉"]
+    }
+  ]
+}

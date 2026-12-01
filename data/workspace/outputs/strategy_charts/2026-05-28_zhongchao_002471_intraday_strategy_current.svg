@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="820" viewBox="0 0 1240 820">
+  <rect width="100%" height="100%" fill="#fffaf0"/>
+  <text x="80" y="48" font-size="30" font-weight="700" fill="#111">中超控股 002471 日内策略图（截至 09:51）</text>
+  <text x="80" y="76" font-size="16" fill="#666">当前 7.33｜均价 7.34｜日内高 7.40 / 低 7.30｜横轴只画已发生时间，不画未来走势</text>
+
+  <rect x="80" y="100" width="680" height="420" fill="white" stroke="#222" stroke-width="1.5"/>
+  <line x1="80" y1="100" x2="80" y2="520" stroke="#eee"/><text x="62" y="546" font-size="13" fill="#555">09:30</text>
+  <line x1="241.9" y1="100" x2="241.9" y2="520" stroke="#eee"/><text x="223.9" y="546" font-size="13" fill="#555">09:35</text>
+  <line x1="403.8" y1="100" x2="403.8" y2="520" stroke="#eee"/><text x="385.8" y="546" font-size="13" fill="#555">09:40</text>
+  <line x1="565.7" y1="100" x2="565.7" y2="520" stroke="#eee"/><text x="547.7" y="546" font-size="13" fill="#555">09:45</text>
+  <line x1="727.6" y1="100" x2="727.6" y2="520" stroke="#eee"/><text x="709.6" y="546" font-size="13" fill="#555">09:50</text>
+  <line x1="760" y1="100" x2="760" y2="520" stroke="#eee"/><text x="742" y="546" font-size="13" fill="#555">09:51</text>
+
+  <line x1="80" y1="520" x2="760" y2="520" stroke="#eee"/><text x="35" y="525" font-size="13" fill="#555">7.21</text>
+  <line x1="80" y1="436" x2="760" y2="436" stroke="#eee"/><text x="35" y="441" font-size="13" fill="#555">7.28</text>
+  <line x1="80" y1="352" x2="760" y2="352" stroke="#eee"/><text x="35" y="357" font-size="13" fill="#555">7.35</text>
+  <line x1="80" y1="268" x2="760" y2="268" stroke="#eee"/><text x="35" y="273" font-size="13" fill="#555">7.42</text>
+  <line x1="80" y1="184" x2="760" y2="184" stroke="#eee"/><text x="35" y="189" font-size="13" fill="#555">7.49</text>
+  <line x1="80" y1="100" x2="760" y2="100" stroke="#eee"/><text x="35" y="105" font-size="13" fill="#555">7.56</text>
+
+  <line x1="80" y1="286" x2="760" y2="286" stroke="#ff7f0e" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="770" y="290" font-size="16" fill="#ff7f0e">当前上冲S区 7.40</text>
+  <line x1="80" y1="367.5" x2="760" y2="367.5" stroke="#2ca02c" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="770" y="371.5" font-size="16" fill="#2ca02c">均价线B区 7.34</text>
+  <line x1="80" y1="412" x2="760" y2="412" stroke="#17becf" stroke-width="2" stroke-dasharray="3 4"/>
+  <text x="770" y="416" font-size="16" fill="#17becf">日内低点防守 7.30</text>
+
+  <polyline points="80.0,364.0 112.4,406.3 144.8,402.5 177.1,392.8 209.5,376.9 241.9,367.1 274.3,360.3 306.7,356.4 339.0,352.8 371.4,352.0 403.8,353.2 436.2,356.0 468.6,359.4 501.0,360.8 533.3,362.1 565.7,363.5 598.1,364.5 630.5,365.4 662.9,365.7 695.2,366.2 727.6,367.4 760.0,367.5" fill="none" stroke="#1f77b4" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <polyline points="80.0,364.0 112.4,412.0 144.8,316.0 177.1,292.0 209.5,316.0 241.9,292.0 274.3,304.0 306.7,316.0 339.0,316.0 371.4,352.0 403.8,364.0 436.2,412.0 468.6,388.0 501.0,376.0 533.3,400.0 565.7,400.0 598.1,376.0 630.5,376.0 662.9,388.0 695.2,388.0 727.6,388.0 760.0,376.0" fill="none" stroke="#d62728" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="760" cy="376" r="6" fill="#d62728"/>
+  <text x="700" y="364" font-size="15" fill="#d62728">09:51 当前 7.33</text>
+
+  <rect x="795" y="105" width="380" height="350" rx="18" fill="#fff3d0" stroke="#d8aa42" stroke-width="2"/>
+  <text x="820" y="132" font-size="22" font-weight="700" fill="#111">全天策略规划</text>
+  <text x="820" y="158" font-size="18" font-weight="700" fill="#222">上午10:00前</text>
+  <text x="820" y="184" font-size="16" fill="#333">只看能否站稳均价 7.34；站不上不追，冲 7.38-7.43 封不住可S。</text>
+  <text x="820" y="216" font-size="18" font-weight="700" fill="#222">上午10:00-11:30</text>
+  <text x="820" y="242" font-size="16" fill="#333">回踩 7.32-7.36 不破并上拐，是第一B；跌破 7.28 先等。</text>
+  <text x="820" y="274" font-size="18" font-weight="700" fill="#222">午后13:00-14:00</text>
+  <text x="820" y="300" font-size="16" fill="#333">若放量收回 7.60 才看深蹲修复；站不回 7.60 只做T，不加仓。</text>
+  <text x="820" y="332" font-size="18" font-weight="700" fill="#222">尾盘14:30后</text>
+  <text x="820" y="358" font-size="16" fill="#333">收在均价线上方且接近高点，可留观察；收不回均价，降低明日预期。</text>
+  <text x="820" y="390" font-size="18" font-weight="700" fill="#222">纪律</text>
+  <text x="820" y="416" font-size="16" fill="#333">不画未来走势，不左侧加仓；只按当前分时、均价线和7.60修复线执行。</text>
+
+  <rect x="80" y="590" width="1090" height="150" rx="18" fill="#f7fbff" stroke="#8bb8e8" stroke-width="2"/>
+  <text x="105" y="625" font-size="19" fill="#222">B点：回踩均价 7.32-7.36 不破并上拐；若跌破日内低点 7.30，等5分钟指标修复，不强买。</text>
+  <text x="105" y="660" font-size="19" fill="#222">S点：快速上冲 7.38-7.43 后封不住/量能推不动，可高抛做T；突破站稳再承认卖飞，不追回。</text>
+  <text x="105" y="695" font-size="19" fill="#222">风控：7.60 是模型修复线；当前在其下方时，不谈主动加仓，只做防守做T和等待修复。</text>
+  <text x="80" y="770" font-size="14" fill="#777">红线=价格，蓝线=均价线。图中不延展未来分时，只给右侧文字全天计划。</text>
+</svg>

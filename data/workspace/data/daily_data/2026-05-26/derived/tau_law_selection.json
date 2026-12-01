@@ -1,0 +1,392 @@
+{
+  "date": "2026-05-26",
+  "theme": "华为韬定律/时间缩微",
+  "selected": [],
+  "excluded": [
+    {
+      "name": "沪电股份",
+      "code": "002463",
+      "branch": "高速PCB/AI服务器PCB",
+      "reason": "AI服务器高速PCB核心标的，直接对应系统级高速互连与信号传输效率。",
+      "risk_note": "待核查",
+      "hard_filter": [
+        "数据失败: RemoteDisconnected('Remote end closed connection without response')"
+      ],
+      "score": 0
+    },
+    {
+      "name": "深南电路",
+      "code": "002916",
+      "branch": "PCB/IC载板/封装基板",
+      "reason": "PCB、封装基板和电子装联能力兼具，贴近芯片到系统互连链条。",
+      "risk_note": "待核查",
+      "hard_filter": [
+        "数据失败: RemoteDisconnected('Remote end closed connection without response')"
+      ],
+      "score": 0
+    },
+    {
+      "name": "生益科技",
+      "code": "600183",
+      "branch": "覆铜板/高速材料",
+      "reason": "高速高频覆铜板材料是PCB信号完整性和高速传输的上游基础。",
+      "risk_note": "待核查",
+      "hard_filter": [
+        "数据失败: RemoteDisconnected('Remote end closed connection without response')"
+      ],
+      "score": 0
+    },
+    {
+      "name": "胜宏科技",
+      "code": "300476",
+      "branch": "PCB",
+      "reason": "创业板，概念相关但按规则硬过滤。",
+      "risk_note": "待核查",
+      "hard_filter": [
+        "数据失败: RemoteDisconnected('Remote end closed connection without response')"
+      ],
+      "score": 0
+    },
+    {
+      "name": "兴森科技",
+      "code": "002436",
+      "branch": "IC载板/PCB",
+      "reason": "IC载板与PCB方向，贴近先进封装和高速互连。",
+      "risk_note": "待核查",
+      "hard_filter": [
+        "数据失败: RemoteDisconnected('Remote end closed connection without response')"
+      ],
+      "score": 0
+    },
+    {
+      "name": "景旺电子",
+      "code": "603228",
+      "branch": "PCB",
+      "reason": "多层PCB与通信/服务器应用相关，属于高速互连基础环节。",
+      "risk_note": "待核查",
+      "hard_filter": [
+        "数据失败: RemoteDisconnected('Remote end closed connection without response')"
+      ],
+      "score": 0
+    },
+    {
+      "name": "鹏鼎控股",
+      "code": "002938",
+      "branch": "PCB/高端电子电路",
+      "reason": "高端PCB龙头之一，偏消费电子但具备高端电子电路产业基础。",
+      "risk_note": "待核查",
+      "hard_filter": [
+        "数据失败: RemoteDisconnected('Remote end closed connection without response')"
+      ],
+      "score": 0
+    },
+    {
+      "name": "方正科技",
+      "code": "600601",
+      "branch": "PCB",
+      "reason": "PCB制造，概念相关但需验证市值和趋势质量。",
+      "risk_note": "待核查",
+      "hard_filter": [
+        "数据失败: RemoteDisconnected('Remote end closed connection without response')"
+      ],
+      "score": 0
+    },
+    {
+      "name": "东山精密",
+      "code": "002384",
+      "branch": "PCB/FPC/电子制造",
+      "reason": "电子电路和精密制造能力，承接AI硬件链条外溢。",
+      "risk_note": "待核查",
+      "hard_filter": [
+        "数据失败: RemoteDisconnected('Remote end closed connection without response')"
+      ],
+      "score": 0
+    },
+    {
+      "name": "长电科技",
+      "code": "600584",
+      "branch": "封测/先进封装",
+      "reason": "封测龙头，先进封装对应逻辑折叠和系统集成效率提升。",
+      "risk_note": "待核查",
+      "hard_filter": [
+        "数据失败: RemoteDisconnected('Remote end closed connection without response')"
+      ],
+      "score": 0
+    },
+    {
+      "name": "通富微电",
+      "code": "002156",
+      "branch": "封测/先进封装",
+      "reason": "封测与Chiplet/高性能计算封装相关，属于后摩尔系统集成方向。",
+      "risk_note": "待核查",
+      "hard_filter": [
+        "数据失败: RemoteDisconnected('Remote end closed connection without response')"
+      ],
+      "score": 0
+    },
+    {
+      "name": "华天科技",
+      "code": "002185",
+      "branch": "封测",
+      "reason": "封测平台型标的，受益先进封装国产化。",
+      "risk_note": "待核查",
+      "hard_filter": [
+        "数据失败: RemoteDisconnected('Remote end closed connection without response')"
+      ],
+      "score": 0
+    },
+    {
+      "name": "士兰微",
+      "code": "600460",
+      "branch": "IDM/功率半导体",
+      "reason": "功率器件与系统能耗控制相关，但不如封装/互连直接。",
+      "risk_note": "待核查",
+      "hard_filter": [
+        "数据失败: RemoteDisconnected('Remote end closed connection without response')"
+      ],
+      "score": 0
+    },
+    {
+      "name": "兆易创新",
+      "code": "603986",
+      "branch": "存储/MCU",
+      "reason": "存储与芯片国产化相关，统一内存/系统效率方向有边际关联。",
+      "risk_note": "待核查",
+      "hard_filter": [
+        "数据失败: RemoteDisconnected('Remote end closed connection without response')"
+      ],
+      "score": 0
+    },
+    {
+      "name": "澜起科技",
+      "code": "688008",
+      "branch": "内存接口芯片",
+      "reason": "科创板，概念高度相关但按规则硬过滤。",
+      "risk_note": "待核查",
+      "hard_filter": [
+        "数据失败: RemoteDisconnected('Remote end closed connection without response')"
+      ],
+      "score": 0
+    },
+    {
+      "name": "寒武纪",
+      "code": "688256",
+      "branch": "AI芯片",
+      "reason": "科创板，概念相关但按规则硬过滤。",
+      "risk_note": "待核查",
+      "hard_filter": [
+        "数据失败: RemoteDisconnected('Remote end closed connection without response')"
+      ],
+      "score": 0
+    },
+    {
+      "name": "海光信息",
+      "code": "688041",
+      "branch": "CPU/GPU",
+      "reason": "科创板，概念相关但按规则硬过滤。",
+      "risk_note": "待核查",
+      "hard_filter": [
+        "数据失败: RemoteDisconnected('Remote end closed connection without response')"
+      ],
+      "score": 0
+    },
+    {
+      "name": "中科曙光",
+      "code": "603019",
+      "branch": "算力服务器/HPC",
+      "reason": "系统级算力平台，直接承接用系统协同提升有效算力的方向。",
+      "risk_note": "待核查",
+      "hard_filter": [
+        "数据失败: RemoteDisconnected('Remote end closed connection without response')"
+      ],
+      "score": 0
+    },
+    {
+      "name": "浪潮信息",
+      "code": "000977",
+      "branch": "AI服务器",
+      "reason": "AI服务器龙头之一，系统架构、内存、总线和散热电源均相关。",
+      "risk_note": "待核查",
+      "hard_filter": [
+        "数据失败: RemoteDisconnected('Remote end closed connection without response')"
+      ],
+      "score": 0
+    },
+    {
+      "name": "工业富联",
+      "code": "601138",
+      "branch": "AI服务器/高速制造",
+      "reason": "AI服务器制造平台，系统级协同与高速互连落地载体。",
+      "risk_note": "待核查",
+      "hard_filter": [
+        "数据失败: RemoteDisconnected('Remote end closed connection without response')"
+      ],
+      "score": 0
+    },
+    {
+      "name": "紫光股份",
+      "code": "000938",
+      "branch": "ICT设备/服务器网络",
+      "reason": "新华三服务器和网络设备，贴近系统架构和高速网络。",
+      "risk_note": "待核查",
+      "hard_filter": [
+        "数据失败: RemoteDisconnected('Remote end closed connection without response')"
+      ],
+      "score": 0
+    },
+    {
+      "name": "中国长城",
+      "code": "000066",
+      "branch": "国产计算/服务器",
+      "reason": "国产计算平台，系统级替代逻辑相关。",
+      "risk_note": "待核查",
+      "hard_filter": [
+        "数据失败: RemoteDisconnected('Remote end closed connection without response')"
+      ],
+      "score": 0
+    },
+    {
+      "name": "拓维信息",
+      "code": "002261",
+      "branch": "华为昇腾/算力",
+      "reason": "华为算力生态相关，偏应用与服务器生态。",
+      "risk_note": "待核查",
+      "hard_filter": [
+        "数据失败: RemoteDisconnected('Remote end closed connection without response')"
+      ],
+      "score": 0
+    },
+    {
+      "name": "科华数据",
+      "code": "002335",
+      "branch": "数据中心电源",
+      "reason": "高算力带来功耗提升，电源与数据中心基础设施受益。",
+      "risk_note": "待核查",
+      "hard_filter": [
+        "数据失败: RemoteDisconnected('Remote end closed connection without response')"
+      ],
+      "score": 0
+    },
+    {
+      "name": "英维克",
+      "code": "002837",
+      "branch": "液冷/温控",
+      "reason": "功耗提升后的液冷温控方向，韬定律外溢到散热。",
+      "risk_note": "待核查",
+      "hard_filter": [
+        "数据失败: RemoteDisconnected('Remote end closed connection without response')"
+      ],
+      "score": 0
+    },
+    {
+      "name": "高澜股份",
+      "code": "300499",
+      "branch": "液冷",
+      "reason": "创业板，概念相关但按规则硬过滤。",
+      "risk_note": "待核查",
+      "hard_filter": [
+        "数据失败: RemoteDisconnected('Remote end closed connection without response')"
+      ],
+      "score": 0
+    },
+    {
+      "name": "飞荣达",
+      "code": "300602",
+      "branch": "散热/电磁屏蔽",
+      "reason": "创业板，概念相关但按规则硬过滤。",
+      "risk_note": "待核查",
+      "hard_filter": [
+        "数据失败: RemoteDisconnected('Remote end closed connection without response')"
+      ],
+      "score": 0
+    },
+    {
+      "name": "沃尔核材",
+      "code": "002130",
+      "branch": "高速铜缆/电子材料",
+      "reason": "高速线缆和电子材料方向，受益铜互连和高速传输。",
+      "risk_note": "待核查",
+      "hard_filter": [
+        "数据失败: RemoteDisconnected('Remote end closed connection without response')"
+      ],
+      "score": 0
+    },
+    {
+      "name": "神宇股份",
+      "code": "300563",
+      "branch": "高速线缆",
+      "reason": "创业板，概念相关但按规则硬过滤。",
+      "risk_note": "待核查",
+      "hard_filter": [
+        "数据失败: RemoteDisconnected('Remote end closed connection without response')"
+      ],
+      "score": 0
+    },
+    {
+      "name": "博创科技",
+      "code": "300548",
+      "branch": "光通信",
+      "reason": "创业板且光通信，按规则不新增。",
+      "risk_note": "待核查",
+      "hard_filter": [
+        "数据失败: RemoteDisconnected('Remote end closed connection without response')"
+      ],
+      "score": 0
+    },
+    {
+      "name": "新易盛",
+      "code": "300502",
+      "branch": "光模块/CPO",
+      "reason": "创业板且光模块/CPO，按规则不新增。",
+      "risk_note": "待核查",
+      "hard_filter": [
+        "数据失败: RemoteDisconnected('Remote end closed connection without response')"
+      ],
+      "score": 0
+    },
+    {
+      "name": "中际旭创",
+      "code": "300308",
+      "branch": "光模块/CPO",
+      "reason": "创业板且光模块/CPO，按规则不新增。",
+      "risk_note": "待核查",
+      "hard_filter": [
+        "数据失败: RemoteDisconnected('Remote end closed connection without response')"
+      ],
+      "score": 0
+    },
+    {
+      "name": "天孚通信",
+      "code": "300394",
+      "branch": "光通信",
+      "reason": "创业板且光通信，按规则不新增。",
+      "risk_note": "待核查",
+      "hard_filter": [
+        "数据失败: RemoteDisconnected('Remote end closed connection without response')"
+      ],
+      "score": 0
+    },
+    {
+      "name": "瑞可达",
+      "code": "688800",
+      "branch": "高速连接器",
+      "reason": "科创板，概念相关但按规则硬过滤。",
+      "risk_note": "待核查",
+      "hard_filter": [
+        "数据失败: RemoteDisconnected('Remote end closed connection without response')"
+      ],
+      "score": 0
+    },
+    {
+      "name": "鼎通科技",
+      "code": "688668",
+      "branch": "高速连接器",
+      "reason": "科创板，概念相关但按规则硬过滤。",
+      "risk_note": "待核查",
+      "hard_filter": [
+        "数据失败: RemoteDisconnected('Remote end closed connection without response')"
+      ],
+      "score": 0
+    }
+  ]
+}

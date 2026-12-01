@@ -1,0 +1,7 @@
+interface:
+  display_name: "LLM 接入治理"
+  short_description: "统一管理 3.0 LLM 配置、调用契约和安全边界"
+  default_prompt: "Use $llm-integration to configure or review shared LLM access for a 3.0 business workflow."
+
+policy:
+  allow_implicit_invocation: true

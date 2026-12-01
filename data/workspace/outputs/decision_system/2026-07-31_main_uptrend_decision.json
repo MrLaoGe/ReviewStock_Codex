@@ -1,0 +1,332 @@
+{
+  "date": "2026-07-31",
+  "source": {
+    "review": "data\\workspace\\outputs\\daily_reviews\\2026-07-31_a_share_review.md",
+    "premarket": null,
+    "intraday_notes": [],
+    "market_data": "zhituapi:hs/pool/qsgc+ztgc+zbgc",
+    "market_data_coverage": {
+      "available_days": 5,
+      "requested_days": 5,
+      "missing_dates": [],
+      "target_available": true,
+      "reference_date": "2026-07-31",
+      "is_reference": false
+    }
+  },
+  "market": {
+    "market_stage": "repair",
+    "market_score": 62,
+    "trend_channel": "range_repair",
+    "right_side": false,
+    "risk_appetite": "low",
+    "action_bias": "observe",
+    "indexes": [
+      "上证指数：3832.26，+0.72%。",
+      "深证成指：13578.93，+2.21%。",
+      "创业板指：3343.96，+3.06%。"
+    ],
+    "evidence": [
+      "活跃池 250，强势池 64，涨停池 99，炸板池 107",
+      "最佳主线强度 87，活跃池较近期均值变化 -105.2"
+    ],
+    "risk_points": [
+      "炸板压力偏高：炸板 107，涨停 99，炸板/活跃比 0.66",
+      "活跃池较近期均值收缩：当前 250，近期均值 355.2"
+    ],
+    "invalidation": [
+      "活跃池连续收缩",
+      "炸板率继续抬升",
+      "最强主线跌破强势池连续性"
+    ],
+    "breadth": {
+      "active_count": 250,
+      "strong_pool_count": 64,
+      "limit_up_count": 99,
+      "bomb_count": 107,
+      "bomb_ratio": 0.6564,
+      "active_delta_vs_recent_avg": -105.25,
+      "best_mainline_strength": 87,
+      "reference_date": "2026-07-31",
+      "is_reference": false
+    },
+    "data_status": {
+      "available_days": 5,
+      "requested_days": 5,
+      "missing_dates": [],
+      "target_available": true,
+      "reference_date": "2026-07-31",
+      "is_reference": false
+    }
+  },
+  "mainlines": [
+    {
+      "name": "电力",
+      "strength": 87,
+      "phase": "main-rise",
+      "lifecycle_day": 5,
+      "role": "main_attack",
+      "current_active_count": 10,
+      "strong_count": 6,
+      "limit_up_count": 3,
+      "bomb_count": 2,
+      "amount_yi": 106.34,
+      "avg_pct": 4.82,
+      "persistence_days": 5,
+      "capital_proxy": "active_pool_amount",
+      "core_evidence": [
+        "当前活跃 10 只，强势池 6 只，涨停池 3 只，炸板池 2 只",
+        "活跃成交额代理 106.34 亿，平均涨幅 4.82%，近 5 个样本日出现 5 日"
+      ],
+      "risk_evidence": [],
+      "failure_signal": [
+        "强势池连续收缩",
+        "炸板占比继续上升",
+        "核心高开低走且次日不修复"
+      ]
+    },
+    {
+      "name": "软件开发",
+      "strength": 86,
+      "phase": "main-rise",
+      "lifecycle_day": 5,
+      "role": "main_attack",
+      "current_active_count": 14,
+      "strong_count": 6,
+      "limit_up_count": 5,
+      "bomb_count": 5,
+      "amount_yi": 250.56,
+      "avg_pct": 14.11,
+      "persistence_days": 5,
+      "capital_proxy": "active_pool_amount",
+      "core_evidence": [
+        "当前活跃 14 只，强势池 6 只，涨停池 5 只，炸板池 5 只",
+        "活跃成交额代理 250.56 亿，平均涨幅 14.11%，近 5 个样本日出现 5 日"
+      ],
+      "risk_evidence": [
+        "炸板占比偏高 0.45"
+      ],
+      "failure_signal": [
+        "强势池连续收缩",
+        "炸板占比继续上升",
+        "核心高开低走且次日不修复"
+      ]
+    },
+    {
+      "name": "IT服务Ⅱ",
+      "strength": 70,
+      "phase": "main-rise",
+      "lifecycle_day": 5,
+      "role": "main_attack",
+      "current_active_count": 7,
+      "strong_count": 2,
+      "limit_up_count": 5,
+      "bomb_count": 2,
+      "amount_yi": 42.81,
+      "avg_pct": 14.68,
+      "persistence_days": 5,
+      "capital_proxy": "active_pool_amount",
+      "core_evidence": [
+        "当前活跃 7 只，强势池 2 只，涨停池 5 只，炸板池 2 只",
+        "活跃成交额代理 42.81 亿，平均涨幅 14.68%，近 5 个样本日出现 5 日"
+      ],
+      "risk_evidence": [],
+      "failure_signal": [
+        "强势池连续收缩",
+        "炸板占比继续上升",
+        "核心高开低走且次日不修复"
+      ]
+    },
+    {
+      "name": "数字媒体",
+      "strength": 69,
+      "phase": "main-rise",
+      "lifecycle_day": 4,
+      "role": "main_attack",
+      "current_active_count": 6,
+      "strong_count": 1,
+      "limit_up_count": 4,
+      "bomb_count": 2,
+      "amount_yi": 114.53,
+      "avg_pct": 14.17,
+      "persistence_days": 4,
+      "capital_proxy": "active_pool_amount",
+      "core_evidence": [
+        "当前活跃 6 只，强势池 1 只，涨停池 4 只，炸板池 2 只",
+        "活跃成交额代理 114.53 亿，平均涨幅 14.17%，近 5 个样本日出现 4 日"
+      ],
+      "risk_evidence": [
+        "炸板占比偏高 0.40"
+      ],
+      "failure_signal": [
+        "强势池连续收缩",
+        "炸板占比继续上升",
+        "核心高开低走且次日不修复"
+      ]
+    },
+    {
+      "name": "广告营销",
+      "strength": 67,
+      "phase": "main-rise",
+      "lifecycle_day": 5,
+      "role": "main_attack",
+      "current_active_count": 10,
+      "strong_count": 0,
+      "limit_up_count": 7,
+      "bomb_count": 3,
+      "amount_yi": 175.04,
+      "avg_pct": 13.29,
+      "persistence_days": 5,
+      "capital_proxy": "active_pool_amount",
+      "core_evidence": [
+        "当前活跃 10 只，强势池 0 只，涨停池 7 只，炸板池 3 只",
+        "活跃成交额代理 175.04 亿，平均涨幅 13.29%，近 5 个样本日出现 5 日"
+      ],
+      "risk_evidence": [
+        "炸板占比偏高 0.43"
+      ],
+      "failure_signal": [
+        "强势池连续收缩",
+        "炸板占比继续上升",
+        "核心高开低走且次日不修复"
+      ]
+    },
+    {
+      "name": "专业工程",
+      "strength": 64,
+      "phase": "main-rise",
+      "lifecycle_day": 5,
+      "role": "rotation",
+      "current_active_count": 7,
+      "strong_count": 1,
+      "limit_up_count": 5,
+      "bomb_count": 2,
+      "amount_yi": 38.63,
+      "avg_pct": 11.13,
+      "persistence_days": 5,
+      "capital_proxy": "active_pool_amount",
+      "core_evidence": [
+        "当前活跃 7 只，强势池 1 只，涨停池 5 只，炸板池 2 只",
+        "活跃成交额代理 38.63 亿，平均涨幅 11.13%，近 5 个样本日出现 5 日"
+      ],
+      "risk_evidence": [],
+      "failure_signal": [
+        "强势池连续收缩",
+        "炸板占比继续上升",
+        "核心高开低走且次日不修复"
+      ]
+    },
+    {
+      "name": "AI硬件",
+      "strength": 62,
+      "phase": "late",
+      "lifecycle_day": 5,
+      "role": "rotation",
+      "current_active_count": 23,
+      "strong_count": 1,
+      "limit_up_count": 4,
+      "bomb_count": 18,
+      "amount_yi": 912.03,
+      "avg_pct": 6.58,
+      "persistence_days": 5,
+      "capital_proxy": "active_pool_amount",
+      "core_evidence": [
+        "当前活跃 23 只，强势池 1 只，涨停池 4 只，炸板池 18 只",
+        "活跃成交额代理 912.03 亿，平均涨幅 6.58%，近 5 个样本日出现 5 日"
+      ],
+      "risk_evidence": [
+        "炸板占比偏高 3.60"
+      ],
+      "failure_signal": [
+        "强势池连续收缩",
+        "炸板占比继续上升",
+        "核心高开低走且次日不修复"
+      ]
+    },
+    {
+      "name": "PCB",
+      "strength": 59,
+      "phase": "late",
+      "lifecycle_day": 5,
+      "role": "rotation",
+      "current_active_count": 19,
+      "strong_count": 1,
+      "limit_up_count": 3,
+      "bomb_count": 15,
+      "amount_yi": 794.81,
+      "avg_pct": 6.57,
+      "persistence_days": 5,
+      "capital_proxy": "active_pool_amount",
+      "core_evidence": [
+        "当前活跃 19 只，强势池 1 只，涨停池 3 只，炸板池 15 只",
+        "活跃成交额代理 794.81 亿，平均涨幅 6.57%，近 5 个样本日出现 5 日"
+      ],
+      "risk_evidence": [
+        "炸板占比偏高 3.75"
+      ],
+      "failure_signal": [
+        "强势池连续收缩",
+        "炸板占比继续上升",
+        "核心高开低走且次日不修复"
+      ]
+    }
+  ],
+  "stocks": [],
+  "plans": [],
+  "top_risk": {
+    "top_risk_level": "reduce",
+    "reason": [
+      "分化",
+      "破位",
+      "兑现",
+      "炸板率抬升，出现见顶压力"
+    ],
+    "affected_mainlines": [
+      "AI硬件",
+      "PCB"
+    ],
+    "affected_stocks": [],
+    "required_action": "reduce_on_rebound",
+    "avoid_sectors": [
+      {
+        "name": "AI硬件",
+        "reason": "主线分歧/炸板/收缩压力，需要规避后排追高",
+        "strength": 62
+      },
+      {
+        "name": "PCB",
+        "reason": "主线分歧/炸板/收缩压力，需要规避后排追高",
+        "strength": 59
+      }
+    ]
+  },
+  "cycle_discipline": {
+    "current_assumption": "2026-06-22 老蟹盘后观点：本轮逼空行情开始，主攻大科技及上下游。",
+    "base_node": "2026-06-12 为第 55 个交易日",
+    "emotion_watch": "7 月中旬若情绪接近 80，开始大幅降风险，只保留小仓位试错。",
+    "variation_window": "7 月底附近关注第 88/89 个交易日变盘窗口，变盘线之前执行清仓规避风险纪律。",
+    "validation": [
+      "大科技主线持续扩散",
+      "核心中军承接不破",
+      "情绪仍低于买盘枯竭区",
+      "炸板压力不快速恶化"
+    ],
+    "failure": [
+      "情绪提前接近 80",
+      "核心高开低走且次日不修复",
+      "炸板率快速抬升",
+      "主线从科技扩散到后排弱补涨"
+    ]
+  },
+  "data_quality": {
+    "market_pool_available": true,
+    "fetch_errors": [],
+    "financial_filter": {
+      "checked": 0,
+      "excluded": 0,
+      "data_gap": 35,
+      "errors": []
+    },
+    "rule": "候选股只来自知兔市场池/本地市场池缓存；不从 review_stock_pool.xlsx、持仓复盘表或每日复盘表格生成候选；确认连续两年亏损的股票硬过滤排除。"
+  }
+}

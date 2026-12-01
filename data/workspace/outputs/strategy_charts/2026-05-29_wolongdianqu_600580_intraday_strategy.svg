@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="1152" viewBox="0 0 2048 1152">
+  <defs>
+    <style>
+      .title{font-family:"Microsoft YaHei","Noto Sans SC",Arial,sans-serif;font-weight:800;fill:#071426}
+      .text{font-family:"Microsoft YaHei","Noto Sans SC",Arial,sans-serif;fill:#071426}
+      .muted{fill:#56657a}.red{fill:#e5252a}.blue{fill:#2d70ff}.green{fill:#16a34a}.orange{fill:#ff7a1a}.gray{fill:#66758a}.purple{fill:#8b45ff}
+      .card{fill:#fffdf8;stroke:#eadcc7;stroke-width:2.2}.panel-title{font-size:31px;font-weight:800}.box-title{font-size:34px;font-weight:800}.small{font-size:22px}.mid{font-size:26px}.big{font-size:40px;font-weight:800}
+    </style>
+  </defs>
+  <rect width="2048" height="1152" fill="#f7f2eb"/>
+  <text x="78" y="74" class="title" font-size="44">卧龙电驱 600580：日内策略图</text>
+  <text x="78" y="126" class="text muted" font-size="24">2026-05-29 盘中 · 截至 11:12 · 当前 39.65 / -4.85% · 成交额约 20.80 亿 · 机器人 + 大市值低位建仓</text>
+  <rect x="56" y="140" width="1272" height="854" rx="26" class="card"/>
+  <rect x="1368" y="140" width="624" height="854" rx="26" class="card"/>
+  <text x="90" y="194" class="title panel-title">分时图：价格线、均价线与策略价位</text>
+  <rect x="256.0" y="206.0" width="1016.0" height="698.0" fill="#fbfdff" stroke="#d8dee8" stroke-width="2"/>
+  <line x1="256.0" y1="273.5" x2="1272.0" y2="273.5" stroke="#e5252a" stroke-width="2.2"/>
+<rect x="86" y="259.5" width="164" height="28" fill="#fff" stroke="#e5252a" stroke-width="2"/>
+<text x="96" y="281.5" class="text red small" font-weight="800">42.08 高点</text>
+<line x1="250" y1="273.5" x2="256.0" y2="273.5" stroke="#e5252a" stroke-width="2"/>
+<line x1="256.0" y1="364.0" x2="1272.0" y2="364.0" stroke="#ff7a1a" stroke-width="2.2"/>
+<rect x="86" y="350.0" width="164" height="28" fill="#fff" stroke="#ff7a1a" stroke-width="2"/>
+<text x="96" y="372.0" class="text orange small" font-weight="800">41.68 昨收</text>
+<line x1="250" y1="364.0" x2="256.0" y2="364.0" stroke="#ff7a1a" stroke-width="2"/>
+<line x1="256.0" y1="634.9" x2="1272.0" y2="634.9" stroke="#2d70ff" stroke-width="2.2"/>
+<rect x="86" y="620.9" width="164" height="28" fill="#fff" stroke="#2d70ff" stroke-width="2"/>
+<text x="96" y="642.9" class="text blue small" font-weight="800">40.48 均价</text>
+<line x1="250" y1="634.9" x2="256.0" y2="634.9" stroke="#2d70ff" stroke-width="2"/>
+<line x1="256.0" y1="660.9" x2="1272.0" y2="660.9" stroke="#8b45ff" stroke-width="2.2" stroke-dasharray="24 20"/>
+<rect x="86" y="680.9" width="164" height="28" fill="#fff" stroke="#8b45ff" stroke-width="2"/>
+<text x="96" y="702.9" class="text purple small" font-weight="800">40.37 MA21</text>
+<line x1="250" y1="660.9" x2="256.0" y2="660.9" stroke="#8b45ff" stroke-width="2"/>
+<line x1="256.0" y1="836.5" x2="1272.0" y2="836.5" stroke="#16a34a" stroke-width="2.2"/>
+<rect x="86" y="822.5" width="164" height="28" fill="#fff" stroke="#16a34a" stroke-width="2"/>
+<text x="96" y="844.5" class="text green small" font-weight="800">39.59 日低</text>
+<line x1="250" y1="836.5" x2="256.0" y2="836.5" stroke="#16a34a" stroke-width="2"/>
+  <text x="228" y="952" class="text muted small">09:30</text>
+  <text x="502" y="952" class="text muted small">10:30</text>
+  <text x="777" y="952" class="text muted small">11:30</text>
+  <text x="1010" y="952" class="text muted small">13:30</text>
+  <text x="1244" y="952" class="text muted small">11:12</text>
+  <polyline fill="none" stroke="#0c4064" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" points="256.0,361.7 266.0,352.7 275.9,413.7 285.9,364.0 295.8,273.5 305.8,314.2 315.8,336.8 325.7,391.1 335.7,343.6 345.6,379.8 355.6,418.2 365.6,474.7 375.5,515.4 385.5,540.3 395.5,558.4 405.4,529.0 415.4,562.9 425.3,594.6 435.3,623.9 445.3,623.9 455.2,630.7 465.2,623.9 475.1,653.3 485.1,694.0 495.1,741.5 505.0,782.2 515.0,725.7 524.9,746.0 534.9,707.6 544.9,694.0 554.8,741.5 564.8,707.6 574.7,718.9 584.7,741.5 594.7,712.1 604.6,741.5 614.6,757.3 624.5,764.1 634.5,768.6 644.5,786.7 654.4,791.2 664.4,809.3 674.4,834.2 684.3,813.8 694.3,782.2 704.2,779.9 714.2,795.8 724.2,789.0 734.1,800.3 744.1,811.6 754.0,829.7 764.0,829.7 774.0,813.8 783.9,782.2 793.9,757.3 803.8,739.2 813.8,727.9 823.8,737.0 833.7,757.3 843.7,773.2 853.6,779.9 863.6,779.9 873.6,782.2 883.5,782.2 893.5,759.6 903.5,748.3 913.4,737.0 923.4,739.2 933.3,743.8 943.3,743.8 953.3,764.1 963.2,766.4 973.2,764.1 983.1,768.6 993.1,755.1 1003.1,786.7 1013.0,798.0 1023.0,811.6 1032.9,818.4 1042.9,804.8 1052.9,782.2 1062.8,798.0 1072.8,811.6 1082.7,807.1 1092.7,807.1 1102.7,820.6 1112.6,820.6 1122.6,813.8 1132.5,811.6 1142.5,820.6 1152.5,825.1 1162.4,822.9 1172.4,831.9 1182.4,831.9 1192.3,831.9 1202.3,831.9 1212.2,831.9 1222.2,836.5 1232.2,834.2 1242.1,831.9 1252.1,829.7 1262.0,822.9 1272.0,822.9"/>
+  <polyline fill="none" stroke="#24aee8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" points="256.0,361.7 266.0,352.7 275.9,413.7 285.9,364.0 295.8,273.5 305.8,314.2 315.8,336.8 325.7,391.1 335.7,343.6 345.6,379.8 355.6,418.2 365.6,474.7 375.5,515.4 385.5,540.3 395.5,558.4 405.4,529.0 415.4,562.9 425.3,594.6 435.3,623.9 445.3,623.9 455.2,630.7 465.2,623.9 475.1,653.3 485.1,694.0 495.1,741.5 505.0,782.2 515.0,725.7 524.9,746.0 534.9,707.6 544.9,694.0 554.8,741.5 564.8,707.6 574.7,718.9 584.7,741.5 594.7,712.1 604.6,741.5 614.6,757.3 624.5,764.1 634.5,768.6 644.5,786.7 654.4,791.2 664.4,809.3 674.4,834.2 684.3,813.8 694.3,782.2 704.2,779.9 714.2,795.8 724.2,789.0 734.1,800.3 744.1,811.6 754.0,829.7 764.0,829.7 774.0,813.8 783.9,782.2 793.9,757.3 803.8,739.2 813.8,727.9 823.8,737.0 833.7,757.3 843.7,773.2 853.6,779.9 863.6,779.9 873.6,782.2 883.5,782.2 893.5,759.6 903.5,748.3 913.4,737.0 923.4,739.2 933.3,743.8 943.3,743.8 953.3,764.1 963.2,766.4 973.2,764.1 983.1,768.6 993.1,755.1 1003.1,786.7 1013.0,798.0 1023.0,811.6 1032.9,818.4 1042.9,804.8 1052.9,782.2 1062.8,798.0 1072.8,811.6 1082.7,807.1 1092.7,807.1 1102.7,820.6 1112.6,820.6 1122.6,813.8 1132.5,811.6 1142.5,820.6 1152.5,825.1 1162.4,822.9 1172.4,831.9 1182.4,831.9 1192.3,831.9 1202.3,831.9 1212.2,831.9 1222.2,836.5 1232.2,834.2 1242.1,831.9 1252.1,829.7 1262.0,822.9 1272.0,822.9"/>
+  <circle cx="295.8" cy="273.5" r="8" fill="#e5252a"/>
+  <text x="256.0" y="255.5" class="text red small" font-weight="800">高点 42.08</text>
+  <circle cx="1222.2" cy="836.5" r="8" fill="#16a34a"/>
+  <text x="1122.0" y="870.5" class="text green small" font-weight="800">低点 39.59</text>
+  <circle cx="1272.0" cy="822.9" r="9" fill="#2d70ff"/>
+  <text x="1162.0" y="800.9" class="text blue small" font-weight="800">当前 39.65</text>
+  <text x="580" y="255.5" class="text red" font-size="28" font-weight="800">强势突破区</text>
+<text x="860" y="616.9" class="text blue" font-size="28" font-weight="800">底仓承接区</text>
+<text x="580" y="346.0" class="text orange" font-size="28" font-weight="800">试盘成败线</text>
+<text x="860" y="642.9" class="text purple" font-size="28" font-weight="800">趋势支撑区</text>
+<text x="580" y="818.5" class="text green" font-size="28" font-weight="800">防守观察区</text>
+  <text x="1402" y="194" class="title panel-title">操作分支：只保留核心动作</text>
+  <rect x="1406" y="224" width="550" height="210" rx="20" fill="#ffe1e1" stroke="#f53036" stroke-width="3"/>
+<text x="1438" y="282" class="text red box-title">强确认</text>
+<text x="1438" y="332" class="text muted mid">放量突破分时高点，说明资金继续拿货；</text>
+<text x="1438" y="374" class="text muted mid">追高前等回踩确认。</text>
+<rect x="1406" y="462" width="550" height="210" rx="20" fill="#e7f0ff" stroke="#2d70ff" stroke-width="3"/>
+<text x="1438" y="520" class="text blue box-title">中段验证</text>
+<text x="1438" y="570" class="text muted mid">横盘守均价属于底仓承接，重点看尾盘是</text>
+<text x="1438" y="612" class="text muted mid">否被砸回。</text>
+<rect x="1406" y="700" width="550" height="210" rx="20" fill="#eefbf0" stroke="#16a34a" stroke-width="3"/>
+<text x="1438" y="758" class="text green box-title">防守纪律</text>
+<text x="1438" y="808" class="text muted mid">跌破昨收且放量走弱，先按低位试盘失败</text>
+<text x="1438" y="850" class="text muted mid">处理。</text>
+  <rect x="1406" y="936" width="550" height="32" rx="16" fill="#071426" opacity="0.9"/>
+  <text x="1430" y="959" class="text" font-size="20" fill="#fff">模型：低位建仓 / 坑洗验证 · 仅供复盘和纪律训练</text>
+</svg>

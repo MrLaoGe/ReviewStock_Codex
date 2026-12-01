@@ -1,0 +1,48 @@
+{
+  "label": "skill_optimized_2026_04_21",
+  "style": "skill",
+  "date": "2026-04-21",
+  "started_at": "2026-05-28T19:05:58.752943+08:00",
+  "wall_seconds": 1.279,
+  "context_files": [
+    ".alpha\\skill\\_shared\\references\\base-tags.md",
+    ".alpha\\skill\\daily-stock-review\\SKILL.md",
+    ".alpha\\skill\\daily-stock-review\\references\\review-contract.md",
+    ".alpha\\skill\\daily-stock-review\\references\\decision-model-learning.md",
+    ".alpha\\skill\\daily-stock-review\\references\\data-contract.md",
+    ".alpha\\skill\\daily-stock-review\\references\\market-emotion.md",
+    ".alpha\\skill\\individual-stock-analysis\\references\\strategy-models.md",
+    ".alpha\\skill\\intraday-note-capture\\references\\case-schema.md"
+  ],
+  "context_chars": 13714,
+  "estimated_context_tokens": 9143,
+  "output_chars": 3041,
+  "estimated_output_tokens": 2028,
+  "estimated_total_tokens": 11171,
+  "request_stats": {
+    "total_requests": 14,
+    "successful_requests": 13,
+    "failed_requests": 0,
+    "sources": {
+      "zhituapi": 14
+    },
+    "errors": []
+  },
+  "data_completeness": {
+    "indexes": 3,
+    "stocks": 6,
+    "pools": {
+      "ztgc": 53,
+      "dtgc": 9,
+      "qsgc": 242,
+      "ztgc_prev": 75
+    },
+    "zhongchao_available": "2026-04-21"
+  },
+  "artifacts": {
+    "daily_review": "outputs\\benchmarks\\2026-04-token-benchmark\\skill_optimized_2026_04_21\\2026-04-21_daily_review.md",
+    "stock_analysis": "outputs\\benchmarks\\2026-04-token-benchmark\\skill_optimized_2026_04_21\\2026-04-21_zhongchao_analysis.md",
+    "intraday_chart": "outputs\\benchmarks\\2026-04-token-benchmark\\skill_optimized_2026_04_21\\2026-04-21_zhongchao_intraday.svg",
+    "robot_selection": "outputs\\benchmarks\\2026-04-token-benchmark\\skill_optimized_2026_04_21\\2026-04-21_robot_selection.md"
+  }
+}

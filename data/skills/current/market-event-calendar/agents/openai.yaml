@@ -1,0 +1,4 @@
+interface:
+  display_name: "市场事件日历"
+  short_description: "核验、维护和展示近期市场大事件"
+  default_prompt: "使用 $market-event-calendar 核验并维护近期大事件的确认、流言和已结束分组。"
